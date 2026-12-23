@@ -1,0 +1,303 @@
+﻿THE FIRE RISES: PORTUGAL EM CHAMAS
+Versão 4.5
+
+ANTES DE INSTALAR
+- Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
+  Usei a versão do Redux que tinhas instalada a 19 de dezembro de 2026. Se uma atualização do Redux mexer no mapa, este mod
+  tem de ser refeito por cima da nova.
+- Começa um jogo novo. Os jogos gravados com versões antigas não servem, porque Portugal passou a ter mais regiões.
+
+INSTALAR
+1. Fecha o jogo e apaga a versão antiga: a pasta "tfr_portugal_em_chamas" e o ficheiro "tfr_portugal_em_chamas.mod".
+   Se puseste lá músicas, retratos ou imagens tuas, guarda-os antes. Estão em "music", "gfx\leaders\PTX" e "gfx\super_events\PTX".
+2. Extrai este .zip para:
+   Documentos\Paradox Interactive\Hearts of Iron IV\mod
+3. No launcher, ativa The Fire Rises, The Fire Redux e, no FIM da lista, Portugal em Chamas.
+4. Escolhe Portugal, cenário de 2020.
+
+Foi feito para o jogo na versão 1.20.2. Os ficheiros passaram por vários testes automáticos (mapa, focos,
+acontecimentos, imagens, textos), mas esta versão ainda não correu dentro do jogo. Se algo falhar, o ficheiro que interessa é:
+   Documentos\Paradox Interactive\Hearts of Iron IV\logs\error.log
+Se o jogo fechar sozinho, interessa também a pasta mais recente em "Hearts of Iron IV\crashes".
+
+VER TUDO SEM ESPERAR
+Abre a consola (a tecla à esquerda do 1) e escreve:
+   event ptx.901           começa já a guerra civil (uma região de cada vez, ou do lado que escolheres);
+                           há um mês sem tiros: para não esperar, abre ptx.901 outra vez e escolhe «Abrir fogo já»
+   event ptx.902           acaba a guerra e dá-te a vitória
+   event ptx.903           abre qualquer árvore de focos, incluindo a de cada fação, e o Ultramar e o caminho secreto
+   event ptx.900           mostra os 68 super eventos, um a um, com a música
+   focus.autocomplete      os focos acabam num dia
+   pp 1000                 poder político
+Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 4.5
+- Cabo Verde começa independente, como na realidade desde 1975 (no The Fire Rises e no Redux começava português). A categoria
+  de decisões «O Ultramar» só aparece quando uma antiga colónia volta a ser de Portugal.
+- As decisões de «Governar Portugal» e de «Comunicação Política» abrem com os focos. Cada uma aparece quando fazes um foco ligado
+  a ela: «Um T1 por Mil e Duzentos» abre o Programa de Habitação Pública, «Reforçar o SNS» abre o Plano de Urgência do SNS,
+  «Alta Velocidade» abre a linha Lisboa–Porto, «Vender a TAP» abre a venda, e assim por diante. Os focos equivalentes das árvores
+  dos governos também as abrem, e a dica de cada foco diz que decisão abre.
+- Músicas sugeridas: o ficheiro «Musicas sugeridas.txt» e a Oficina sugerem uma música para cada super evento (José Afonso,
+  Sérgio Godinho, José Mário Branco, Dulce Pontes, Madredeus, Carlos Paredes, Amália, Cesária Évora e outros). Não vêm no mod:
+  quem as tiver põe-nas pela Oficina, no separador «Super Eventos».
+
+O QUE HÁ DE NOVO NA 4.4
+- Guerra civil com um mês de espera. Quando cai o Governo (ou falha o golpe), as regiões revoltam-se uma de cada vez e, em
+  menos de quatro semanas, estão todas no mapa. Durante esse mês ninguém dispara: fecham-se fronteiras e contam-se armas.
+  A guerra começa trinta dias depois do foco que a desencadeia: nesse dia vem o super evento, os primeiros tiros em Santarém
+  e a notícia ao mundo, e quem faz fronteira entra em guerra. Podes mudar de lado durante esse mês e no primeiro mês de
+  guerra. Os começos da sala de ensaio (ptx.901) também esperam o mês.
+- Painel de política: o ícone da ideologia de Portugal passa a ter o símbolo do partido de cada ideologia, com objetos que lhe
+  dizem respeito: PS (a rosa, o punho e as estrelas da Europa), PSD (o logótipo, as setas e as estrelas da Europa), CDS–PP (as
+  letras, o trigo e a balança), Iniciativa Liberal (o logótipo, a lâmpada e as moedas), Chega (o logótipo, a bandeira e o
+  megafone), Bloco de Esquerda (o símbolo, o megafone e o punho), PCP (o martelo, a foice e a estrela, o cravo e o jornal) e
+  PCTP/MRPP (o símbolo, o pincel dos murais e a bandeira vermelha). O ícone só muda quando governa o líder desse partido:
+  juntas, revoluções, golpes e os outros caminhos guardam o ícone que já tinham. O PS não tem logótipo livre, por isso o
+  ícone desenha a rosa e as letras. Os grupos de extrema-direita (PNR, Resistência Nacional, Grupo 1143) ficam com os ícones
+  genéricos do The Fire Rises.
+- O Governo da República na guerra civil passa a ser de centro-esquerda (Left-Centrism), para não aparecer com o símbolo
+  do PS.
+
+O QUE HÁ DE NOVO NA 4.3
+- O caminho secreto. Quem fizer o caminho do Estado Novíssimo (por exemplo, depois da vitória da Junta na guerra civil) e
+  chegar ao fim de «Orgulhosamente Sós» vê aparecer um foco escondido, «O Que Ficou no Vimieiro», no lugar da madrugada dos
+  cravos. Abre a árvore secreta «O Regresso» (28 focos): o próprio Salazar volta e governa (o lápis azul, a polícia política,
+  Peniche, os Plenários, a emigração a salto); depois cai outra vez da cadeira e passas a governar tu, através do Herdeiro;
+  vem a reconquista das antigas colónias e, se as tiveres todas, um final secreto com super evento próprio. É sátira, no tom
+  das outras árvores do regime. O retrato é o que o próprio Hearts of Iron IV já traz.
+- As antigas colónias. Quando Angola, Moçambique, a Guiné, Cabo Verde, São Tomé e Príncipe, Timor, Macau ou o Estado da Índia
+  (Goa, Damão e Diu) voltam a ser de Portugal, aparece um acontecimento com quatro escolhas: província ultramarina (um estado
+  fantoche com a bandeira proposta em 1965, Governo próprio e árvore de focos própria), o mesmo mas passas a jogar com ela,
+  integrar no território nacional, ou devolver. Cada província tem a sua árvore (16 focos: fiéis a Lisboa ou a terra primeiro;
+  no fim, integração ou independência; Macau e Goa acabam como regiões autónomas). Diu não tem região própria no mapa do jogo
+  e faz parte do Estado da Índia. Cabo Verde já é português no início do The Fire Redux: passa a província pela decisão.
+- Duas categorias de decisões novas: «O Ultramar» (criar, jogar, integrar e reclamar cada colónia) e «A Província», para
+  quando jogas com uma (inclui «Voltar a Lisboa»).
+- Quando estiverem todas de volta, há um super evento: «Do Minho a Timor».
+- Super eventos: as imagens passaram todas a ser fotografias verdadeiras (lugares, multidões, navios, mapas, edifícios),
+  tratadas como fotografias de jornal, ao jeito do The Fire Rises. Já não há montagens com bandeiras, cravos ou silhuetas por
+  cima. Algumas citações mudaram: ficaram só frases que se podem confirmar, com o autor certo.
+- Fotografias de políticos e de partidos: o mod não traz nenhuma. Na Oficina (Oficina.html, no zip), o separador
+  «Super Eventos» tem agora um quadro para trocares a imagem de cada super evento por uma tua: a página corta-a para o
+  tamanho do jogo e guarda-a no mod.
+- Sala de ensaio: event ptx.903 e depois «O Ultramar e o segredo» devolve-te as colónias todas de uma vez, abre «Orgulhosamente
+  Sós» com o foco secreto à vista ou abre já «O Regresso».
+
+FOTOGRAFIAS NOVAS DA 4.3 (Wikimedia Commons)
+- Fortaleza de São Miguel, Luanda: Erik Cleves Kristensen, CC BY 2.0.
+- Fortaleza de São Sebastião, Ilha de Moçambique: Erik Cleves Kristensen, CC BY 2.0.
+- Bissau, rua General Bastos (bilhete-postal antigo): Autor desconhecido (bilhete-postal antigo), Domínio público.
+- Cidade Velha, Cabo Verde: TxetxeCV, CC0.
+- Roça Bombaim, São Tomé: Ji-Elle, CC BY-SA 4.0.
+- Palácio do Governo, Díli: David Robie/Pacific Media Centre, CC BY-SA 3.0.
+- Basílica do Bom Jesus, Velha Goa (c. 1870): D'Souza and Paul Studio, Domínio público.
+- Vimieiro, Santa Comba Dão: Adrião, CC BY-SA 2.5.
+- Mapa cor-de-rosa (1886): Sociedade de Geografia de Lisboa, 1886, Domínio público.
+- Forte de Santo António da Barra, Estoril: Roundtheworld, CC BY-SA 4.0.
+- Festa do Avante, 2001: Juntas, Domínio público.
+- Sala das Sessões da Assembleia da República: RickMorais, CC BY-SA 4.0.
+- Terreiro do Paço vazio, 2020: Jules Verne Times Two, CC BY-SA 4.0.
+- Fortaleza de Peniche: Vitor Oliveira, CC BY-SA 2.0.
+- Porto do Funchal: Paulo SP, CC BY-SA 4.0.
+- Portas da Cidade, Ponta Delgada: Diego Delso, CC BY-SA 4.0.
+- Promontório de Sagres: Vitor Oliveira, CC BY-SA 2.0.
+- Edifício Berlaymont, Bruxelas: Cbliu, CC BY-SA 4.0.
+- Bandeiras das províncias: propostas de bandeira de 1965 para cada colónia, desenhadas por Thommy (domínio público).
+
+O QUE HÁ DE NOVO NA 4.2
+- Portugal no mapa de escolha do país. O Redux desenha cada continente como uma imagem coberta por uma grelha de quadrados
+  invisíveis; a 4.1 tinha acrescentado Portugal fora do sítio e desalinhado a grelha. Agora Portugal está pintado no mapa da
+  Europa (com a esfera armilar), os Açores e a Madeira também, e os quadrados por cima deles escolhem Portugal.
+- As eleições estão ligadas ao The Fire Rises. São na data que o próprio jogo mostra no painel de política (janeiro de 2021) e
+  as sondagens partem do gráfico de partidos do The Fire Rises nesse momento. Na noite das eleições, quem ganha toma posse logo:
+  o partido no poder e o gráfico do painel de política passam a mostrar o resultado. (Na 4.1, se ganhasses com a AD, o painel
+  continuava a dizer PS até fazeres os focos seguintes.)
+- A campanha é mais cara, mais lenta e abre por fases: pré-campanha, campanha (ao fim de dez semanas, ou em outubro de 2020) e reta final
+  (janeiro de 2021). Cada ação demora dias e só conta quando acaba: uma arruada leva quinze dias, um comício vinte.
+  Há uma categoria nova, «Contra-Campanha», com contra-campanha e sabotagem contra cada partido (a sabotagem pode correr mal).
+  E a campanha faz-se também no mapa: os 27 distritos e as ilhas têm uma decisão própria, que se escolhe clicando no distrito.
+  Cada partido rende mais onde é forte (o PCP no Alentejo, a AD no Norte e no Centro, o JPP na Madeira, e por aí fora).
+  Os outros partidos também fazem campanha todas as semanas, e há acontecimentos de campanha: escândalos, vídeos antigos,
+  surpresas nas sondagens, o Presidente a falar ao país, o debate a dez.
+- O golpe depois da derrota prepara-se nas decisões, na categoria «A Conspiração»: a rua, os tribunais e a imprensa, os
+  quartéis e os amigos lá fora. Cada passo aumenta a preparação e a suspeita; com muita suspeita, a polícia bate à porta.
+  O golpe só se pode dar a partir de 80% de preparação.
+- Cada partido tem o seu golpe, com um ecrã próprio e um pedido de ajuda a outro país: o Chega pode pedir aos Estados Unidos ou
+  ao Brasil, o PCP à China ou à Rússia, o Bloco à Venezuela ou a Cuba, e assim por diante. O país de fora pode dizer que sim ou
+  que não. Depois do golpe abre-se uma árvore nova e mais dura para cada partido (dez árvores, 23 focos cada): consolidar o
+  poder, os amigos lá fora, o programa do partido e o que fazer para lá da fronteira. O Chega pode tentar retomar as antigas
+  colónias; o PCP monta uma nova cortina de ferro; o JPP olha para a Macaronésia; o CDS para Olivença; a IL faz portos francos.
+  No fim abre-se a árvore do regime. Os regimes são governados por órgãos coletivos fictícios, nunca por pessoas reais.
+- Revisão das decisões: as decisões que devolviam mais poder político do que custavam deixaram de o fazer, as que eram para
+  fazer uma vez já não se repetem sem fim, e a antiga categoria «Campanha» passou a «Comunicação Política» (e esconde-se durante
+  a campanha eleitoral, para não se confundir com ela).
+
+O QUE HÁ DE NOVO NA 4.1
+- Eleições a sério. No Hemiciclo já não escolhes quem ganha: escolhes o partido com que vais a votos. Seguem-se seis meses de
+  campanha nas decisões (comícios, debates, arruadas, cartazes, ataques a quem vai à frente), a gastar poder político, e uma
+  sondagem por mês. As sondagens começam nos resultados das legislativas de maio de 2025.
+  Ganha quem tiver mais votos. O PS também governa se a esquerda somar mais do que a direita, e o Bloco, o Livre, o PAN e o PCP
+  entram num acordo se a esquerda ganhar e tiverem pelo menos quatro por cento.
+  Se ganhares, abre o foco «Eleições Antecipadas» e escolhes o governo. Se perderes, abre a árvore «A Derrota»: ou aceitas e
+  governas com a árvore de quem ganhou, ou reivindicas a vitória e preparas um golpe de Estado pela rua, pelos tribunais e pela
+  imprensa, e pelos quartéis. Quanto mais preparares, mais provável é correr bem. Se correr bem, o teu partido muda o regime à
+  sua maneira (o PCP faz a República Popular, o Chega a Quarta República, a IL a Suíça do Atlântico, e assim por diante). Se
+  correr mal, o país parte-se e começa a guerra civil.
+- A guerra civil começa aos poucos. Depois de «A Queda do Governo», as regiões revoltam-se uma de cada vez, com dois a cinco dias
+  entre cada uma. De cada vez, o jogo pergunta se ficas com o Governo (e então não pergunta mais), se passas para a fação que se
+  levantou, ou se esperas pela próxima.
+- Ecrãs de carregamento com fotografias de Portugal: a manifestação de 15 de setembro de 2012, os incêndios de junho de 2017
+  vistos do espaço, o terramoto de 1755, Lisboa no princípio do século XX, a partida dos soldados para a Flandres, a Assembleia
+  Constituinte de 1911, as chaimites, a Península à noite. E dezasseis frases portuguesas no rodapé.
+- Portugal aparece no ecrã de escolha do país, como os países com conteúdo do The Fire Rises.
+- Um menu principal novo, com São Bento, a rua, a bandeira e os símbolos dos partidos. Não leva fotografias de políticos. Se
+  quiseres pôr as tuas, a Oficina tem um separador novo, «Menu», que corta a imagem, lhe dá o ar de televisão antiga do Redux e
+  a guarda como fundo do menu.
+
+O QUE HÁ DE NOVO NA 4.0
+- A guerra civil refeita. Cada uma das dezoito fações tem a sua árvore (714 focos ao todo), com a guerra, o pós-guerra de quem
+  ganha e a conquista lá fora. Nos extremistas, o jogo mostra o que fazem a quem vive lá; as fações moderadas têm um tom mais leve.
+- Fações novas, com base em grupos e movimentos reais: Grupo 1143, Movimento Armilar Lusitano, Reconquista, Exército Popular
+  (PCTP/MRPP), Repúblicas de Coimbra, Movimento Civil de Agricultores, Movimento Zero, Consórcio do Guadiana (a rede de tráfico do
+  Algarve, refeita para se perceber) e Defesa do Barroso. Os grupos extremistas aparecem como grupos, sem nomes de pessoas.
+- A NATO deixa de entrar na guerra: Portugal sai da aliança quando a guerra começa e, se um país estrangeiro conquistar uma fação,
+  a terra passa para uma fação portuguesa.
+- Notícias da guerra no jornal, como no The Fire Rises: a queda de cada fação, cada cidade tomada, cada vitória e cada guerra lá
+  fora. Há também um super evento de vitória para cada fação, com fotografia, bandeira e música.
+- Ícones novos ao estilo do The Fire Rises: colagens de recortes de fotografias, com contorno preto, bandeira e palavra de ordem.
+  Muitos recortes vêm dos ícones do próprio TFR, com outras cores e outras bandeiras. Valem para todos os focos, espíritos e decisões.
+- Bandeiras verdadeiras: FP-25, FLA, FLAMA, Terra de Miranda, PCTP/MRPP, Brigadas Revolucionárias, a União Ibérica (bandeira
+  federalista de 1854), a Quarta República (proposta de Guerra Junqueiro, 1911) e a República Nova (proposta de Duarte Gomes Leal,
+  1911). As árvores dos partidos levam os símbolos verdadeiros do PS, PSD, Chega, IL, Bloco, PCP e Livre.
+- Decisões: passam de 18 para 235. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
+
+O QUE TEM AO TODO
+- 70 árvores com 2106 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
+  Com todos os ramos opcionais, uma campanha passa de 2040.
+- 68 super eventos, 574 espíritos nacionais, 251 acontecimentos e 103 líderes.
+
+TUDO ISTO É FICÇÃO. Nos super eventos, as frases assinadas por figuras históricas são citações delas, às vezes traduzidas ou
+encurtadas. As que dizem «a partir de» foram adaptadas. Nenhuma fala foi inventada para pessoas reais.
+
+OFICINA
+O ficheiro "Oficina.html" abre no Chrome ou no Edge e funciona sem internet. Serve para pôr uma música tua num super
+evento, por exemplo o Hino da Liga dos Combatentes na guerra civil. O hino não vem incluído porque tem direitos de autor.
+Também serve para trocar as silhuetas dos líderes por fotografias tuas. Se não quiseres ligar a pasta, a página descarrega os
+ficheiros: as músicas vão para "music" e os retratos para "gfx\leaders\PTX". Reinicia o jogo depois.
+
+MÚSICAS
+- O País Parado: Satie: Gymnopédie n.º 1. Erik Satie, 1888. Edição Mutopia de Evin Robertson, CC0.  [ptx_m_gymnopedie.ogg]
+- Um Verão em Chamas: Vivaldi: O Verão, Presto. Antonio Vivaldi, 1725. Edição Mutopia anónima, CC BY-SA 4.0.  [ptx_m_verao_vivaldi.ogg]
+- A Terceira República Cai: Beethoven: Sétima Sinfonia, Allegretto. Ludwig van Beethoven, 1812. Edição Mutopia de Stelios Samelis, CC0.  [ptx_m_beethoven7.ogg]
+- A Guerra Civil Portuguesa: Hino da Maria da Fonte. Ângelo Frondoni, 1846. Transcrito da partitura «Hymno do Minho», Biblioteca Nacional de Portugal.  [ptx_m_maria_da_fonte.ogg]
+- O Dia Seguinte: Grieg: A Morte de Åse. Edvard Grieg, 1875. Edição Mutopia de Deborah Lowrey, CC0.  [ptx_m_ase.ogg]
+- A Rosa em São Bento: A Rosa em São Bento. Original para este submod.  [ptx_m_rosa.ogg]
+- A Aliança Democrática: Aliança Democrática. Original para este submod.  [ptx_m_alianca_dem.ogg]
+- Um Governo do Chega: Dvořák: Sinfonia do Novo Mundo, Largo. Antonín Dvořák, 1893. Edição Mutopia de Keith OHara, CC BY-SA 4.0.  [ptx_m_novo_mundo.ogg]
+- A Geringonça, Segunda Volta: Tango da Geringonça. Original para este submod.  [ptx_m_geringonca.ogg]
+- O Choque Liberal: Choque Liberal. Original para este submod.  [ptx_m_choque.ogg]
+- O Bloco Central: Strauss: No Belo Danúbio Azul. Johann Strauss II, 1867. Edição Mutopia de Nikos Kouremenos, CC BY-SA 4.0.  [ptx_m_danubio.ogg]
+- Uma Democracia Avançada: Margem Sul. Original para este submod.  [ptx_m_margem_sul.ogg]
+- Processo Revolucionário em Curso: Madrugada. Original para este submod.  [ptx_m_madrugada.ogg]
+- O Novo Verão Quente: Grieg: Na Gruta do Rei da Montanha. Edvard Grieg, 1875. Edição Mutopia de Coyau, CC0.  [ptx_m_montanha.ogg]
+- Os Anos de Chumbo: Anos de Chumbo. Original para este submod.  [ptx_m_chumbo.ogg]
+- A Noite dos Quartéis: Rachmaninov: Prelúdio em Dó Sustenido Menor. Serguei Rachmaninov, 1892. Edição Mutopia de Petro Kostandy, CC BY-SA 4.0.  [ptx_m_quarteis.ogg]
+- Viva El-Rei: Aclamação. Original para este submod.  [ptx_m_rejouissance.ogg]
+- Abril, Outra Vez: Abril, Outra Vez. Original para este submod.  [ptx_m_abril.ogg]
+- Portugal Atlântico: Portugal Atlântico. Original para este submod.  [ptx_m_atlantico.ogg]
+- Os Estados Unidos da Europa: Hino à Alegria. Ludwig van Beethoven, 1824. Arranjo próprio.  [ptx_m_alegria.ogg]
+- A Mais Antiga Aliança: Holst: Thaxted. Gustav Holst, «Júpiter», 1914. Arranjo próprio.  [ptx_m_thaxted.ogg]
+- A Quarta República: Quarta República. Original para este submod.  [ptx_m_quarta.ogg]
+- O Presidente-Rei: Chopin: Prelúdio em Dó Menor. Frédéric Chopin, op. 28 n.º 20, 1839. Edição Mutopia de Magnus Lewis-Smith, CC0.  [ptx_m_marcha_funebre.ogg]
+- Portugal e o Futuro: Rachmaninov: Alla Marcia. Serguei Rachmaninov, op. 23 n.º 5, 1901. Edição Mutopia de Joram Berger, CC BY-SA 4.0.  [ptx_m_alla_marcia.ogg]
+- O General sem Medo: Mozart: Sinfonia n.º 25. W. A. Mozart, K. 183, 1773. Edição Mutopia de Stelios Samelis, CC0.  [ptx_m_delgado.ogg]
+- O Estado Novíssimo: Bach: Toccata em Ré Menor. J. S. Bach, BWV 565. Edição Mutopia anónima, CC0.  [ptx_m_toccata.ogg]
+- República Popular Portuguesa: A Internacional. Pierre De Geyter, 1888. Melodia a partir da transcrição de John Chambers.  [ptx_m_internacional.ogg]
+- O Partido com Paredes de Vidro: Paredes de Vidro. Original para este submod.  [ptx_m_cunhal.ogg]
+- Aliança Povo–MFA: Chopin: Estudo Revolucionário. Frédéric Chopin, op. 10 n.º 12, 1831. Edição Mutopia de Roland Goretzki, CC0.  [ptx_m_revolucionario.ogg]
+- O Grande Educador: O Grande Educador. Original para este submod.  [ptx_m_educador.ogg]
+- A Comuna de Lisboa: A Marselhesa. Rouget de Lisle, 1792. Edição Mutopia de Coyau, CC0.  [ptx_m_marselhesa.ogg]
+- A União Ibérica: Tárrega: Capricho Árabe. Francisco Tárrega, 1892. Edição Mutopia de Glen Larsen, CC BY-SA 4.0.  [ptx_m_capricho.ogg]
+- Olivença: Paso Doble de Olivença. Original para este submod.  [ptx_m_espanha.ogg]
+- O Mundo Português: Morna do Mundo Português. Original para este submod.  [ptx_m_lusofonia.ogg]
+- A Suíça do Atlântico: Satie: Gnossienne n.º 1. Erik Satie, 1890. Edição Mutopia de Knute Snortum, CC BY-SA 4.0.  [ptx_m_gnossienne.ogg]
+- Monarquia Constitucional: Valsa do Reino. Original para este submod.  [ptx_m_reino.ogg]
+- Integralismo Lusitano: Allegri: Miserere. Gregorio Allegri, c. 1638. Edição Mutopia de Jay Nelsestuen, CC BY-SA 4.0.  [ptx_m_miserere.ogg]
+- O Encoberto: Purcell: O Génio do Frio. Henry Purcell, «King Arthur», 1691. Edição Mutopia anónima, CC0.  [ptx_m_cold_song.ogg]
+- O Quinto Império: Quinto Império. Original para este submod.  [ptx_m_quinto.ogg]
+- Mundial 2030: Sousa: Hands Across the Sea. John Philip Sousa, 1899. Edição Mutopia de Benjamin Bloomfield, CC0.  [ptx_m_mundial.ogg]
+- A Cadeira: Mussorgsky: Catacumbas. Modest Mussorgsky, «Quadros de uma Exposição», 1874. Edição Mutopia de Knute Snortum, CC BY-SA 4.0.  [ptx_m_cadeira.ogg]
+- Portugal Cumprido: A Portuguesa. Alfredo Keil, 1890. Arranjo próprio.  [ptx_m_portuguesa.ogg]
+- Lisboa, Capital da Europa: Hino à Alegria, para orquestra e coro. Ludwig van Beethoven, 1824. Arranjo próprio.  [ptx_m_alegria_final.ogg]
+- O Mundo em Português: O Mundo em Português. Original para este submod.  [ptx_m_mundo_final.ogg]
+- Uma Só Península: Tárrega: Recordações da Alhambra. Francisco Tárrega, 1896. Edição Mutopia de Miroslaw Prywata, CC BY 4.0.  [ptx_m_iberia_final.ogg]
+- Uma Terra sem Amos: A Internacional, para orquestra e coro. Pierre De Geyter, 1888. Melodia a partir da transcrição de John Chambers.  [ptx_m_internacional_final.ogg]
+- Uma Manhã de Cravos: Uma Manhã de Cravos. Original para este submod.  [ptx_m_cravos_final.ogg]
+- A República de Pé: Abril, Outra Vez. Original para este submod.  [ptx_m_abril.ogg]
+- O Povo no Poder: A Internacional, para orquestra e coro. Pierre De Geyter, 1888. Melodia a partir da transcrição de John Chambers.  [ptx_m_internacional_final.ogg]
+- Ordem nos Quartéis: Rachmaninov: Prelúdio em Dó Sustenido Menor. Serguei Rachmaninov, 1892. Edição Mutopia de Petro Kostandy, CC BY-SA 4.0.  [ptx_m_quarteis.ogg]
+- Viva o Rei: Aclamação. Original para este submod.  [ptx_m_rejouissance.ogg]
+- As Persianas Fechadas: Mussorgsky: Catacumbas. Modest Mussorgsky, «Quadros de uma Exposição», 1874. Edição Mutopia de Knute Snortum, CC BY-SA 4.0.  [ptx_m_cadeira.ogg]
+- A Esfera Negra: Purcell: O Génio do Frio. Henry Purcell, «King Arthur», 1691. Edição Mutopia anónima, CC0.  [ptx_m_cold_song.ogg]
+- A Cruzada Chega a Lisboa: Allegri: Miserere. Gregorio Allegri, c. 1638. Edição Mutopia de Jay Nelsestuen, CC BY-SA 4.0.  [ptx_m_miserere.ogg]
+- Anos de Chumbo: Anos de Chumbo. Original para este submod.  [ptx_m_chumbo.ogg]
+- O Grande Educador: O Grande Educador. Original para este submod.  [ptx_m_educador.ogg]
+- As Repúblicas Mandam: Chopin: Estudo Revolucionário. Frédéric Chopin, op. 10 n.º 12, 1831. Edição Mutopia de Roland Goretzki, CC0.  [ptx_m_revolucionario.ogg]
+- O Campo Toma a Cidade: Hino da Maria da Fonte. Ângelo Frondoni, 1846. Transcrito da partitura «Hymno do Minho», Biblioteca Nacional de Portugal.  [ptx_m_maria_da_fonte.ogg]
+- A Lei dos Polícias: Rachmaninov: Alla Marcia. Serguei Rachmaninov, op. 23 n.º 5, 1901. Edição Mutopia de Joram Berger, CC BY-SA 4.0.  [ptx_m_alla_marcia.ogg]
+- O Rio É Deles: Tárrega: Capricho Árabe. Francisco Tárrega, 1892. Edição Mutopia de Glen Larsen, CC BY-SA 4.0.  [ptx_m_capricho.ogg]
+- O Altar do Mundo: Grieg: A Morte de Åse. Edvard Grieg, 1875. Edição Mutopia de Deborah Lowrey, CC0.  [ptx_m_ase.ogg]
+- Nove Ilhas, Um País: Portugal Atlântico. Original para este submod.  [ptx_m_atlantico.ogg]
+- A Pérola do Atlântico: O Mundo em Português. Original para este submod.  [ptx_m_mundo_final.ogg]
+- A Serra Não Se Vende: Grieg: Na Gruta do Rei da Montanha. Edvard Grieg, 1875. Edição Mutopia de Coyau, CC0.  [ptx_m_montanha.ogg]
+- Tierra de Miranda: Strauss: No Belo Danúbio Azul. Johann Strauss II, 1867. Edição Mutopia de Nikos Kouremenos, CC BY-SA 4.0.  [ptx_m_danubio.ogg]
+- O Regresso: Bach: Toccata em Ré Menor. J. S. Bach, BWV 565. Edição Mutopia anónima, CC0.  [ptx_m_toccata.ogg]
+- Do Minho a Timor: Morna do Mundo Português. Original para este submod.  [ptx_m_lusofonia.ogg]
+- O Último Império: Chopin: Prelúdio em Dó Menor. Frédéric Chopin, op. 28 n.º 20, 1839. Edição Mutopia de Magnus Lewis-Smith, CC0.  [ptx_m_marcha_funebre.ogg]
+As interpretações foram feitas em computador com o MuseScore General SoundFont (licença MIT). Os arranjos feitos a
+partir de edições CC BY-SA 4.0 ficam na mesma licença.
+
+FOTOGRAFIAS
+Licenças Creative Commons com atribuição. As imagens do mod que as usam são adaptações, na mesma licença:
+- Ruínas da Ponte da Ajuda e Barragem do Alqueva: Vitor Oliveira, CC BY-SA 2.0.
+- Locomotiva CP 4000: Nelso Silva, CC BY-SA 2.0.
+- Fachada do Palácio de São Bento: Joaomartinho63, CC BY-SA 3.0.
+- Santuário de Fátima: Berthold Werner, CC BY-SA 4.0.
+- Convento de Cristo e Padrão dos Descobrimentos: Ingo Mehling, CC BY-SA 4.0.
+- Pauliteiros de Miranda: Haaiah007, CC BY-SA 4.0.
+- Manifestação de 15 de setembro de 2012 em Lisboa: Joao Vasco Almeida, CC BY-SA 2.0.
+Domínio público e CC0:
+- Incêndios de 18 de junho de 2017 vistos do espaço: NASA. Terramoto de Lisboa de 1755: gravura da época.
+- Assembleia Constituinte, 1911: Arquivo Municipal de Lisboa. Lisboa, 1900 a 1917: Joshua Benoliel, Alberto Carlos Lima e
+  autores por identificar. Tropas portuguesas na frente, 1917: Imperial War Museum, Q 7800.
+- Motim, Chaimites, soldados e espingarda G3: Exército, Força Aérea e Departamento de Defesa dos EUA. Fragata: Marinha dos EUA.
+  Canhão: National Park Service dos EUA. Chapéu: Franklin D. Roosevelt Library. Península à noite: NASA.
+- Palácio da Pena: Londonjackbooks, CC0. Relógio, uvas, ponte no nevoeiro e restantes paisagens: CC0, pelo Wikimedia Commons.
+
+OUTROS CRÉDITOS
+- Objetos dos ícones: carimbos do Tux Paint, Bill Kendrick e colaboradores, GPL 2.
+- Símbolos antigos: game-icons.net (Lorc, Delapouite e colaboradores), CC BY 3.0.
+- Bandeiras e símbolos do Wikimedia Commons: FP-25 (MrPenguin20, CC BY-SA 4.0), FLA (Xophe84, CC BY-SA 4.0), propostas de
+  bandeira de 1911 de Guerra Junqueiro e de Duarte Gomes Leal (RickMorais, CC BY-SA 4.0), Brigadas Revolucionárias (Mosurlow,
+  CC BY-SA 4.0), Iniciativa Liberal (atribuição: Iniciativa Liberal). Domínio público ou CC0: FLAMA, Terra de Miranda, bandeira
+  federalista ibérica de 1854, PCTP/MRPP, Chega, PSD, AD, PCP, Bloco de Esquerda e Livre. As outras bandeiras dos movimentos
+  foram desenhadas para o mod. Bandeiras nacionais: flag-icons, MIT.
+- Recortes dos ícones: muitos vêm dos ícones do The Fire Rises e do The Fire Redux, recortados com MobileSAM (Apache 2.0).
+  Letras: Bebas Neue, Saira Stencil One, Black Ops One, Alfa Slab One, Staatliches, Big Shoulders Stencil e Anton (SIL OFL 1.1).
+- Mapas de apoio: Natural Earth, domínio público. Retrato d'O Encoberto: MakeHuman, CC0.
+- Oficina: MediaPipe (Google, Apache 2.0), wasm-media-encoders (Arseny Smirnov, MIT), Pixelify Sans (SIL OFL 1.1).
+
+PARA QUEM MEXE NOS FICHEIROS
+Estes ficheiros são cópias alargadas dos originais do The Fire Rises e do The Fire Redux:
+   map\provinces.bmp, definition.csv, buildings.txt, unitstacks.txt, railways.txt, supply_nodes.txt
+   map\strategicregions\41-Spanish Region.txt
+   history\states\112, 179, 180, 181 e 702 (Cabo Verde começa independente)
+   common\countries\colors.txt e cosmetic.txt
+   common\bookmarks\TFR_the_fire_rises.txt (o do Redux, com os quadrados por cima de Portugal a apontar para Portugal)
+   gfx\Leaders\ZZZ\ZZ4_anarchy_char.png (o mapa da Europa do Redux, com Portugal pintado)
+   gfx\loadingscreens\main_menu.dds e main_menu_small.dds (o fundo do menu do Redux)
+   common\ideologies\TFR_ideologies.txt
+   common\scripted_localisation\TFR_subideology_scripted_loc.txt e AOS_subideology_scripted_loc.txt
+Se esses mods mudarem de versão e algo desaparecer, é aqui. Os direitos são dos autores deles: pede-lhes autorização antes de
+publicares isto na Steam Workshop.

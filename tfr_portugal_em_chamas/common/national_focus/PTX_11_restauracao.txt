@@ -1,0 +1,461 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = ptx_arvore_restauracao
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = PTX_rs_aclamacao }
+	shortcut = {
+		name = PTX_atalho_politica
+		target = PTX_rs_aclamacao
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_ultramar_raiz
+		trigger = {
+			has_country_flag = ptx_exp_ultramar
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_lusiada_raiz
+		trigger = {
+			has_country_flag = ptx_exp_lusiada
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_reinounido_raiz
+		trigger = {
+			has_country_flag = ptx_exp_reinounido
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_quintoimp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_quintoimp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_internacional_raiz
+		trigger = {
+			has_country_flag = ptx_exp_internacional
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_exporta_raiz
+		trigger = {
+			has_country_flag = ptx_exp_exporta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_atl_raiz
+		trigger = {
+			has_country_flag = ptx_exp_atl
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_cplp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_cplp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_economia
+		target = PTX_bazuca
+	}
+	shortcut = {
+		name = PTX_atalho_militar
+		target = PTX_forcas_armadas
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shared_focus = PTX_bazuca
+	shared_focus = PTX_forcas_armadas
+	shared_focus = PTX_pe_rep_raiz
+	shared_focus = PTX_pm_rep_raiz
+	shared_focus = PTX_pe_prec_raiz
+	shared_focus = PTX_pm_prec_raiz
+	shared_focus = PTX_pe_junta_raiz
+	shared_focus = PTX_pm_junta_raiz
+	shared_focus = PTX_pe_rei_raiz
+	shared_focus = PTX_pm_rei_raiz
+	shared_focus = PTX_x_ultramar_raiz
+	shared_focus = PTX_x_lusiada_raiz
+	shared_focus = PTX_x_reinounido_raiz
+	shared_focus = PTX_x_quintoimp_raiz
+	shared_focus = PTX_x_internacional_raiz
+	shared_focus = PTX_x_exporta_raiz
+	shared_focus = PTX_x_atl_raiz
+	shared_focus = PTX_x_cplp_raiz
+
+	focus = {
+		id = PTX_rs_aclamacao
+		icon = GFX_focus_PTX_rs_aclamacao
+		x = 12
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 80
+			add_stability = 0.08
+			if = {
+				limit = { has_idea = PTXI_republica_em_crise }
+				remove_ideas = PTXI_republica_em_crise
+			}
+			add_ideas = PTXI_monarquia_restaurada
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = PTX_rs_cortes
+		icon = GFX_focus_PTX_rs_cortes
+		x = 4
+		y = 1
+		cost = 7
+		prerequisite = { focus = PTX_rs_aclamacao }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = { ideology = conservative popularity = 0.06 }
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	focus = {
+		id = PTX_rs_rei_povo
+		icon = GFX_focus_PTX_rs_rei_povo
+		x = 9
+		y = 1
+		cost = 7
+		prerequisite = { focus = PTX_rs_aclamacao }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.07
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	focus = {
+		id = PTX_rs_casa_real
+		icon = GFX_focus_PTX_rs_casa_real
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = PTX_rs_aclamacao }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 3 }
+			add_income = yes
+			add_political_power = 30
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	focus = {
+		id = PTX_rs_azul_branco
+		icon = GFX_focus_PTX_rs_azul_branco
+		x = 20
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_rs_aclamacao }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.02
+			add_popularity = { ideology = conservative popularity = 0.02 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_pares
+		icon = GFX_focus_PTX_rs_pares
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = PTX_rs_cortes }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_camara_pares
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_rs_casa_civil
+		icon = GFX_focus_PTX_rs_casa_civil
+		x = 7
+		y = 2
+		cost = 7
+		prerequisite = { focus = PTX_rs_cortes focus = PTX_rs_rei_povo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_casa_civil
+			add_political_power = 30
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_rs_turismo
+		icon = GFX_focus_PTX_rs_turismo
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = { focus = PTX_rs_rei_povo focus = PTX_rs_casa_real }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 5 }
+			add_income = yes
+			ptx_fabrica_civil = yes
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_rs_ordens
+		icon = GFX_focus_PTX_rs_ordens
+		x = 17
+		y = 2
+		cost = 7
+		prerequisite = { focus = PTX_rs_casa_real }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_ideas = PTXI_ordens_militares
+			army_experience = 15
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_rs_republicanos
+		icon = GFX_focus_PTX_rs_republicanos
+		x = 22
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_rs_azul_branco focus = PTX_rs_casa_real }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.04
+			add_popularity = { ideology = social_democrat popularity = 0.02 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_ericeira
+		icon = GFX_focus_PTX_rs_ericeira
+		x = 5
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_rs_pares focus = PTX_rs_casa_civil }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 40
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_esquina
+		icon = GFX_focus_PTX_rs_esquina
+		x = 10
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_rs_casa_civil focus = PTX_rs_turismo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.04
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_condes
+		icon = GFX_focus_PTX_rs_condes
+		x = 15
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_rs_turismo focus = PTX_rs_ordens }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 2 }
+			add_income = yes
+			add_political_power = 30
+			add_popularity = { ideology = libertarian_socialist popularity = -0.01 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_cinco_outubro
+		icon = GFX_focus_PTX_rs_cinco_outubro
+		x = 20
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_rs_ordens focus = PTX_rs_republicanos }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.02
+			add_political_power = 40
+			add_popularity = { ideology = conservative popularity = 0.02 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_dinastia
+		icon = GFX_focus_PTX_rs_dinastia
+		x = 12
+		y = 4
+		cost = 5
+		prerequisite = { focus = PTX_rs_ericeira focus = PTX_rs_esquina focus = PTX_rs_condes focus = PTX_rs_cinco_outubro }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_rs_d_reino
+		icon = GFX_focus_PTX_rs_d_reino
+		x = 9
+		y = 5
+		cost = 7
+		prerequisite = { focus = PTX_rs_dinastia }
+		mutually_exclusive = { focus = PTX_rs_d_integral }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_carregar_reino = yes
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_rs_d_integral
+		icon = GFX_focus_PTX_rs_d_integral
+		x = 15
+		y = 5
+		cost = 7
+		prerequisite = { focus = PTX_rs_dinastia }
+		mutually_exclusive = { focus = PTX_rs_d_reino }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_carregar_integral = yes
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+}

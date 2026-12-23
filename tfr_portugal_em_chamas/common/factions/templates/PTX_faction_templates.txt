@@ -1,0 +1,73 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+PTX_faccao_sul = {
+	name = PTX_faccao_sul
+	icon = GFX_PTX_faccao_sul
+	color = { 180 30 30 }
+	manifest = PTX_manifesto_sul
+}
+
+PTX_faccao_quinto = {
+	name = PTX_faccao_quinto
+	icon = GFX_PTX_faccao_quinto
+	color = { 200 160 60 }
+	manifest = PTX_manifesto_quinto
+}
+
+PTX_faccao_lusiada = {
+	name = PTX_faccao_lusiada
+	icon = GFX_PTX_faccao_lusiada
+	color = { 40 120 70 }
+	manifest = PTX_manifesto_lusiada
+}
+
+PTX_faccao_coroa = {
+	name = PTX_faccao_coroa
+	icon = GFX_PTX_faccao_coroa
+	color = { 70 110 190 }
+	manifest = PTX_manifesto_coroa
+}
+
+PTX_faccao_cplp = {
+	name = PTX_faccao_cplp
+	icon = GFX_PTX_faccao_cplp
+	color = { 60 150 140 }
+	manifest = PTX_manifesto_cplp
+}
+
+PTX_faccao_pacto = {
+	name = PTX_faccao_pacto
+	icon = GFX_PTX_faccao_pacto
+	color = { 170 20 20 }
+	manifest = PTX_manifesto_pacto
+}
+
+PTX_faccao_sul_europa = {
+	name = PTX_faccao_sul_europa
+	icon = GFX_PTX_faccao_sul_europa
+	color = { 230 160 40 }
+	manifest = PTX_manifesto_sul_europa
+}
+
+PTX_faccao_iberica = {
+	name = PTX_faccao_iberica
+	icon = GFX_PTX_faccao_iberica
+	color = { 200 90 40 }
+	manifest = PTX_manifesto_iberica
+}
+
+PTX_faccao_macaronesia = {
+	name = PTX_faccao_macaronesia
+	icon = GFX_PTX_faccao_macaronesia
+	color = { 40 140 170 }
+	manifest = PTX_manifesto_macaronesia
+}
+
+PTX_faccao_cristandade = {
+	name = PTX_faccao_cristandade
+	icon = GFX_PTX_faccao_cristandade
+	color = { 60 70 140 }
+	manifest = PTX_manifesto_cristandade
+}
+

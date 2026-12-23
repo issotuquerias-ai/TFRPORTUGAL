@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ptx_radio_album"
+		texturefile = "gfx/interface/PTX/radio_portugal.png"
+		noOfFrames = 2
+	}
+}

@@ -1,0 +1,79 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_caminho_ia = {
+	name = RULE_PTX_CAMINHO_IA
+	group = RULE_GROUP_PTX
+	default = {
+		name = PADRAO
+		text = RULE_PTX_PADRAO
+		desc = RULE_PTX_PADRAO_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = PS
+		text = RULE_PTX_PS
+		desc = RULE_PTX_PS_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = ESQUERDA
+		text = RULE_PTX_ESQUERDA
+		desc = RULE_PTX_ESQUERDA_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = AD
+		text = RULE_PTX_AD
+		desc = RULE_PTX_AD_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = CHEGA
+		text = RULE_PTX_CHEGA
+		desc = RULE_PTX_CHEGA_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = IL
+		text = RULE_PTX_IL
+		desc = RULE_PTX_IL_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = BLOCO
+		text = RULE_PTX_BLOCO
+		desc = RULE_PTX_BLOCO_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = PCP
+		text = RULE_PTX_PCP
+		desc = RULE_PTX_PCP_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = REPUBLICA
+		text = RULE_PTX_REPUBLICA
+		desc = RULE_PTX_REPUBLICA_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = POPULAR
+		text = RULE_PTX_POPULAR
+		desc = RULE_PTX_POPULAR_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = JUNTA
+		text = RULE_PTX_JUNTA
+		desc = RULE_PTX_JUNTA_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = RESTAURACAO
+		text = RULE_PTX_RESTAURACAO
+		desc = RULE_PTX_RESTAURACAO_DESC
+		allow_achievements = no
+	}
+}

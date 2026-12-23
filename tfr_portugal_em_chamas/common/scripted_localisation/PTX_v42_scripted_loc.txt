@@ -1,0 +1,147 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+defined_text = {
+	name = PTX_ElLider
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_pcp }
+		localization_key = PTX_el_nome_pcp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_be }
+		localization_key = PTX_el_nome_be
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_livre }
+		localization_key = PTX_el_nome_livre
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_pan }
+		localization_key = PTX_el_nome_pan
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_ps }
+		localization_key = PTX_el_nome_ps
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_jpp }
+		localization_key = PTX_el_nome_jpp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_ad }
+		localization_key = PTX_el_nome_ad
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_il }
+		localization_key = PTX_el_nome_il
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_lider_chega }
+		localization_key = PTX_el_nome_chega
+	}
+	text = {
+		localization_key = PTX_el_nome_ad
+	}
+}
+
+defined_text = {
+	name = PTX_ElSurpresa
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_pcp }
+		localization_key = PTX_el_nome_pcp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_be }
+		localization_key = PTX_el_nome_be
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_livre }
+		localization_key = PTX_el_nome_livre
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_pan }
+		localization_key = PTX_el_nome_pan
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_ps }
+		localization_key = PTX_el_nome_ps
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_jpp }
+		localization_key = PTX_el_nome_jpp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_ad }
+		localization_key = PTX_el_nome_ad
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_il }
+		localization_key = PTX_el_nome_il
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_surpresa_chega }
+		localization_key = PTX_el_nome_chega
+	}
+	text = {
+		localization_key = PTX_el_nome_livre
+	}
+}
+
+defined_text = {
+	name = PTX_ElMeu
+	text = {
+		trigger = { has_country_flag = ptx_candk_pcp }
+		localization_key = PTX_el_nome_pcp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_be }
+		localization_key = PTX_el_nome_be
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_livre }
+		localization_key = PTX_el_nome_livre
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_pan }
+		localization_key = PTX_el_nome_pan
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_ps }
+		localization_key = PTX_el_nome_ps
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_jpp }
+		localization_key = PTX_el_nome_jpp
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_ad }
+		localization_key = PTX_el_nome_ad
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_il }
+		localization_key = PTX_el_nome_il
+	}
+	text = {
+		trigger = { has_country_flag = ptx_candk_chega }
+		localization_key = PTX_el_nome_chega
+	}
+	text = {
+		localization_key = PTX_el_nome_ps
+	}
+}
+
+defined_text = {
+	name = PTX_ElFase
+	text = {
+		trigger = { has_country_flag = ptx_el_fase3 }
+		localization_key = PTX_el_fase3_n
+	}
+	text = {
+		trigger = { has_country_flag = ptx_el_fase2 }
+		localization_key = PTX_el_fase2_n
+	}
+	text = {
+		localization_key = PTX_el_fase1_n
+	}
+}
+

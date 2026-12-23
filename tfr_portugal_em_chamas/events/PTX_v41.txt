@@ -1,0 +1,1770 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+add_namespace = ptx
+
+country_event = {
+	id = ptx.980
+	hidden = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { has_global_flag = ptx_guerra_portuguesa }
+				has_country_flag = ptx_em_campanha
+			}
+			ptx_el_contar = yes
+			if = {
+				limit = {
+					has_country_flag = ptx_eleicao_ganha
+				}
+				country_event = { id = ptx.982 }
+			}
+			else = {
+				country_event = { id = ptx.983 }
+			}
+		}
+	}
+
+	option = {
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.981
+	title = ptx.981.t
+	desc = ptx.981.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_el_ruido_leve = yes
+		set_temp_variable = { ptx_el_esq_t = 0 }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
+		set_variable = { ptx_el_esq = ptx_el_esq_t }
+		set_temp_variable = { ptx_el_dir_t = 0 }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
+		set_variable = { ptx_el_dir = ptx_el_dir_t }
+		if = {
+			limit = {
+				has_country_flag = ptx_em_campanha
+			}
+			country_event = { id = ptx.981 days = 30 }
+		}
+	}
+
+	option = {
+		name = ptx.981.o1
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.984
+	title = ptx.984.t
+	desc = ptx.984.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		set_temp_variable = { ptx_el_esq_t = 0 }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
+		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
+		set_variable = { ptx_el_esq = ptx_el_esq_t }
+		set_temp_variable = { ptx_el_dir_t = 0 }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
+		add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
+		set_variable = { ptx_el_dir = ptx_el_dir_t }
+	}
+
+	option = {
+		name = ptx.984.o1
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.982
+	title = ptx.982.t
+	desc = ptx.982.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_el_posse_vitoria = yes
+	}
+
+	option = {
+		name = ptx.982.o1
+		add_political_power = 80
+		add_stability = 0.04
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.983
+	title = ptx.983.t
+	desc = ptx.983.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_ai = no
+			}
+			ptx_el_posse_derrota = yes
+		}
+	}
+
+	option = {
+		name = ptx.983.o1
+		trigger = {
+			is_ai = no
+		}
+		add_political_power = 40
+		load_focus_tree = { tree = ptx_arvore_derrota keep_completed = no }
+		mark_focus_tree_layout_dirty = yes
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.983.o2
+		trigger = {
+			is_ai = yes
+		}
+		ptx_el_carregar_vencedor = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1001
+	title = ptx.1001.t
+	desc = ptx.1001.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1001.o1
+		add_political_power = 20
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1002
+	title = ptx.1002.t
+	desc = ptx.1002.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1002.o1
+		add_political_power = 30
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1003
+	title = ptx.1003.t
+	desc = ptx.1003.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_el_lider = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_pcp
+			}
+			subtract_from_variable = { ptx_v_pcp = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_be
+			}
+			subtract_from_variable = { ptx_v_be = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_livre
+			}
+			subtract_from_variable = { ptx_v_livre = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_pan
+			}
+			subtract_from_variable = { ptx_v_pan = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_ps
+			}
+			subtract_from_variable = { ptx_v_ps = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_jpp
+			}
+			subtract_from_variable = { ptx_v_jpp = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_ad
+			}
+			subtract_from_variable = { ptx_v_ad = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_il
+			}
+			subtract_from_variable = { ptx_v_il = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_chega
+			}
+			subtract_from_variable = { ptx_v_chega = 2 }
+			add_to_variable = { ptx_v_outros = 1 }
+		}
+		ptx_el_arrumar = yes
+	}
+
+	option = {
+		name = ptx.1003.o1
+		add_stability = -0.01
+		set_temp_variable = { ptx_el_ganho = 0.6 }
+		ptx_el_subir = yes
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1003.o2
+		add_political_power = 15
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1004
+	title = ptx.1004.t
+	desc = ptx.1004.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1004.o1
+		set_temp_variable = { ptx_el_ganho = -0.4 }
+		ptx_el_subir = yes
+		add_stability = 0.01
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1004.o2
+		random_list = {
+			50 = { }
+			50 = {
+				set_temp_variable = { ptx_el_ganho = -1.6 }
+				ptx_el_subir = yes
+			}
+		}
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1005
+	title = ptx.1005.t
+	desc = ptx.1005.d
+	picture = GFX_generic_elections
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_el_surpresa = yes
+	}
+
+	option = {
+		name = ptx.1005.o1
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1005.o2
+		add_political_power = -20
+		set_temp_variable = { ptx_el_ganho = 0.5 }
+		ptx_el_subir = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1006
+	title = ptx.1006.t
+	desc = ptx.1006.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		subtract_from_variable = { ptx_v_chega = 0.6 }
+		subtract_from_variable = { ptx_v_pcp = 0.3 }
+		add_to_variable = { ptx_v_ps = 0.4 }
+		add_to_variable = { ptx_v_ad = 0.5 }
+		ptx_el_arrumar = yes
+	}
+
+	option = {
+		name = ptx.1006.o1
+		add_stability = 0.02
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1006.o2
+		add_political_power = 15
+		add_stability = -0.01
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1007
+	title = ptx.1007.t
+	desc = ptx.1007.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1007.o1
+		random_list = {
+			50 = {
+				set_temp_variable = { ptx_el_ganho = 1.2 }
+				ptx_el_subir = yes
+			}
+			50 = {
+				set_temp_variable = { ptx_el_ganho = -0.6 }
+				ptx_el_subir = yes
+			}
+		}
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1007.o2
+		add_political_power = 20
+		set_temp_variable = { ptx_el_ganho = -0.3 }
+		ptx_el_subir = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1008
+	title = ptx.1008.t
+	desc = ptx.1008.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1008.o1
+		add_political_power = -20
+		set_temp_variable = { ptx_el_ganho = 0.5 }
+		ptx_el_subir = yes
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1008.o2
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1020
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		set_country_flag = ptx_golpe_dado
+		random_list = {
+			80 = {
+				ptx_golpe_sucesso = yes
+			}
+			20 = {
+				modifier = {
+					factor = 0.6
+					check_variable = { ptx_golpe > 89 }
+				}
+				modifier = {
+					factor = 0.4
+					check_variable = { ptx_golpe > 99 }
+				}
+				modifier = {
+					factor = 2
+					has_country_flag = ptx_golpe_pressa
+				}
+				country_event = { id = ptx.986 }
+			}
+		}
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1021
+	title = ptx.1021.t
+	desc = ptx.1021.d
+	picture = GFX_Generic_Protest
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1021.o1
+		custom_effect_tooltip = PTX_cj_sacrificar_tt
+		hidden_effect = {
+			add_to_variable = { ptx_golpe = -8 }
+			add_to_variable = { ptx_suspeita = -20 }
+			ptx_cj_limites = yes
+		}
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1021.o2
+		random_list = {
+			50 = {
+				add_to_variable = { ptx_suspeita = -10 }
+			}
+			50 = {
+				add_to_variable = { ptx_golpe = -15 }
+				add_stability = -0.03
+			}
+		}
+		ptx_cj_limites = yes
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1021.o3
+		trigger = {
+			check_variable = { ptx_golpe > 79 }
+		}
+		set_country_flag = ptx_golpe_pressa
+		country_event = { id = ptx.1020 days = 1 }
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.986
+	title = ptx.986.t
+	desc = ptx.986.d
+	picture = GFX_Generic_Protest
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.986.o1
+		clr_country_flag = ptx_conspiracao
+		add_stability = -0.15
+		ptx_gc_comecar_cadeia = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1040
+	title = ptx.1040.t
+	desc = ptx.1040.d
+	picture = GFX_Generic_Protest
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_pcp = yes
+	}
+
+	option = {
+		name = ptx.1040.o1
+		trigger = {
+			country_exists = PRC
+			NOT = { has_war_with = PRC }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_PRC_tt
+		hidden_effect = {
+			PRC = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1040.o2
+		trigger = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_SOV_tt
+		hidden_effect = {
+			SOV = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1040.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1041
+	title = ptx.1041.t
+	desc = ptx.1041.d
+	picture = GFX_Generic_Protest
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_be = yes
+	}
+
+	option = {
+		name = ptx.1041.o1
+		trigger = {
+			country_exists = VEN
+			NOT = { has_war_with = VEN }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_VEN_tt
+		hidden_effect = {
+			VEN = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1041.o2
+		trigger = {
+			country_exists = CUB
+			NOT = { has_war_with = CUB }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_CUB_tt
+		hidden_effect = {
+			CUB = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1041.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1042
+	title = ptx.1042.t
+	desc = ptx.1042.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_livre = yes
+	}
+
+	option = {
+		name = ptx.1042.o1
+		trigger = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_FRA_tt
+		hidden_effect = {
+			FRA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1042.o2
+		trigger = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_GER_tt
+		hidden_effect = {
+			GER = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1042.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1043
+	title = ptx.1043.t
+	desc = ptx.1043.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_pan = yes
+	}
+
+	option = {
+		name = ptx.1043.o1
+		trigger = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_GER_tt
+		hidden_effect = {
+			GER = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1043.o2
+		trigger = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_FRA_tt
+		hidden_effect = {
+			FRA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1043.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1044
+	title = ptx.1044.t
+	desc = ptx.1044.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_ps = yes
+	}
+
+	option = {
+		name = ptx.1044.o1
+		trigger = {
+			country_exists = SPR
+			NOT = { has_war_with = SPR }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_SPR_tt
+		hidden_effect = {
+			SPR = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1044.o2
+		trigger = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_FRA_tt
+		hidden_effect = {
+			FRA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1044.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1045
+	title = ptx.1045.t
+	desc = ptx.1045.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_jpp = yes
+	}
+
+	option = {
+		name = ptx.1045.o1
+		trigger = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_ENG_tt
+		hidden_effect = {
+			ENG = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1045.o2
+		trigger = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_USA_tt
+		hidden_effect = {
+			USA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1045.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1046
+	title = ptx.1046.t
+	desc = ptx.1046.d
+	picture = GFX_Generic_Tank_column
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_psd = yes
+	}
+
+	option = {
+		name = ptx.1046.o1
+		trigger = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_USA_tt
+		hidden_effect = {
+			USA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1046.o2
+		trigger = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_ENG_tt
+		hidden_effect = {
+			ENG = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1046.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1047
+	title = ptx.1047.t
+	desc = ptx.1047.d
+	picture = GFX_Generic_Tank_column
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_cds = yes
+	}
+
+	option = {
+		name = ptx.1047.o1
+		trigger = {
+			country_exists = BRA
+			NOT = { has_war_with = BRA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_BRA_tt
+		hidden_effect = {
+			BRA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1047.o2
+		trigger = {
+			country_exists = SPR
+			NOT = { has_war_with = SPR }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_SPR_tt
+		hidden_effect = {
+			SPR = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1047.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1048
+	title = ptx.1048.t
+	desc = ptx.1048.d
+	picture = GFX_generic_media
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_il = yes
+	}
+
+	option = {
+		name = ptx.1048.o1
+		trigger = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_ENG_tt
+		hidden_effect = {
+			ENG = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1048.o2
+		trigger = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_USA_tt
+		hidden_effect = {
+			USA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1048.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1049
+	title = ptx.1049.t
+	desc = ptx.1049.d
+	picture = GFX_Generic_Tank_column
+
+	is_triggered_only = yes
+
+	immediate = {
+		ptx_golpe_tomar_chega = yes
+	}
+
+	option = {
+		name = ptx.1049.o1
+		trigger = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_USA_tt
+		hidden_effect = {
+			USA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1049.o2
+		trigger = {
+			country_exists = BRA
+			NOT = { has_war_with = BRA }
+		}
+		set_country_flag = ptx_pediu_ajuda
+		custom_effect_tooltip = PTX_gp_pedir_BRA_tt
+		hidden_effect = {
+			BRA = { country_event = { id = ptx.1050 days = 2 } }
+		}
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1049.o3
+		set_country_flag = ptx_sem_patrono
+		add_ideas = PTXI_gp_sozinhos
+		add_political_power = 50
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.950
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		ptx_gc_cadeia_passo = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.951
+	title = ptx.951.t
+	desc = ptx.951.d
+	picture = GFX_ptx_v44_gc_espera
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.951.o1
+		add_war_support = 0.05
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.951.o2
+		add_political_power = 25
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.952
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		ptx_gc_abrir_fogo = yes
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.953
+	title = ptx.953.t
+	desc = ptx.953.d
+	picture = GFX_ptx_v44_gc_espera
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.953.o1
+		add_war_support = 0.05
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.953.o2
+		add_political_power = 25
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.960
+	title = ptx.960.t
+	desc = ptx.960.d
+	picture = GFX_ptx_evento_vit_rev
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.960.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.960.o2
+		trigger = {
+			country_exists = PTV
+		}
+		set_global_flag = ptx_cad_decidido
+		PTV = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.960.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.961
+	title = ptx.961.t
+	desc = ptx.961.d
+	picture = GFX_ptx_evento_vit_jun
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.961.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.961.o2
+		trigger = {
+			country_exists = PTJ
+		}
+		set_global_flag = ptx_cad_decidido
+		PTJ = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.961.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.962
+	title = ptx.962.t
+	desc = ptx.962.d
+	picture = GFX_ptx_evento_vit_cor
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.962.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.962.o2
+		trigger = {
+			country_exists = PTC
+		}
+		set_global_flag = ptx_cad_decidido
+		PTC = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.962.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.963
+	title = ptx.963.t
+	desc = ptx.963.d
+	picture = GFX_ptx_evento_vit_nac
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.963.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.963.o2
+		trigger = {
+			country_exists = PTK
+		}
+		set_global_flag = ptx_cad_decidido
+		PTK = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.963.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.964
+	title = ptx.964.t
+	desc = ptx.964.d
+	picture = GFX_ptx_evento_vit_fp
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.964.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.964.o2
+		trigger = {
+			country_exists = PTZ
+		}
+		set_global_flag = ptx_cad_decidido
+		PTZ = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.964.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.965
+	title = ptx.965.t
+	desc = ptx.965.d
+	picture = GFX_ptx_evento_vit_mrp
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.965.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.965.o2
+		trigger = {
+			country_exists = PTS
+		}
+		set_global_flag = ptx_cad_decidido
+		PTS = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.965.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.966
+	title = ptx.966.t
+	desc = ptx.966.d
+	picture = GFX_ptx_evento_vit_est
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.966.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.966.o2
+		trigger = {
+			country_exists = PTE
+		}
+		set_global_flag = ptx_cad_decidido
+		PTE = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.966.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.967
+	title = ptx.967.t
+	desc = ptx.967.d
+	picture = GFX_ptx_evento_vit_agr
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.967.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.967.o2
+		trigger = {
+			country_exists = PTQ
+		}
+		set_global_flag = ptx_cad_decidido
+		PTQ = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.967.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.968
+	title = ptx.968.t
+	desc = ptx.968.d
+	picture = GFX_ptx_evento_vit_mz
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.968.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.968.o2
+		trigger = {
+			country_exists = PTB
+		}
+		set_global_flag = ptx_cad_decidido
+		PTB = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.968.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.969
+	title = ptx.969.t
+	desc = ptx.969.d
+	picture = GFX_ptx_evento_vit_mal
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.969.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.969.o2
+		trigger = {
+			country_exists = PTL
+		}
+		set_global_flag = ptx_cad_decidido
+		PTL = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.969.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.970
+	title = ptx.970.t
+	desc = ptx.970.d
+	picture = GFX_ptx_evento_vit_rec
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.970.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.970.o2
+		trigger = {
+			country_exists = PTT
+		}
+		set_global_flag = ptx_cad_decidido
+		PTT = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.970.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.971
+	title = ptx.971.t
+	desc = ptx.971.d
+	picture = GFX_ptx_evento_vit_car
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.971.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.971.o2
+		trigger = {
+			country_exists = PTG
+		}
+		set_global_flag = ptx_cad_decidido
+		PTG = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.971.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.972
+	title = ptx.972.t
+	desc = ptx.972.d
+	picture = GFX_ptx_evento_vit_bar
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.972.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.972.o2
+		trigger = {
+			country_exists = PTN
+		}
+		set_global_flag = ptx_cad_decidido
+		PTN = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.972.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.973
+	title = ptx.973.t
+	desc = ptx.973.d
+	picture = GFX_ptx_evento_vit_mir
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.973.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.973.o2
+		trigger = {
+			country_exists = PTW
+		}
+		set_global_flag = ptx_cad_decidido
+		PTW = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.973.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.974
+	title = ptx.974.t
+	desc = ptx.974.d
+	picture = GFX_ptx_evento_vit_aco
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.974.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.974.o2
+		trigger = {
+			country_exists = PTA
+		}
+		set_global_flag = ptx_cad_decidido
+		PTA = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.974.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.975
+	title = ptx.975.t
+	desc = ptx.975.d
+	picture = GFX_ptx_evento_vit_mad
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.975.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.975.o2
+		trigger = {
+			country_exists = PTM
+		}
+		set_global_flag = ptx_cad_decidido
+		PTM = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.975.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.976
+	title = ptx.976.t
+	desc = ptx.976.d
+	picture = GFX_ptx_evento_vit_fat
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.976.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.976.o2
+		trigger = {
+			country_exists = PTI
+		}
+		set_global_flag = ptx_cad_decidido
+		PTI = { change_tag_from = ROOT }
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.976.o3
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.959
+	title = ptx.959.t
+	desc = ptx.959.d
+	picture = GFX_ptx_evento_vit_rep
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.959.o1
+		set_global_flag = ptx_cad_decidido
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1050
+	title = ptx.1050.t
+	desc = ptx.1050.d
+	picture = GFX_generic_media
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1050.o1
+		FROM = { country_event = { id = ptx.1051 days = 1 } }
+		add_opinion_modifier = {
+			target = FROM
+			modifier = PTX_cimeira
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				add = 60
+				tag = PRC
+			}
+			modifier = {
+				add = 60
+				tag = SOV
+			}
+			modifier = {
+				add = 50
+				tag = VEN
+			}
+			modifier = {
+				add = 50
+				tag = CUB
+			}
+			modifier = {
+				add = 35
+				tag = USA
+			}
+			modifier = {
+				add = 35
+				tag = BRA
+			}
+			modifier = {
+				add = 15
+				tag = ENG
+			}
+			modifier = {
+				add = 5
+				tag = SPR
+			}
+			modifier = {
+				add = 0
+				tag = FRA
+			}
+			modifier = {
+				add = 0
+				tag = GER
+			}
+			modifier = {
+				add = 20
+				FROM = { has_country_flag = ptx_cj_embaixada }
+			}
+		}
+	}
+	option = {
+		name = ptx.1050.o2
+		FROM = { country_event = { id = ptx.1052 days = 1 } }
+		add_opinion_modifier = {
+			target = FROM
+			modifier = PTX_desconfianca
+		}
+		ai_chance = { base = 40 }
+	}
+}
+
+country_event = {
+	id = ptx.1051
+	title = ptx.1051.t
+	desc = ptx.1051.d
+	picture = GFX_generic_media
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				FROM = { tag = PRC }
+			}
+			set_country_flag = ptx_patrono_PRC
+		}
+		if = {
+			limit = {
+				FROM = { tag = SOV }
+			}
+			set_country_flag = ptx_patrono_SOV
+		}
+		if = {
+			limit = {
+				FROM = { tag = VEN }
+			}
+			set_country_flag = ptx_patrono_VEN
+		}
+		if = {
+			limit = {
+				FROM = { tag = CUB }
+			}
+			set_country_flag = ptx_patrono_CUB
+		}
+		if = {
+			limit = {
+				FROM = { tag = USA }
+			}
+			set_country_flag = ptx_patrono_USA
+		}
+		if = {
+			limit = {
+				FROM = { tag = BRA }
+			}
+			set_country_flag = ptx_patrono_BRA
+		}
+		if = {
+			limit = {
+				FROM = { tag = ENG }
+			}
+			set_country_flag = ptx_patrono_ENG
+		}
+		if = {
+			limit = {
+				FROM = { tag = SPR }
+			}
+			set_country_flag = ptx_patrono_SPR
+		}
+		if = {
+			limit = {
+				FROM = { tag = FRA }
+			}
+			set_country_flag = ptx_patrono_FRA
+		}
+		if = {
+			limit = {
+				FROM = { tag = GER }
+			}
+			set_country_flag = ptx_patrono_GER
+		}
+	}
+
+	option = {
+		name = ptx.1051.o1
+		set_country_flag = ptx_patrono_ok
+		add_ideas = PTXI_gp_amigo
+		add_political_power = 75
+		army_experience = 15
+		add_opinion_modifier = {
+			target = FROM
+			modifier = PTX_cimeira
+		}
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1052
+	title = ptx.1052.t
+	desc = ptx.1052.d
+	picture = GFX_generic_media
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1052.o1
+		set_country_flag = ptx_patrono_nao
+		add_stability = -0.05
+		add_ideas = PTXI_gp_sozinhos
+		add_opinion_modifier = {
+			target = FROM
+			modifier = PTX_desconfianca
+		}
+		ai_chance = { base = 1 }
+	}
+}
+

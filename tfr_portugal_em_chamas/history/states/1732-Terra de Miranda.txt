@@ -1,0 +1,19 @@
+state = {
+	id = 1732
+	name = "STATE_1732"
+	manpower = 19000
+	state_category = pastoral
+
+	history = {
+		owner = POR
+		add_core_of = POR
+		victory_points = { 877 2 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		877 17083 
+	}
+}

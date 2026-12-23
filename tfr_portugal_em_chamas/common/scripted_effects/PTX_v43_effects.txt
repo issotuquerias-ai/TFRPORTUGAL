@@ -1,0 +1,2318 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# ---------------- 4.3: AS ANTIGAS COLONIAS
+ptx_ul_criar_ang = {
+	custom_effect_tooltip = PTX_ul_criar_ang_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = ANG }
+				owns_state = 540
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 540
+						state = 842
+						state = 843
+						state = 844
+						state = 845
+						state = 846
+					}
+				}
+				add_core_of = ANG
+			}
+			release_puppet = ANG
+			ANG = {
+				set_cosmetic_tag = PTX_U_ANG
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_ang
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_ang = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_ang_longo name = PTX_ul_partido_ang }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_ang ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_ang keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_ang = {
+	custom_effect_tooltip = PTX_ul_jogar_ang_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = ANG
+				is_ai = no
+			}
+			ANG = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_ang = {
+	custom_effect_tooltip = PTX_ul_integrar_ang_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = ANG
+				ANG = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ANG
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = ANG
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 540
+					state = 842
+					state = 843
+					state = 844
+					state = 845
+					state = 846
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_ang = {
+	custom_effect_tooltip = PTX_ul_devolver_ang_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 540
+					state = 842
+					state = 843
+					state = 844
+					state = 845
+					state = 846
+				}
+			}
+			add_core_of = ANG
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = ANG }
+			}
+			release_puppet = ANG
+			end_puppet = ANG
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 540
+						state = 842
+						state = 843
+						state = 844
+						state = 845
+						state = 846
+					}
+				}
+				ANG = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_ang = {
+	custom_effect_tooltip = PTX_ul_reclamar_ang_tt
+	hidden_effect = {
+		540 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		842 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		843 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		844 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		845 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		846 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		540 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 540 842 843 844 845 846 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_mzb = {
+	custom_effect_tooltip = PTX_ul_criar_mzb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = MZB }
+				owns_state = 544
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 544
+					}
+				}
+				add_core_of = MZB
+			}
+			release_puppet = MZB
+			MZB = {
+				set_cosmetic_tag = PTX_U_MZB
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_mzb
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_mzb = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_mzb_longo name = PTX_ul_partido_mzb }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mzb ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_mzb keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_mzb = {
+	custom_effect_tooltip = PTX_ul_jogar_mzb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = MZB
+				is_ai = no
+			}
+			MZB = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_mzb = {
+	custom_effect_tooltip = PTX_ul_integrar_mzb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = MZB
+				MZB = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = MZB
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = MZB
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 544
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_mzb = {
+	custom_effect_tooltip = PTX_ul_devolver_mzb_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 544
+				}
+			}
+			add_core_of = MZB
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = MZB }
+			}
+			release_puppet = MZB
+			end_puppet = MZB
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 544
+					}
+				}
+				MZB = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_mzb = {
+	custom_effect_tooltip = PTX_ul_reclamar_mzb_tt
+	hidden_effect = {
+		544 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		544 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 544 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_gnb = {
+	custom_effect_tooltip = PTX_ul_criar_gnb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = GNB }
+				owns_state = 296
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 296
+					}
+				}
+				add_core_of = GNB
+			}
+			release_puppet = GNB
+			GNB = {
+				set_cosmetic_tag = PTX_U_GNB
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_gnb
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_gnb = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_gnb_longo name = PTX_ul_partido_gnb }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_gnb ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_gnb keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_gnb = {
+	custom_effect_tooltip = PTX_ul_jogar_gnb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = GNB
+				is_ai = no
+			}
+			GNB = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_gnb = {
+	custom_effect_tooltip = PTX_ul_integrar_gnb_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = GNB
+				GNB = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = GNB
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = GNB
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 296
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_gnb = {
+	custom_effect_tooltip = PTX_ul_devolver_gnb_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 296
+				}
+			}
+			add_core_of = GNB
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = GNB }
+			}
+			release_puppet = GNB
+			end_puppet = GNB
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 296
+					}
+				}
+				GNB = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_gnb = {
+	custom_effect_tooltip = PTX_ul_reclamar_gnb_tt
+	hidden_effect = {
+		296 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		296 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 296 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_cab = {
+	custom_effect_tooltip = PTX_ul_criar_cab_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = CAB }
+				owns_state = 702
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 702
+					}
+				}
+				add_core_of = CAB
+			}
+			release_puppet = CAB
+			CAB = {
+				set_cosmetic_tag = PTX_U_CAB
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_cab
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_cab = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_cab_longo name = PTX_ul_partido_cab }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_cab ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_cab keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_cab = {
+	custom_effect_tooltip = PTX_ul_jogar_cab_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = CAB
+				is_ai = no
+			}
+			CAB = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_cab = {
+	custom_effect_tooltip = PTX_ul_integrar_cab_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = CAB
+				CAB = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = CAB
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = CAB
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 702
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_cab = {
+	custom_effect_tooltip = PTX_ul_devolver_cab_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 702
+				}
+			}
+			add_core_of = CAB
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = CAB }
+			}
+			release_puppet = CAB
+			end_puppet = CAB
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 702
+					}
+				}
+				CAB = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_cab = {
+	custom_effect_tooltip = PTX_ul_reclamar_cab_tt
+	hidden_effect = {
+		702 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		702 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 702 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_sao = {
+	custom_effect_tooltip = PTX_ul_criar_sao_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = SAO }
+				owns_state = 705
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 705
+					}
+				}
+				add_core_of = SAO
+			}
+			release_puppet = SAO
+			SAO = {
+				set_cosmetic_tag = PTX_U_SAO
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_sao
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_sao = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_sao_longo name = PTX_ul_partido_sao }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_sao ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_sao keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_sao = {
+	custom_effect_tooltip = PTX_ul_jogar_sao_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = SAO
+				is_ai = no
+			}
+			SAO = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_sao = {
+	custom_effect_tooltip = PTX_ul_integrar_sao_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = SAO
+				SAO = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = SAO
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = SAO
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 705
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_sao = {
+	custom_effect_tooltip = PTX_ul_devolver_sao_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 705
+				}
+			}
+			add_core_of = SAO
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = SAO }
+			}
+			release_puppet = SAO
+			end_puppet = SAO
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 705
+					}
+				}
+				SAO = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_sao = {
+	custom_effect_tooltip = PTX_ul_reclamar_sao_tt
+	hidden_effect = {
+		705 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		705 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 705 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_eti = {
+	custom_effect_tooltip = PTX_ul_criar_eti_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = ETI }
+				owns_state = 721
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 721
+					}
+				}
+				add_core_of = ETI
+			}
+			release_puppet = ETI
+			ETI = {
+				set_cosmetic_tag = PTX_U_ETI
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_eti
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_eti = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_eti_longo name = PTX_ul_partido_eti }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_eti ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_eti keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_eti = {
+	custom_effect_tooltip = PTX_ul_jogar_eti_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = ETI
+				is_ai = no
+			}
+			ETI = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_eti = {
+	custom_effect_tooltip = PTX_ul_integrar_eti_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = ETI
+				ETI = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ETI
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = ETI
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 721
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_eti = {
+	custom_effect_tooltip = PTX_ul_devolver_eti_tt
+	hidden_effect = {
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 721
+				}
+			}
+			add_core_of = ETI
+			remove_core_of = ROOT
+		}
+		if = {
+			limit = {
+				NOT = { country_exists = ETI }
+			}
+			release_puppet = ETI
+			end_puppet = ETI
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 721
+					}
+				}
+				ETI = { transfer_state = PREV }
+			}
+		}
+	}
+}
+
+ptx_ul_reclamar_eti = {
+	custom_effect_tooltip = PTX_ul_reclamar_eti_tt
+	hidden_effect = {
+		721 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		721 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 721 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_mac = {
+	custom_effect_tooltip = PTX_ul_criar_mac_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = PMU }
+				owns_state = 729
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 729
+					}
+				}
+				add_core_of = PMU
+			}
+			release_puppet = PMU
+			PMU = {
+				set_cosmetic_tag = PTX_U_MAC
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_mac
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_mac = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_mac_longo name = PTX_ul_partido_mac }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_mac ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_mac keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_mac = {
+	custom_effect_tooltip = PTX_ul_jogar_mac_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = PMU
+				is_ai = no
+			}
+			PMU = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_mac = {
+	custom_effect_tooltip = PTX_ul_integrar_mac_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = PMU
+				PMU = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = PMU
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = PMU
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 729
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_mac = {
+	custom_effect_tooltip = PTX_ul_devolver_mac_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = PRC
+			}
+			PRC = {
+				transfer_state = 729
+			}
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 729
+					}
+				}
+				add_core_of = PMU
+			}
+			release_puppet = PMU
+			end_puppet = PMU
+		}
+	}
+}
+
+ptx_ul_reclamar_mac = {
+	custom_effect_tooltip = PTX_ul_reclamar_mac_tt
+	hidden_effect = {
+		729 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		729 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 729 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_criar_pin = {
+	custom_effect_tooltip = PTX_ul_criar_pin_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { country_exists = PIN }
+				owns_state = 321
+			}
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 321
+					}
+				}
+				add_core_of = PIN
+			}
+			release_puppet = PIN
+			PIN = {
+				set_cosmetic_tag = PTX_U_PIN
+				set_country_flag = ptx_ul_provincia
+				set_country_flag = ptx_ul_pin
+				set_variable = { ptx_ul_metropole = ROOT }
+				ptx_recrutar_ul_gov_pin = yes
+				if = {
+					limit = {
+						ROOT = { has_government = totalitarian_socialist }
+					}
+					set_party_name = { ideology = totalitarian_socialist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = totalitarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = left_wing_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = communist }
+					}
+					set_party_name = { ideology = communist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = communist popularity = 0.5 }
+					set_politics = { ruling_party = communist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = marxism_leninism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = libertarian_socialist }
+					}
+					set_party_name = { ideology = libertarian_socialist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = libertarian_socialist popularity = 0.5 }
+					set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = popular_front_socialism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_democrat }
+					}
+					set_party_name = { ideology = social_democrat long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = social_democrat popularity = 0.5 }
+					set_politics = { ruling_party = social_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = social_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = social_liberal }
+					}
+					set_party_name = { ideology = social_liberal long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = social_liberal popularity = 0.5 }
+					set_politics = { ruling_party = social_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = market_liberal }
+					}
+					set_party_name = { ideology = market_liberal long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = market_liberal popularity = 0.5 }
+					set_politics = { ruling_party = market_liberal elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = classical_liberalism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = conservative }
+					}
+					set_party_name = { ideology = conservative long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = conservative popularity = 0.5 }
+					set_politics = { ruling_party = conservative elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = right_centrist }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = authoritarian_democrat }
+					}
+					set_party_name = { ideology = authoritarian_democrat long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = authoritarian_democrat popularity = 0.5 }
+					set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = military_democracy }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = nationalist }
+					}
+					set_party_name = { ideology = nationalist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = nationalist popularity = 0.5 }
+					set_politics = { ruling_party = nationalist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = military_junta }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = fascist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = classical_fascism }
+				}
+				else_if = {
+					limit = {
+						ROOT = { has_government = national_socialist }
+					}
+					set_party_name = { ideology = fascist long_name = PTX_ul_partido_pin_longo name = PTX_ul_partido_pin }
+					add_popularity = { ideology = fascist popularity = 0.5 }
+					set_politics = { ruling_party = fascist elections_allowed = no }
+					promote_character = { character = PTX_ul_gov_pin ideology = classical_fascism }
+				}
+				if = {
+					limit = {
+						NOT = { has_idea = PTXI_ul_provincia }
+					}
+					add_ideas = PTXI_ul_provincia
+				}
+				load_focus_tree = { tree = ptx_arvore_ul_pin keep_completed = no }
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_idea = ai_disabled_production
+					}
+					remove_ideas = ai_disabled_production
+				}
+				add_political_power = 50
+				add_manpower = 2000
+			}
+			set_country_flag = ptx_ul_algum
+			ptx_ul_ver_imperio = yes
+		}
+	}
+}
+
+ptx_ul_jogar_pin = {
+	custom_effect_tooltip = PTX_ul_jogar_pin_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = PIN
+				is_ai = no
+			}
+			PIN = { change_tag_from = ROOT }
+		}
+	}
+}
+
+ptx_ul_integrar_pin = {
+	custom_effect_tooltip = PTX_ul_integrar_pin_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = PIN
+				PIN = { is_subject_of = ROOT }
+			}
+			every_state = {
+				limit = {
+					is_owned_by = PIN
+				}
+				add_core_of = ROOT
+			}
+			annex_country = {
+				target = PIN
+				transfer_troops = yes
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 321
+				}
+			}
+			add_core_of = ROOT
+		}
+		set_country_flag = ptx_ul_algum
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_devolver_pin = {
+	custom_effect_tooltip = PTX_ul_devolver_pin_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				country_exists = RAJ
+			}
+			RAJ = {
+				transfer_state = 321
+			}
+		}
+		else = {
+			every_state = {
+				limit = {
+					is_owned_by = ROOT
+					OR = {
+						state = 321
+					}
+				}
+				add_core_of = PIN
+			}
+			release_puppet = PIN
+			end_puppet = PIN
+		}
+	}
+}
+
+ptx_ul_reclamar_pin = {
+	custom_effect_tooltip = PTX_ul_reclamar_pin_tt
+	hidden_effect = {
+		321 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		321 = {
+			if = {
+				limit = {
+					NOT = { is_owned_by = ROOT }
+					OWNER = { NOT = { is_subject_of = ROOT } }
+				}
+				OWNER = {
+					ROOT = {
+						if = {
+							limit = {
+								NOT = { has_war_with = PREV }
+							}
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 321 }
+							}
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = ptx_reconquista
+	}
+}
+
+ptx_ul_mes = {
+	if = {
+		limit = {
+			is_subject = no
+			OR = {
+				original_tag = POR
+				has_country_flag = ptx_fac
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_ang_visto }
+				owns_state = 540
+			}
+			set_country_flag = ptx_ul_ang_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1100 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_mzb_visto }
+				owns_state = 544
+			}
+			set_country_flag = ptx_ul_mzb_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1101 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_gnb_visto }
+				owns_state = 296
+			}
+			set_country_flag = ptx_ul_gnb_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1102 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_cab_visto }
+				owns_state = 702
+			}
+			set_country_flag = ptx_ul_cab_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1103 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_sao_visto }
+				owns_state = 705
+			}
+			set_country_flag = ptx_ul_sao_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1104 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_eti_visto }
+				owns_state = 721
+			}
+			set_country_flag = ptx_ul_eti_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1105 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_mac_visto }
+				owns_state = 729
+			}
+			set_country_flag = ptx_ul_mac_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1106 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ul_pin_visto }
+				owns_state = 321
+			}
+			set_country_flag = ptx_ul_pin_visto
+			set_country_flag = ptx_ul_algum
+			country_event = { id = ptx.1107 days = 2 }
+		}
+		ptx_ul_ver_imperio = yes
+	}
+}
+
+ptx_ul_ver_imperio = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = ptx_imperio_restaurado }
+			ptx_ul_imperio_completo = yes
+		}
+		set_global_flag = ptx_imperio_restaurado
+		set_country_flag = ptx_imperio_restaurado
+		ptx_se_imperio = yes
+		add_ideas = PTXI_ul_imperio
+		every_other_country = {
+			limit = {
+				is_ai = no
+			}
+			news_event = { id = ptx.1110 days = 1 }
+		}
+	}
+}
+
+ptx_ul_reclamar_tudo = {
+	custom_effect_tooltip = PTX_ul_reclamar_tudo_tt
+	hidden_effect = {
+		set_country_flag = ptx_reconquista
+		set_country_flag = ptx_ul_algum
+		540 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		842 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		843 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		844 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		845 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		846 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		544 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		296 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		702 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		705 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		721 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		729 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+		321 = {
+			if = {
+				limit = { NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+		}
+	}
+}
+

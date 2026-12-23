@@ -1,0 +1,2049 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+characters = {
+	PTX_antonio_costa = {
+		name = PTX_antonio_costa
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/antonio_costa.png" }
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_chefe_governo }
+			desc = PTX_antonio_costa_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_pedro_nuno_santos = {
+		name = PTX_pedro_nuno_santos
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/pedro_nuno_santos.png" }
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_chefe_governo }
+			desc = PTX_pedro_nuno_santos_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_jose_luis_carneiro = {
+		name = PTX_jose_luis_carneiro
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/jose_luis_carneiro.png" }
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_chefe_governo }
+			desc = PTX_jose_luis_carneiro_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_rui_rio = {
+		name = PTX_rui_rio
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/rui_rio.png" }
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_chefe_governo }
+			desc = PTX_rui_rio_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_luis_montenegro = {
+		name = PTX_luis_montenegro
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/luis_montenegro.png" }
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_chefe_governo }
+			desc = PTX_luis_montenegro_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_andre_ventura = {
+		name = PTX_andre_ventura
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/andre_ventura.png" }
+		}
+		country_leader = {
+			ideology = national_conservativism_auth
+			traits = { PTX_chefe_governo }
+			desc = PTX_andre_ventura_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_cotrim_figueiredo = {
+		name = PTX_cotrim_figueiredo
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/cotrim_figueiredo.png" }
+		}
+		country_leader = {
+			ideology = neoliberalism
+			traits = { PTX_chefe_governo }
+			desc = PTX_cotrim_figueiredo_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_rui_rocha = {
+		name = PTX_rui_rocha
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/rui_rocha.png" }
+		}
+		country_leader = {
+			ideology = neoliberalism
+			traits = { PTX_chefe_governo }
+			desc = PTX_rui_rocha_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_mariana_leitao = {
+		name = PTX_mariana_leitao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/mariana_leitao.png" }
+		}
+		country_leader = {
+			ideology = neoliberalism
+			traits = { PTX_chefe_governo }
+			desc = PTX_mariana_leitao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_jeronimo_de_sousa = {
+		name = PTX_jeronimo_de_sousa
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/jeronimo_de_sousa.png" }
+		}
+		country_leader = {
+			ideology = ptx_democracia_avancada
+			traits = { PTX_chefe_governo }
+			desc = PTX_jeronimo_de_sousa_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_paulo_raimundo = {
+		name = PTX_paulo_raimundo
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/paulo_raimundo.png" }
+		}
+		country_leader = {
+			ideology = ptx_democracia_avancada
+			traits = { PTX_chefe_governo }
+			desc = PTX_paulo_raimundo_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_antonio_jose_seguro = {
+		name = PTX_antonio_jose_seguro
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/antonio_jose_seguro.png" }
+		}
+		country_leader = {
+			ideology = ptx_bloco_central
+			traits = { PTX_chefe_estado }
+			desc = PTX_antonio_jose_seguro_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_otelo = {
+		name = PTX_otelo
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/otelo.png" }
+		}
+		country_leader = {
+			ideology = ptx_poder_popular
+			traits = { PTX_oscar }
+			desc = PTX_otelo_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_sebastiao = {
+		name = PTX_sebastiao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/sebastiao.png" }
+		}
+		country_leader = {
+			ideology = ptx_sebastianismo
+			traits = { PTX_o_desejado }
+			desc = PTX_sebastiao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_assembleia_constituinte = {
+		name = PTX_assembleia_constituinte
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/assembleia_constituinte.png" }
+		}
+		country_leader = {
+			ideology = ptx_quarta_republica
+			traits = { PTX_constituintes }
+			desc = PTX_assembleia_constituinte_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_governo_da_republica = {
+		name = PTX_governo_da_republica
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/governo_da_republica.png" }
+		}
+		country_leader = {
+			ideology = left_centrist
+			traits = { PTX_assembleia }
+			desc = PTX_governo_da_republica_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_jorge_sampaio = {
+		name = PTX_jorge_sampaio
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/jorge_sampaio.png" }
+		}
+		country_leader = {
+			ideology = ptx_pintasilguismo
+			traits = { PTX_mais_vida }
+			desc = PTX_jorge_sampaio_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_pinto_balsemao = {
+		name = PTX_pinto_balsemao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/pinto_balsemao.png" }
+		}
+		country_leader = {
+			ideology = ptx_sacarneirismo
+			traits = { PTX_primeira_pagina }
+			desc = PTX_pinto_balsemao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_cavaco_silva = {
+		name = PTX_cavaco_silva
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/cavaco_silva.png" }
+		}
+		country_leader = {
+			ideology = ptx_fontismo
+			traits = { PTX_obras_publicas }
+			desc = PTX_cavaco_silva_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_durao_barroso = {
+		name = PTX_durao_barroso
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/durao_barroso.png" }
+		}
+		country_leader = {
+			ideology = ptx_soarismo
+			traits = { PTX_dez_anos_bruxelas }
+			desc = PTX_durao_barroso_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ana_gomes = {
+		name = PTX_ana_gomes
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ana_gomes.png" }
+		}
+		country_leader = {
+			ideology = ptx_lusofonia
+			traits = { PTX_jacarta }
+			desc = PTX_ana_gomes_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_rui_moreira = {
+		name = PTX_rui_moreira
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/rui_moreira.png" }
+		}
+		country_leader = {
+			ideology = ptx_iberismo
+			traits = { PTX_iberolux }
+			desc = PTX_rui_moreira_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_antonio_guterres = {
+		name = PTX_antonio_guterres
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/antonio_guterres.png" }
+		}
+		country_leader = {
+			ideology = christian_democracy
+			traits = { PTX_nova_iorque }
+			desc = PTX_antonio_guterres_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ramalho_eanes = {
+		name = PTX_ramalho_eanes
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ramalho_eanes.png" }
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_recusou_marechal }
+			desc = PTX_ramalho_eanes_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_vasco_lourenco = {
+		name = PTX_vasco_lourenco
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/vasco_lourenco.png" }
+		}
+		country_leader = {
+			ideology = ptx_abrilismo
+			traits = { PTX_capitao }
+			desc = PTX_vasco_lourenco_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_duarte_de_braganca = {
+		name = PTX_duarte_de_braganca
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/duarte_de_braganca.png" }
+		}
+		country_leader = {
+			ideology = ptx_monarquia_constitucional
+			traits = { PTX_casa }
+			desc = PTX_duarte_de_braganca_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_conselho_da_revolucao = {
+		name = PTX_conselho_da_revolucao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/conselho_da_revolucao.png" }
+		}
+		country_leader = {
+			ideology = ptx_goncalvismo
+			traits = { PTX_companheiro_vasco }
+			desc = PTX_conselho_da_revolucao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_junta_salvacao = {
+		name = PTX_junta_salvacao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/junta_salvacao.png" }
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_general_monoculo }
+			desc = PTX_junta_salvacao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_junta_do_reino = {
+		name = PTX_junta_do_reino
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/junta_do_reino.png" }
+		}
+		country_leader = {
+			ideology = ptx_couceirismo
+			traits = { PTX_paladino }
+			desc = PTX_junta_do_reino_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_general_presidente = {
+		name = PTX_general_presidente
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/general_presidente.png" }
+		}
+		country_leader = {
+			ideology = ptx_spinolismo
+			traits = { PTX_general_monoculo }
+			desc = PTX_general_presidente_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_comite_central = {
+		name = PTX_comite_central
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/comite_central.png" }
+		}
+		country_leader = {
+			ideology = ptx_cunhalismo
+			traits = { PTX_paredes_de_vidro }
+			desc = PTX_comite_central_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_comite_lenine = {
+		name = PTX_comite_lenine
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/comite_lenine.png" }
+		}
+		country_leader = {
+			ideology = ptx_mrppismo
+			traits = { PTX_grande_educador }
+			desc = PTX_comite_lenine_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_junta_integralista = {
+		name = PTX_junta_integralista
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/junta_integralista.png" }
+		}
+		country_leader = {
+			ideology = ptx_integralismo
+			traits = { PTX_poeta_monforte }
+			desc = PTX_junta_integralista_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_presidente_do_conselho = {
+		name = PTX_presidente_do_conselho
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/presidente_do_conselho.png" }
+		}
+		country_leader = {
+			ideology = ptx_salazarismo
+			traits = { PTX_botas }
+			desc = PTX_presidente_do_conselho_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_comando_1143 = {
+		name = PTX_comando_1143
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/comando_1143.png" }
+		}
+		country_leader = {
+			ideology = ultranationalism
+			traits = { PTX_punho }
+			desc = PTX_comando_1143_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_celula_armilar = {
+		name = PTX_celula_armilar
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/celula_armilar.png" }
+		}
+		country_leader = {
+			ideology = accelerationist
+			traits = { PTX_bombista }
+			desc = PTX_celula_armilar_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_capitulo_rec = {
+		name = PTX_capitulo_rec
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/capitulo_rec.png" }
+		}
+		country_leader = {
+			ideology = identitarianism
+			traits = { PTX_juramento }
+			desc = PTX_capitulo_rec_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_direcao_fp25 = {
+		name = PTX_direcao_fp25
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/direcao_fp25.png" }
+		}
+		country_leader = {
+			ideology = anti_revisionist_communism
+			traits = { PTX_clandestinos }
+			desc = PTX_direcao_fp25_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_comite_mrpp = {
+		name = PTX_comite_mrpp
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/comite_mrpp.png" }
+		}
+		country_leader = {
+			ideology = ptx_mrppismo
+			traits = { PTX_pincelada }
+			desc = PTX_comite_mrpp_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_conselho_das_republicas = {
+		name = PTX_conselho_das_republicas
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/conselho_das_republicas.png" }
+		}
+		country_leader = {
+			ideology = left_anarchist
+			traits = { PTX_assembleia_magna }
+			desc = PTX_conselho_das_republicas_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_plenario_agricultores = {
+		name = PTX_plenario_agricultores
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/plenario_agricultores.png" }
+		}
+		country_leader = {
+			ideology = conservative_socialism
+			traits = { PTX_moca }
+			desc = PTX_plenario_agricultores_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_comissao_zero = {
+		name = PTX_comissao_zero
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/comissao_zero.png" }
+		}
+		country_leader = {
+			ideology = patriotic_socialism
+			traits = { PTX_giro }
+			desc = PTX_comissao_zero_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_consorcio_guad = {
+		name = PTX_consorcio_guad
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/consorcio_guad.png" }
+		}
+		country_leader = {
+			ideology = mafia_state
+			traits = { PTX_caixa_dois }
+			desc = PTX_consorcio_guad_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_reitoria_de_fatima = {
+		name = PTX_reitoria_de_fatima
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/reitoria_de_fatima.png" }
+		}
+		country_leader = {
+			ideology = christian_conservatism
+			traits = { PTX_zona_neutra }
+			desc = PTX_reitoria_de_fatima_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_diretorio_fla = {
+		name = PTX_diretorio_fla
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/diretorio_fla.png" }
+		}
+		country_leader = {
+			ideology = classical_conservatism
+			traits = { PTX_nove_ilhas }
+			desc = PTX_diretorio_fla_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_diretorio_flama = {
+		name = PTX_diretorio_flama
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/diretorio_flama.png" }
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_porto_seguro }
+			desc = PTX_diretorio_flama_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_assembleia_compartes = {
+		name = PTX_assembleia_compartes
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/assembleia_compartes.png" }
+		}
+		country_leader = {
+			ideology = eco_socialism
+			traits = { PTX_lume }
+			desc = PTX_assembleia_compartes_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_cunceilho = {
+		name = PTX_cunceilho
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/cunceilho.png" }
+		}
+		country_leader = {
+			ideology = centrist_pluralism
+			traits = { PTX_filologo }
+			desc = PTX_cunceilho_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcr_partido = {
+		name = PTX_gcr_partido
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcr_partido.png" }
+		}
+		country_leader = {
+			ideology = ptx_cunhalismo
+			traits = { PTX_chefe_unico }
+			desc = PTX_gcr_partido_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcr_povo = {
+		name = PTX_gcr_povo
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcr_povo.png" }
+		}
+		country_leader = {
+			ideology = ptx_poder_popular
+			traits = { PTX_voto }
+			desc = PTX_gcr_povo_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcj_federal = {
+		name = PTX_gcj_federal
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcj_federal.png" }
+		}
+		country_leader = {
+			ideology = ptx_spinolismo
+			traits = { PTX_assinatura }
+			desc = PTX_gcj_federal_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcj_dura = {
+		name = PTX_gcj_dura
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcj_dura.png" }
+		}
+		country_leader = {
+			ideology = clerical_fascism
+			traits = { PTX_chefe_unico }
+			desc = PTX_gcj_dura_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcj_moderada = {
+		name = PTX_gcj_moderada
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcj_moderada.png" }
+		}
+		country_leader = {
+			ideology = constitutionalist
+			traits = { PTX_toga }
+			desc = PTX_gcj_moderada_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gck_liberal = {
+		name = PTX_gck_liberal
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gck_liberal.png" }
+		}
+		country_leader = {
+			ideology = ptx_monarquia_constitucional
+			traits = { PTX_toga }
+			desc = PTX_gck_liberal_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gck_integral = {
+		name = PTX_gck_integral
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gck_integral.png" }
+		}
+		country_leader = {
+			ideology = ptx_integralismo
+			traits = { PTX_chefe_unico }
+			desc = PTX_gck_integral_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gck_absoluto = {
+		name = PTX_gck_absoluto
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gck_absoluto.png" }
+		}
+		country_leader = {
+			ideology = absolute_monarchist
+			traits = { PTX_punho }
+			desc = PTX_gck_absoluto_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcn_chefe = {
+		name = PTX_gcn_chefe
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcn_chefe.png" }
+		}
+		country_leader = {
+			ideology = ultranationalism
+			traits = { PTX_chefe_unico }
+			desc = PTX_gcn_chefe_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcn_bandos = {
+		name = PTX_gcn_bandos
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcn_bandos.png" }
+		}
+		country_leader = {
+			ideology = ultranationalism
+			traits = { PTX_punho }
+			desc = PTX_gcn_bandos_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcm_colapso = {
+		name = PTX_gcm_colapso
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcm_colapso.png" }
+		}
+		country_leader = {
+			ideology = accelerationist
+			traits = { PTX_cinzas }
+			desc = PTX_gcm_colapso_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcm_estado = {
+		name = PTX_gcm_estado
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcm_estado.png" }
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { PTX_punho }
+			desc = PTX_gcm_estado_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcx_ordem = {
+		name = PTX_gcx_ordem
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcx_ordem.png" }
+		}
+		country_leader = {
+			ideology = identitarianism
+			traits = { PTX_juramento }
+			desc = PTX_gcx_ordem_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcx_partido = {
+		name = PTX_gcx_partido
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcx_partido.png" }
+		}
+		country_leader = {
+			ideology = ultra_conservatism
+			traits = { PTX_toga }
+			desc = PTX_gcx_partido_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcf_global = {
+		name = PTX_gcf_global
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcf_global.png" }
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_clandestinos }
+			desc = PTX_gcf_global_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcf_braco = {
+		name = PTX_gcf_braco
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcf_braco.png" }
+		}
+		country_leader = {
+			ideology = maoism
+			traits = { PTX_cinzas }
+			desc = PTX_gcf_braco_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcq_vermelha = {
+		name = PTX_gcq_vermelha
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcq_vermelha.png" }
+		}
+		country_leader = {
+			ideology = ptx_mrppismo
+			traits = { PTX_chefe_unico }
+			desc = PTX_gcq_vermelha_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcq_negra = {
+		name = PTX_gcq_negra
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcq_negra.png" }
+		}
+		country_leader = {
+			ideology = labour_syndicalism
+			traits = { PTX_forja }
+			desc = PTX_gcq_negra_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gce_anarq = {
+		name = PTX_gce_anarq
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gce_anarq.png" }
+		}
+		country_leader = {
+			ideology = left_anarchist
+			traits = { PTX_voto }
+			desc = PTX_gce_anarq_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gce_conselho = {
+		name = PTX_gce_conselho
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gce_conselho.png" }
+		}
+		country_leader = {
+			ideology = ptx_poder_popular
+			traits = { PTX_voto }
+			desc = PTX_gce_conselho_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gce_reitoria = {
+		name = PTX_gce_reitoria
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gce_reitoria.png" }
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { PTX_toga }
+			desc = PTX_gce_reitoria_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gca_coop = {
+		name = PTX_gca_coop
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gca_coop.png" }
+		}
+		country_leader = {
+			ideology = conservative_socialism
+			traits = { PTX_voto }
+			desc = PTX_gca_coop_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gca_casas = {
+		name = PTX_gca_casas
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gca_casas.png" }
+		}
+		country_leader = {
+			ideology = national_conservativism_auth
+			traits = { PTX_chefe_unico }
+			desc = PTX_gca_casas_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcz_servico = {
+		name = PTX_gcz_servico
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcz_servico.png" }
+		}
+		country_leader = {
+			ideology = social_patriotism
+			traits = { PTX_giro }
+			desc = PTX_gcz_servico_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcz_ordem = {
+		name = PTX_gcz_ordem
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcz_ordem.png" }
+		}
+		country_leader = {
+			ideology = right_wing_accelerationist
+			traits = { PTX_chefe_unico }
+			desc = PTX_gcz_ordem_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcc_conselho = {
+		name = PTX_gcc_conselho
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcc_conselho.png" }
+		}
+		country_leader = {
+			ideology = mafia_state
+			traits = { PTX_caixa_dois }
+			desc = PTX_gcc_conselho_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcc_patrao = {
+		name = PTX_gcc_patrao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcc_patrao.png" }
+		}
+		country_leader = {
+			ideology = mafia_state_2
+			traits = { PTX_punho }
+			desc = PTX_gcc_patrao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gca2_fla = {
+		name = PTX_gca2_fla
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gca2_fla.png" }
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			traits = { PTX_nove_ilhas }
+			desc = PTX_gca2_fla_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gca2_autonomia = {
+		name = PTX_gca2_autonomia
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gca2_autonomia.png" }
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_toga }
+			desc = PTX_gca2_autonomia_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcd_flama = {
+		name = PTX_gcd_flama
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcd_flama.png" }
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			traits = { PTX_porto_seguro }
+			desc = PTX_gcd_flama_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcd_autonomia = {
+		name = PTX_gcd_autonomia
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcd_autonomia.png" }
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_porto_seguro }
+			desc = PTX_gcd_autonomia_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcb_baldio = {
+		name = PTX_gcb_baldio
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcb_baldio.png" }
+		}
+		country_leader = {
+			ideology = eco_socialism
+			traits = { PTX_lume }
+			desc = PTX_gcb_baldio_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcb_mina = {
+		name = PTX_gcb_mina
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcb_mina.png" }
+		}
+		country_leader = {
+			ideology = left_centrist
+			traits = { PTX_forja }
+			desc = PTX_gcb_mina_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcw_imposto = {
+		name = PTX_gcw_imposto
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcw_imposto.png" }
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_filologo }
+			desc = PTX_gcw_imposto_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_gcw_republica = {
+		name = PTX_gcw_republica
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/gcw_republica.png" }
+		}
+		country_leader = {
+			ideology = classical_conservatism
+			traits = { PTX_filologo }
+			desc = PTX_gcw_republica_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_esq_antonio_costa = {
+		name = PTX_esq_antonio_costa
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/antonio_costa.png" }
+		}
+		country_leader = {
+			ideology = ptx_frente_esquerda
+			traits = { PTX_chefe_governo }
+			desc = PTX_esq_antonio_costa_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_esq_pedro_nuno_santos = {
+		name = PTX_esq_pedro_nuno_santos
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/pedro_nuno_santos.png" }
+		}
+		country_leader = {
+			ideology = ptx_frente_esquerda
+			traits = { PTX_chefe_governo }
+			desc = PTX_esq_pedro_nuno_santos_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_esq_jose_luis_carneiro = {
+		name = PTX_esq_jose_luis_carneiro
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/jose_luis_carneiro.png" }
+		}
+		country_leader = {
+			ideology = ptx_frente_esquerda
+			traits = { PTX_chefe_governo }
+			desc = PTX_esq_jose_luis_carneiro_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_pcp = {
+		name = PTX_golpe_pcp
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_pcp.png" }
+		}
+		country_leader = {
+			ideology = ptx_cunhalismo
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_pcp_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_be = {
+		name = PTX_golpe_be
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_be.png" }
+		}
+		country_leader = {
+			ideology = ptx_poder_popular
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_be_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_livre = {
+		name = PTX_golpe_livre
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_livre.png" }
+		}
+		country_leader = {
+			ideology = ptx_pintasilguismo
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_livre_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_pan = {
+		name = PTX_golpe_pan
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_pan.png" }
+		}
+		country_leader = {
+			ideology = ptx_emergencia_climatica
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_pan_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_ps = {
+		name = PTX_golpe_ps
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_ps.png" }
+		}
+		country_leader = {
+			ideology = ptx_salvacao_nacional
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_ps_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_jpp = {
+		name = PTX_golpe_jpp
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_jpp.png" }
+		}
+		country_leader = {
+			ideology = ptx_atlantismo
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_jpp_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_psd = {
+		name = PTX_golpe_psd
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_psd.png" }
+		}
+		country_leader = {
+			ideology = ptx_ordem_e_reforma
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_psd_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_cds = {
+		name = PTX_golpe_cds
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_cds.png" }
+		}
+		country_leader = {
+			ideology = ptx_ordem_crista
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_cds_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_il = {
+		name = PTX_golpe_il
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_il.png" }
+		}
+		country_leader = {
+			ideology = ptx_tecnocracia_liberal
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_il_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_golpe_chega = {
+		name = PTX_golpe_chega
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/golpe_chega.png" }
+		}
+		country_leader = {
+			ideology = ptx_quarta_republica
+			traits = { PTX_junta_golpista }
+			desc = PTX_golpe_chega_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_ang = {
+		name = PTX_ul_gov_ang
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_ang.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_ang_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_mzb = {
+		name = PTX_ul_gov_mzb
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_mzb.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mzb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_gnb = {
+		name = PTX_ul_gov_gnb
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_gnb.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_gnb_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_cab = {
+		name = PTX_ul_gov_cab
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_cab.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_cab_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_sao = {
+		name = PTX_ul_gov_sao
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_sao.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_sao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_eti = {
+		name = PTX_ul_gov_eti
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_eti.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_eti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_mac = {
+		name = PTX_ul_gov_mac
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_mac.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_mac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_ul_gov_pin = {
+		name = PTX_ul_gov_pin
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/ul_gov_pin.png" }
+		}
+		country_leader = {
+			ideology = left_wing_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_democracy
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = classical_fascism
+			traits = { PTX_governo_geral }
+			desc = PTX_ul_gov_pin_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_salazar_regressado = {
+		name = PTX_salazar_regressado
+		portraits = {
+			civilian = { large = "gfx/leaders/POR/portrait_por_antonio_de_oliveira_salazar.dds" }
+		}
+		country_leader = {
+			ideology = ptx_salazarismo
+			traits = { PTX_regressado }
+			desc = PTX_salazar_regressado_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_o_herdeiro = {
+		name = PTX_o_herdeiro
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/o_herdeiro.png" }
+		}
+		country_leader = {
+			ideology = ptx_salazarismo
+			traits = { PTX_herdeiro }
+			desc = PTX_o_herdeiro_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_fx_republica = {
+		name = PTX_fx_republica
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/governo_da_republica.png" }
+		}
+		country_leader = {
+			ideology = left_centrist
+			traits = { PTX_assembleia }
+			desc = PTX_governo_da_republica_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_fx_conselho = {
+		name = PTX_fx_conselho
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/conselho_da_revolucao.png" }
+		}
+		country_leader = {
+			ideology = ptx_goncalvismo
+			traits = { PTX_companheiro_vasco }
+			desc = PTX_conselho_da_revolucao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_fx_junta = {
+		name = PTX_fx_junta
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/junta_salvacao.png" }
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { PTX_general_monoculo }
+			desc = PTX_junta_salvacao_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	PTX_fx_reino = {
+		name = PTX_fx_reino
+		portraits = {
+			civilian = { large = "gfx/leaders/PTX/junta_do_reino.png" }
+		}
+		country_leader = {
+			ideology = ptx_couceirismo
+			traits = { PTX_paladino }
+			desc = PTX_junta_do_reino_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+}

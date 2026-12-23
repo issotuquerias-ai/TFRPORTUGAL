@@ -1,0 +1,24 @@
+state = {
+	id = 1738
+	name = "STATE_1738"
+	manpower = 420000
+	state_category = village
+
+	history = {
+		owner = POR
+		add_core_of = POR
+		victory_points = { 17100 4 }
+		victory_points = { 17101 1 }
+		victory_points = { 17102 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+			17102 = { naval_base = 1 }
+		}
+	}
+
+	provinces = {
+		17097 17100 17101 17102 
+	}
+}

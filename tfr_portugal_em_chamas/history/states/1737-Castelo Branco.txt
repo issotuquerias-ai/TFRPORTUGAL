@@ -1,0 +1,24 @@
+state = {
+	id = 1737
+	name = "STATE_1737"
+	manpower = 120000
+	state_category = rural
+
+	resources = {
+		steel = 1
+	}
+
+	history = {
+		owner = POR
+		add_core_of = POR
+		victory_points = { 3969 3 }
+		victory_points = { 6996 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		3969 6996 17110 17111 17128 
+	}
+}

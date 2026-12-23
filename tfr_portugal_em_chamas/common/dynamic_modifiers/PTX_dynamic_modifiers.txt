@@ -1,0 +1,77 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# Soma, com metade do efeito, dos espiritos de capitulos anteriores
+ptx_obra_feita = {
+	enable = { always = yes }
+	icon = GFX_idea_PTXI_obra_feita
+	academic_development_monthly = ptx_of_academic_development_monthly
+	air_attack_factor = ptx_of_air_attack_factor
+	air_superiority_efficiency = ptx_of_air_superiority_efficiency
+	amphibious_invasion = ptx_of_amphibious_invasion
+	army_attack_factor = ptx_of_army_attack_factor
+	army_core_attack_factor = ptx_of_army_core_attack_factor
+	army_core_defence_factor = ptx_of_army_core_defence_factor
+	army_defence_factor = ptx_of_army_defence_factor
+	army_morale_factor = ptx_of_army_morale_factor
+	army_org_factor = ptx_of_army_org_factor
+	army_speed_factor = ptx_of_army_speed_factor
+	breakthrough_factor = ptx_of_breakthrough_factor
+	business_value_factor = ptx_of_business_value_factor
+	communist_drift = ptx_of_communist_drift
+	conscription = ptx_of_conscription
+	conscription_factor = ptx_of_conscription_factor
+	consumer_goods_factor = ptx_of_consumer_goods_factor
+	convoy_escort_efficiency = ptx_of_convoy_escort_efficiency
+	decryption_factor = ptx_of_decryption_factor
+	drift_defence_factor = ptx_of_drift_defence_factor
+	encryption_factor = ptx_of_encryption_factor
+	experience_gain_air_factor = ptx_of_experience_gain_air_factor
+	experience_gain_army_factor = ptx_of_experience_gain_army_factor
+	experience_gain_navy_factor = ptx_of_experience_gain_navy_factor
+	farming_development_monthly = ptx_of_farming_development_monthly
+	fascist_drift = ptx_of_fascist_drift
+	foreign_subversive_activites = ptx_of_foreign_subversive_activites
+	improve_relations_maintain_cost_factor = ptx_of_improve_relations_maintain_cost_factor
+	income_growth_factor = ptx_of_income_growth_factor
+	industrial_capacity_dockyard = ptx_of_industrial_capacity_dockyard
+	industrial_capacity_factory = ptx_of_industrial_capacity_factory
+	industrial_development_monthly = ptx_of_industrial_development_monthly
+	inflation_monthly = ptx_of_inflation_monthly
+	justify_war_goal_time = ptx_of_justify_war_goal_time
+	libertarian_socialist_drift = ptx_of_libertarian_socialist_drift
+	local_resources_factor = ptx_of_local_resources_factor
+	max_planning = ptx_of_max_planning
+	mobilization_speed = ptx_of_mobilization_speed
+	monthly_population = ptx_of_monthly_population
+	nationalist_drift = ptx_of_nationalist_drift
+	naval_coordination = ptx_of_naval_coordination
+	naval_hit_chance = ptx_of_naval_hit_chance
+	naval_invasion_prep_speed = ptx_of_naval_invasion_prep_speed
+	navy_max_range_factor = ptx_of_navy_max_range_factor
+	navy_submarine_attack_factor = ptx_of_navy_submarine_attack_factor
+	navy_submarine_defence_factor = ptx_of_navy_submarine_defence_factor
+	opinion_gain_monthly_factor = ptx_of_opinion_gain_monthly_factor
+	personal_expense_factor = ptx_of_personal_expense_factor
+	personal_value_factor = ptx_of_personal_value_factor
+	planning_speed = ptx_of_planning_speed
+	political_power_factor = ptx_of_political_power_factor
+	political_power_gain = ptx_of_political_power_gain
+	poverty_development_monthly = ptx_of_poverty_development_monthly
+	production_factory_max_efficiency_factor = ptx_of_production_factory_max_efficiency_factor
+	production_speed_buildings_factor = ptx_of_production_speed_buildings_factor
+	production_speed_industrial_complex_factor = ptx_of_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = ptx_of_production_speed_infrastructure_factor
+	recon_factor = ptx_of_recon_factor
+	research_speed_factor = ptx_of_research_speed_factor
+	resistance_growth = ptx_of_resistance_growth
+	society_development_monthly = ptx_of_society_development_monthly
+	special_forces_attack_factor = ptx_of_special_forces_attack_factor
+	special_forces_defence_factor = ptx_of_special_forces_defence_factor
+	special_forces_training_time_factor = ptx_of_special_forces_training_time_factor
+	stability_factor = ptx_of_stability_factor
+	supply_consumption_factor = ptx_of_supply_consumption_factor
+	trade_opinion_factor = ptx_of_trade_opinion_factor
+	training_time_army_factor = ptx_of_training_time_army_factor
+	war_support_factor = ptx_of_war_support_factor
+}

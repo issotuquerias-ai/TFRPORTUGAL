@@ -1,0 +1,86 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_ul_tem_ang = {
+	540 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_mzb = {
+	544 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_gnb = {
+	296 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_cab = {
+	702 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_sao = {
+	705 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_eti = {
+	721 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_mac = {
+	729 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_tem_pin = {
+	321 = {
+		OR = {
+			is_owned_by = ROOT
+			OWNER = { is_subject_of = ROOT }
+		}
+	}
+}
+
+ptx_ul_imperio_completo = {
+	ptx_ul_tem_ang = yes
+	ptx_ul_tem_mzb = yes
+	ptx_ul_tem_gnb = yes
+	ptx_ul_tem_cab = yes
+	ptx_ul_tem_sao = yes
+	ptx_ul_tem_eti = yes
+	ptx_ul_tem_mac = yes
+	ptx_ul_tem_pin = yes
+}
+

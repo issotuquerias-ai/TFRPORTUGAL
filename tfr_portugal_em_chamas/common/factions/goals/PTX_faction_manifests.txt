@@ -1,0 +1,103 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+PTX_manifesto_sul = {
+	name = PTX_manifesto_sul
+	description = PTX_manifesto_sul_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_quinto = {
+	name = PTX_manifesto_quinto
+	description = PTX_manifesto_quinto_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_lusiada = {
+	name = PTX_manifesto_lusiada
+	description = PTX_manifesto_lusiada_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_coroa = {
+	name = PTX_manifesto_coroa
+	description = PTX_manifesto_coroa_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_cplp = {
+	name = PTX_manifesto_cplp
+	description = PTX_manifesto_cplp_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_pacto = {
+	name = PTX_manifesto_pacto
+	description = PTX_manifesto_pacto_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_sul_europa = {
+	name = PTX_manifesto_sul_europa
+	description = PTX_manifesto_sul_europa_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_iberica = {
+	name = PTX_manifesto_iberica
+	description = PTX_manifesto_iberica_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_macaronesia = {
+	name = PTX_manifesto_macaronesia
+	description = PTX_manifesto_macaronesia_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+
+PTX_manifesto_cristandade = {
+	name = PTX_manifesto_cristandade
+	description = PTX_manifesto_cristandade_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount = 5
+	}
+}
+

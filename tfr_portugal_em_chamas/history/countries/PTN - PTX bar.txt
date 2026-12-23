@@ -1,0 +1,55 @@
+# Defesa do Barroso
+capital = 1729
+
+set_research_slots = 2
+set_stability = 0.45
+set_war_support = 0.6
+set_convoys = 5
+
+set_country_flag = country_language_portuguese
+
+recruit_character = PTX_assembleia_compartes
+
+set_variable = { Russian_Influence = 0 }
+set_variable = { Chinese_Influence = 0.05 }
+set_variable = { American_Influence = 0.1 }
+set_variable = { European_Influence = 0.35 }
+set_variable = { PDO_Influence = 0 }
+set_variable = { Sovereign_Influence = 0.5 }
+
+	add_ideas = {
+		war_mobilization
+		low_conscription
+		medium_female_service
+		medium_academic
+		medium_farming
+		medium_poverty
+		medium_industry
+		low_military
+		low_society
+		POR_gdp_fix
+	}
+
+set_politics = {
+	ruling_party = libertarian_socialist
+	elections_allowed = no
+}
+set_popularities = {
+	libertarian_socialist = 44
+	social_liberal = 24
+	conservative = 18
+	social_democrat = 14
+}
+
+set_technology = {
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	motorised_infantry = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	gw_artillery = 1
+	basic_machine_tools = 1
+	fuel_silos = 1
+}

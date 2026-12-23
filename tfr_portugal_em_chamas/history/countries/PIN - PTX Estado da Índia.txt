@@ -1,0 +1,19 @@
+# Estado da Índia
+capital = 321
+
+set_research_slots = 2
+set_stability = 0.6
+set_war_support = 0.2
+set_convoys = 10
+
+set_country_flag = country_language_portuguese
+
+set_politics = {
+	ruling_party = conservative
+	elections_allowed = no
+}
+set_popularities = {
+	conservative = 60
+	social_democrat = 20
+	social_liberal = 20
+}

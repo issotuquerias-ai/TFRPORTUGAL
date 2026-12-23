@@ -1,0 +1,255 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+leader_traits = {
+	PTX_chefe_governo = {
+		random = no
+		political_power_factor = 0.05
+		stability_factor = 0.03
+	}
+	PTX_chefe_estado = {
+		random = no
+		political_power_factor = 0.03
+		stability_factor = 0.05
+	}
+	PTX_companheiro_vasco = {
+		random = no
+		war_support_factor = 0.08
+		industrial_capacity_factory = 0.03
+	}
+	PTX_general_monoculo = {
+		random = no
+		army_org_factor = 0.03
+		planning_speed = 0.05
+	}
+	PTX_paredes_de_vidro = {
+		random = no
+		drift_defence_factor = 0.15
+		political_power_factor = 0.08
+	}
+	PTX_oscar = {
+		random = no
+		planning_speed = 0.1
+		war_support_factor = 0.05
+	}
+	PTX_grande_educador = {
+		random = no
+		drift_defence_factor = 0.2
+		stability_factor = -0.03
+	}
+	PTX_botas = {
+		random = no
+		consumer_goods_factor = -0.02
+		drift_defence_factor = 0.15
+		research_speed_factor = -0.03
+	}
+	PTX_poeta_monforte = {
+		random = no
+		stability_factor = 0.04
+		trade_opinion_factor = -0.1
+	}
+	PTX_o_desejado = {
+		random = no
+		war_support_factor = 0.1
+		army_morale_factor = 0.05
+		stability_factor = 0.05
+	}
+	PTX_capitao = {
+		random = no
+		stability_factor = 0.08
+		army_morale_factor = 0.05
+	}
+	PTX_paladino = {
+		random = no
+		army_attack_factor = 0.03
+		war_support_factor = 0.08
+	}
+	PTX_obras_publicas = {
+		random = no
+		production_speed_buildings_factor = 0.08
+		consumer_goods_factor = 0.02
+	}
+	PTX_constituintes = {
+		random = no
+		stability_factor = 0.04
+		political_power_factor = 0.03
+	}
+	PTX_casa = {
+		random = no
+		stability_factor = 0.06
+		trade_opinion_factor = 0.05
+	}
+	PTX_assembleia = {
+		random = no
+		political_power_factor = -0.05
+		stability_factor = 0.05
+	}
+	PTX_mais_vida = {
+		random = no
+		research_speed_factor = 0.03
+		stability_factor = 0.06
+	}
+	PTX_primeira_pagina = {
+		random = no
+		political_power_factor = 0.08
+		opinion_gain_monthly_factor = 0.05
+	}
+	PTX_dez_anos_bruxelas = {
+		random = no
+		stability_factor = 0.04
+		trade_opinion_factor = 0.12
+	}
+	PTX_jacarta = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+		war_support_factor = 0.04
+	}
+	PTX_iberolux = {
+		random = no
+		trade_opinion_factor = 0.1
+		political_power_factor = 0.05
+	}
+	PTX_nova_iorque = {
+		random = no
+		opinion_gain_monthly_factor = 0.2
+		stability_factor = 0.04
+	}
+	PTX_recusou_marechal = {
+		random = no
+		stability_factor = 0.06
+		army_morale_factor = 0.05
+		political_power_factor = 0.03
+	}
+	PTX_punho = {
+		random = no
+		war_support_factor = 0.1
+		stability_factor = -0.08
+		army_attack_factor = 0.04
+	}
+	PTX_bombista = {
+		random = no
+		army_attack_factor = 0.06
+		political_power_factor = -0.1
+		drift_defence_factor = 0.25
+	}
+	PTX_juramento = {
+		random = no
+		special_forces_attack_factor = 0.08
+		war_support_factor = 0.06
+		stability_factor = -0.03
+	}
+	PTX_clandestinos = {
+		random = no
+		army_attack_factor = 0.05
+		drift_defence_factor = 0.2
+	}
+	PTX_pincelada = {
+		random = no
+		drift_defence_factor = 0.25
+		political_power_factor = 0.05
+		research_speed_factor = -0.03
+	}
+	PTX_assembleia_magna = {
+		random = no
+		political_power_factor = -0.08
+		war_support_factor = 0.1
+	}
+	PTX_moca = {
+		random = no
+		political_power_factor = 0.06
+		army_core_defence_factor = 0.05
+	}
+	PTX_giro = {
+		random = no
+		stability_factor = 0.06
+		army_org_factor = 0.04
+	}
+	PTX_caixa_dois = {
+		random = no
+		consumer_goods_factor = -0.03
+		stability_factor = -0.04
+		business_value_factor = 0.1
+	}
+	PTX_zona_neutra = {
+		random = no
+		stability_factor = 0.15
+		army_core_defence_factor = 0.2
+	}
+	PTX_nove_ilhas = {
+		random = no
+		stability_factor = 0.08
+		political_power_factor = 0.04
+	}
+	PTX_porto_seguro = {
+		random = no
+		consumer_goods_factor = -0.03
+		stability_factor = 0.05
+	}
+	PTX_lume = {
+		random = no
+		stability_factor = 0.12
+		army_core_defence_factor = 0.15
+	}
+	PTX_filologo = {
+		random = no
+		research_speed_factor = 0.05
+		stability_factor = 0.04
+	}
+	PTX_chefe_unico = {
+		random = no
+		political_power_factor = 0.12
+		stability_factor = 0.03
+		research_speed_factor = -0.05
+	}
+	PTX_assinatura = {
+		random = no
+		army_org_factor = 0.05
+		planning_speed = 0.08
+	}
+	PTX_voto = {
+		random = no
+		war_support_factor = 0.08
+		stability_factor = 0.05
+	}
+	PTX_toga = {
+		random = no
+		stability_factor = 0.08
+		political_power_factor = 0.05
+	}
+	PTX_forja = {
+		random = no
+		industrial_capacity_factory = 0.06
+		production_speed_buildings_factor = 0.05
+	}
+	PTX_cinzas = {
+		random = no
+		army_attack_factor = 0.08
+		stability_factor = -0.1
+	}
+	PTX_junta_golpista = {
+		random = no
+		political_power_factor = 0.08
+		stability_factor = -0.05
+		war_support_factor = 0.05
+	}
+	PTX_governo_geral = {
+		random = no
+		stability_factor = 0.05
+		political_power_factor = -0.05
+		drift_defence_factor = 0.1
+	}
+	PTX_regressado = {
+		random = no
+		stability_factor = 0.1
+		political_power_factor = 0.1
+		research_speed_factor = -0.05
+		drift_defence_factor = 0.25
+		consumer_goods_factor = -0.03
+	}
+	PTX_herdeiro = {
+		random = no
+		political_power_factor = 0.1
+		war_support_factor = 0.05
+		stability_factor = -0.03
+	}
+}

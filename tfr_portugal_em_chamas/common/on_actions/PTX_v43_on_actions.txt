@@ -1,0 +1,100 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_monthly_POR = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTR = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTV = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTJ = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTC = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTK = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTL = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTT = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTZ = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTS = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTE = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTQ = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTB = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTG = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTI = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTA = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTM = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTN = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+	on_monthly_PTW = {
+		effect = {
+			ptx_ul_mes = yes
+		}
+	}
+}

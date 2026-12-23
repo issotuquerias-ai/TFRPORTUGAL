@@ -1,0 +1,544 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+add_namespace = ptx
+
+country_event = {
+	id = ptx.1100
+	title = ptx.1100.t
+	desc = ptx.1100.d
+	picture = GFX_ptx_v43_ul_ang
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1100.o1
+		trigger = {
+			NOT = { country_exists = ANG }
+		}
+		ptx_ul_criar_ang = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1100.o2
+		trigger = {
+			NOT = { country_exists = ANG }
+			is_ai = no
+		}
+		ptx_ul_criar_ang = yes
+		ptx_ul_jogar_ang = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1100.o3
+		ptx_ul_integrar_ang = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1100.o4
+		ptx_ul_devolver_ang = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1101
+	title = ptx.1101.t
+	desc = ptx.1101.d
+	picture = GFX_ptx_v43_ul_mzb
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1101.o1
+		trigger = {
+			NOT = { country_exists = MZB }
+		}
+		ptx_ul_criar_mzb = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1101.o2
+		trigger = {
+			NOT = { country_exists = MZB }
+			is_ai = no
+		}
+		ptx_ul_criar_mzb = yes
+		ptx_ul_jogar_mzb = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1101.o3
+		ptx_ul_integrar_mzb = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1101.o4
+		ptx_ul_devolver_mzb = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1102
+	title = ptx.1102.t
+	desc = ptx.1102.d
+	picture = GFX_ptx_v43_ul_gnb
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1102.o1
+		trigger = {
+			NOT = { country_exists = GNB }
+		}
+		ptx_ul_criar_gnb = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1102.o2
+		trigger = {
+			NOT = { country_exists = GNB }
+			is_ai = no
+		}
+		ptx_ul_criar_gnb = yes
+		ptx_ul_jogar_gnb = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1102.o3
+		ptx_ul_integrar_gnb = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1102.o4
+		ptx_ul_devolver_gnb = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1103
+	title = ptx.1103.t
+	desc = ptx.1103.d
+	picture = GFX_ptx_v43_ul_cab
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1103.o1
+		trigger = {
+			NOT = { country_exists = CAB }
+		}
+		ptx_ul_criar_cab = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1103.o2
+		trigger = {
+			NOT = { country_exists = CAB }
+			is_ai = no
+		}
+		ptx_ul_criar_cab = yes
+		ptx_ul_jogar_cab = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1103.o3
+		ptx_ul_integrar_cab = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1103.o4
+		ptx_ul_devolver_cab = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1104
+	title = ptx.1104.t
+	desc = ptx.1104.d
+	picture = GFX_ptx_v43_ul_sao
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1104.o1
+		trigger = {
+			NOT = { country_exists = SAO }
+		}
+		ptx_ul_criar_sao = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1104.o2
+		trigger = {
+			NOT = { country_exists = SAO }
+			is_ai = no
+		}
+		ptx_ul_criar_sao = yes
+		ptx_ul_jogar_sao = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1104.o3
+		ptx_ul_integrar_sao = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1104.o4
+		ptx_ul_devolver_sao = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1105
+	title = ptx.1105.t
+	desc = ptx.1105.d
+	picture = GFX_ptx_v43_ul_eti
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1105.o1
+		trigger = {
+			NOT = { country_exists = ETI }
+		}
+		ptx_ul_criar_eti = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1105.o2
+		trigger = {
+			NOT = { country_exists = ETI }
+			is_ai = no
+		}
+		ptx_ul_criar_eti = yes
+		ptx_ul_jogar_eti = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1105.o3
+		ptx_ul_integrar_eti = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1105.o4
+		ptx_ul_devolver_eti = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1106
+	title = ptx.1106.t
+	desc = ptx.1106.d
+	picture = GFX_ptx_v43_ul_mac
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1106.o1
+		trigger = {
+			NOT = { country_exists = PMU }
+		}
+		ptx_ul_criar_mac = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1106.o2
+		trigger = {
+			NOT = { country_exists = PMU }
+			is_ai = no
+		}
+		ptx_ul_criar_mac = yes
+		ptx_ul_jogar_mac = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1106.o3
+		ptx_ul_integrar_mac = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1106.o4
+		ptx_ul_devolver_mac = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1107
+	title = ptx.1107.t
+	desc = ptx.1107.d
+	picture = GFX_ptx_v43_ul_pin
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1107.o1
+		trigger = {
+			NOT = { country_exists = PIN }
+		}
+		ptx_ul_criar_pin = yes
+		ai_chance = { base = 6 }
+	}
+
+	option = {
+		name = ptx.1107.o2
+		trigger = {
+			NOT = { country_exists = PIN }
+			is_ai = no
+		}
+		ptx_ul_criar_pin = yes
+		ptx_ul_jogar_pin = yes
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = ptx.1107.o3
+		ptx_ul_integrar_pin = yes
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1107.o4
+		ptx_ul_devolver_pin = yes
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+news_event = {
+	id = ptx.1110
+	title = ptx.1110.t
+	desc = ptx.1110.d
+	picture = GFX_ptx_v43_ul_imperio
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = ptx.1110.o1
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1111
+	title = ptx.1111.t
+	desc = ptx.1111.d
+	picture = GFX_Generic_Negotiations
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1111.o1
+		add_political_power = 25
+		add_stability = 0.02
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1112
+	title = ptx.1112.t
+	desc = ptx.1112.d
+	picture = GFX_generic_meeting_room
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1112.o1
+		add_political_power = 25
+		add_war_support = 0.02
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1113
+	title = ptx.1113.t
+	desc = ptx.1113.d
+	picture = GFX_Generic_Negotiations
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1113.o1
+		add_political_power = 15
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1120
+	title = ptx.1120.t
+	desc = ptx.1120.d
+	picture = GFX_ptx_v43_rg_vimieiro
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1120.o1
+		add_political_power = 50
+		ai_chance = { base = 2 }
+	}
+
+	option = {
+		name = ptx.1120.o2
+		add_stability = -0.03
+		add_popularity = { ideology = social_democrat popularity = 0.03 }
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1121
+	title = ptx.1121.t
+	desc = ptx.1121.d
+	picture = GFX_ptx_v43_rg_cadeira
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1121.o1
+		add_political_power = 25
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1122
+	title = ptx.1122.t
+	desc = ptx.1122.d
+	picture = GFX_Generic_Negotiations
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1122.o1
+		trigger = { owns_state = 729 }
+		FROM = { transfer_state = 729 }
+		FROM = { country_event = { id = ptx.1123 days = 1 } }
+		ai_chance = {
+			base = 4
+			modifier = {
+				add = 30
+				has_opinion = {
+					target = FROM
+					value > 50
+				}
+			}
+			modifier = {
+				add = 20
+				is_in_faction_with = FROM
+			}
+		}
+	}
+
+	option = {
+		name = ptx.1122.o2
+		FROM = { country_event = { id = ptx.1124 days = 1 } }
+		ai_chance = { base = 30 }
+	}
+}
+
+country_event = {
+	id = ptx.1123
+	title = ptx.1123.t
+	desc = ptx.1123.d
+	picture = GFX_Generic_Negotiations
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1123.o1
+		add_political_power = 50
+		add_stability = 0.03
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1124
+	title = ptx.1124.t
+	desc = ptx.1124.d
+	picture = GFX_Generic_Negotiations
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1124.o1
+		add_war_support = 0.03
+		ai_chance = { base = 1 }
+	}
+
+	option = {
+		name = ptx.1124.o2
+		add_political_power = 15
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.1125
+	title = ptx.1125.t
+	desc = ptx.1125.d
+	picture = GFX_ptx_v43_rg_fim
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.1125.o1
+		add_stability = 0.05
+		ai_chance = { base = 1 }
+	}
+}
+

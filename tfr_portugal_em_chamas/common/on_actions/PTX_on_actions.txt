@@ -1,0 +1,627 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = POR
+				}
+				POR = {
+					if = {
+						limit = {
+							NOT = { has_focus_tree = ptx_arvore_inicio }
+						}
+						load_focus_tree = { tree = ptx_arvore_inicio }
+					}
+					add_ideas = PTXI_feridas_troika
+					add_ideas = PTXI_interior_abandonado
+					add_ideas = PTXI_crise_habitacao
+					set_country_flag = ptx_submod
+					country_event = { id = ptx.1 days = 2 }
+				}
+			}
+		}
+	}
+	on_monthly_POR = {
+		effect = {
+			ptx_atualizar_lider = yes
+			if = {
+				limit = {
+					date > 2030.6.1
+					has_country_flag = ptx_mundial
+					NOT = { has_country_flag = ptx_mundial_jogado }
+					NOT = { has_country_flag = ptx_em_guerra_civil }
+				}
+				set_country_flag = ptx_mundial_jogado
+				country_event = { id = ptx.100 days = 12 }
+			}
+		}
+		random_events = {
+			100 = 0
+			4 = ptx.80
+			4 = ptx.81
+			4 = ptx.82
+			4 = ptx.83
+			4 = ptx.84
+			4 = ptx.85
+			4 = ptx.86
+			4 = ptx.87
+			4 = ptx.88
+			4 = ptx.89
+			4 = ptx.90
+			4 = ptx.91
+			4 = ptx.92
+			4 = ptx.93
+			4 = ptx.94
+			4 = ptx.95
+			4 = ptx.96
+			4 = ptx.177
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTR = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTV = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTJ = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTC = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTK = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTL = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTT = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTZ = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTS = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTE = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTQ = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTB = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTG = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTI = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTA = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTM = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTN = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_monthly_PTW = {
+		random_events = {
+			60 = 0
+			4 = ptx.330
+			4 = ptx.331
+			4 = ptx.332
+			4 = ptx.333
+			4 = ptx.334
+			4 = ptx.335
+			4 = ptx.336
+			4 = ptx.337
+			4 = ptx.338
+			4 = ptx.339
+			4 = ptx.340
+			4 = ptx.341
+		}
+	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = ptx_guerra_portuguesa
+					ROOT = { has_country_flag = ptx_fac }
+				}
+				set_global_flag = skip_default_capitulation
+				if = {
+					limit = {
+						FROM = { has_country_flag = ptx_fac }
+					}
+					FROM = { ptx_gc_rendicao = yes }
+				}
+				else = {
+					ROOT = {
+						random_other_country = {
+							limit = {
+								has_country_flag = ptx_fac
+								NOT = { has_country_flag = ptx_neutro }
+								has_war_with = ROOT
+							}
+							ptx_gc_rendicao = yes
+						}
+					}
+				}
+			}
+		}
+	}
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = ptx_guerra_portuguesa
+					ROOT = { has_country_flag = ptx_fac }
+					FROM = { has_country_flag = ptx_fac }
+				}
+				ROOT = {
+					transfer_navy = { target = FROM }
+				}
+			}
+		}
+	}
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = ptx_guerra_portuguesa
+					has_country_flag = ptx_fac
+					FROM = { has_country_flag = ptx_fac }
+					has_war_with = FROM
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 112 }
+						NOT = { has_global_flag = ptx_not_112 }
+					}
+					set_global_flag = { flag = ptx_not_112 days = 120 value = 1 }
+					news_event = { id = ptx.440 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 180 }
+						NOT = { has_global_flag = ptx_not_180 }
+					}
+					set_global_flag = { flag = ptx_not_180 days = 120 value = 1 }
+					news_event = { id = ptx.441 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1736 }
+						NOT = { has_global_flag = ptx_not_1736 }
+					}
+					set_global_flag = { flag = ptx_not_1736 days = 120 value = 1 }
+					news_event = { id = ptx.442 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1728 }
+						NOT = { has_global_flag = ptx_not_1728 }
+					}
+					set_global_flag = { flag = ptx_not_1728 days = 120 value = 1 }
+					news_event = { id = ptx.443 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1743 }
+						NOT = { has_global_flag = ptx_not_1743 }
+					}
+					set_global_flag = { flag = ptx_not_1743 days = 120 value = 1 }
+					news_event = { id = ptx.444 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1748 }
+						NOT = { has_global_flag = ptx_not_1748 }
+					}
+					set_global_flag = { flag = ptx_not_1748 days = 120 value = 1 }
+					news_event = { id = ptx.445 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1746 }
+						NOT = { has_global_flag = ptx_not_1746 }
+					}
+					set_global_flag = { flag = ptx_not_1746 days = 120 value = 1 }
+					news_event = { id = ptx.446 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1744 }
+						NOT = { has_global_flag = ptx_not_1744 }
+					}
+					set_global_flag = { flag = ptx_not_1744 days = 120 value = 1 }
+					news_event = { id = ptx.447 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1742 }
+						NOT = { has_global_flag = ptx_not_1742 }
+					}
+					set_global_flag = { flag = ptx_not_1742 days = 120 value = 1 }
+					news_event = { id = ptx.448 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 1741 }
+						NOT = { has_global_flag = ptx_not_1741 }
+					}
+					set_global_flag = { flag = ptx_not_1741 days = 120 value = 1 }
+					news_event = { id = ptx.449 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 181 }
+						NOT = { has_global_flag = ptx_not_181 }
+					}
+					set_global_flag = { flag = ptx_not_181 days = 120 value = 1 }
+					news_event = { id = ptx.450 hours = 5 }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 698 }
+						NOT = { has_global_flag = ptx_not_698 }
+					}
+					set_global_flag = { flag = ptx_not_698 days = 120 value = 1 }
+					news_event = { id = ptx.451 hours = 5 }
+				}
+			}
+		}
+	}
+	on_weekly_POR = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTR = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTV = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTJ = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTC = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTK = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTL = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTT = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTZ = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTS = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTE = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTQ = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTB = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTG = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTI = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTA = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTM = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTN = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+	on_weekly_PTW = {
+		effect = {
+			ptx_gc_semana = yes
+		}
+	}
+}

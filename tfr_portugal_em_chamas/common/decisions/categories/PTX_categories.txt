@@ -1,0 +1,405 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+PTX_cat_guerra = {
+	icon = PTX_cat_guerra
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_em_guerra_civil
+	}
+}
+
+PTX_cat_campanha = {
+	icon = PTX_cat_campanha
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		NOT = { has_country_flag = ptx_em_guerra_civil }
+		OR = {
+			has_government = social_democrat
+			has_government = social_liberal
+			has_government = market_liberal
+			has_government = conservative
+			has_government = libertarian_socialist
+			has_government = communist
+			has_government = authoritarian_democrat
+		}
+		NOT = { has_country_flag = ptx_em_campanha }
+		OR = {
+			has_completed_focus = PTX_ch_rua
+			has_completed_focus = PTX_hemiciclo
+			has_completed_focus = PTX_mocao_censura
+			has_completed_focus = PTX_orcamento
+			has_completed_focus = PTX_pais_esquecido
+			has_completed_focus = PTX_rua_treme
+		}
+	}
+}
+
+PTX_cat_fundos = {
+	icon = PTX_cat_fundos
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_completed_focus = PTX_bazuca
+	}
+}
+
+PTX_cat_lusofonia = {
+	icon = PTX_cat_lusofonia
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		OR = {
+			has_focus_tree = ptx_arvore_luso
+			has_focus_tree = ptx_arvore_mundo
+			has_focus_tree = ptx_arvore_quinto
+			has_focus_tree = ptx_arvore_abril
+			has_focus_tree = ptx_arvore_atlantico
+		}
+	}
+}
+
+PTX_cat_iberia = {
+	icon = PTX_cat_iberia
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		OR = {
+			has_country_flag = ptx_quer_iberia
+			has_focus_tree = ptx_arvore_iberia
+			has_focus_tree = ptx_arvore_hispania
+		}
+	}
+}
+
+PTX_cat_f_rep = {
+	icon = PTX_cat_f_rep
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_rep
+	}
+}
+
+PTX_cat_f_rev = {
+	icon = PTX_cat_f_rev
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_rev
+	}
+}
+
+PTX_cat_f_jun = {
+	icon = PTX_cat_f_jun
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_jun
+	}
+}
+
+PTX_cat_f_cor = {
+	icon = PTX_cat_f_cor
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_cor
+	}
+}
+
+PTX_cat_f_nac = {
+	icon = PTX_cat_f_nac
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_nac
+	}
+}
+
+PTX_cat_f_mal = {
+	icon = PTX_cat_f_mal
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_mal
+	}
+}
+
+PTX_cat_f_rec = {
+	icon = PTX_cat_f_rec
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_rec
+	}
+}
+
+PTX_cat_f_fp = {
+	icon = PTX_cat_f_fp
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_fp
+	}
+}
+
+PTX_cat_f_mrp = {
+	icon = PTX_cat_f_mrp
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_mrp
+	}
+}
+
+PTX_cat_f_est = {
+	icon = PTX_cat_f_est
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_est
+	}
+}
+
+PTX_cat_f_agr = {
+	icon = PTX_cat_f_agr
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_agr
+	}
+}
+
+PTX_cat_f_mz = {
+	icon = PTX_cat_f_mz
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_mz
+	}
+}
+
+PTX_cat_f_car = {
+	icon = PTX_cat_f_car
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_car
+	}
+}
+
+PTX_cat_f_fat = {
+	icon = PTX_cat_f_fat
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_fat
+	}
+}
+
+PTX_cat_f_aco = {
+	icon = PTX_cat_f_aco
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_aco
+	}
+}
+
+PTX_cat_f_mad = {
+	icon = PTX_cat_f_mad
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_mad
+	}
+}
+
+PTX_cat_f_bar = {
+	icon = PTX_cat_f_bar
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_bar
+	}
+}
+
+PTX_cat_f_mir = {
+	icon = PTX_cat_f_mir
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_f_mir
+	}
+}
+
+PTX_cat_pos = {
+	icon = PTX_cat_pos
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_depois_da_guerra
+	}
+}
+
+PTX_cat_conquista = {
+	icon = PTX_cat_conquista
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_depois_da_guerra
+	}
+}
+
+PTX_cat_governo = {
+	icon = PTX_cat_governo
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		original_tag = POR
+		NOT = { has_country_flag = ptx_em_guerra_civil }
+		NOT = { has_country_flag = ptx_depois_da_guerra }
+		OR = {
+			has_completed_focus = PTX_ad_agua
+			has_completed_focus = PTX_ad_emergencia_saude
+			has_completed_focus = PTX_ad_irs_jovem
+			has_completed_focus = PTX_ad_x_casas
+			has_completed_focus = PTX_aeroporto
+			has_completed_focus = PTX_alta_velocidade
+			has_completed_focus = PTX_bc_pacto_saude
+			has_completed_focus = PTX_bc_x_agua
+			has_completed_focus = PTX_bombeiros
+			has_completed_focus = PTX_cerebros_que_ficam
+			has_completed_focus = PTX_crise_casas
+			has_completed_focus = PTX_es_cooperativas
+			has_completed_focus = PTX_es_floresta
+			has_completed_focus = PTX_es_medico
+			has_completed_focus = PTX_grande_lago
+			has_completed_focus = PTX_il_turistas
+			has_completed_focus = PTX_il_x_tap
+			has_completed_focus = PTX_lay_off
+			has_completed_focus = PTX_litio
+			has_completed_focus = PTX_pais_esquecido
+			has_completed_focus = PTX_pc_alojamento
+			has_completed_focus = PTX_pc_salarios
+			has_completed_focus = PTX_ps_cem_mil_casas
+			has_completed_focus = PTX_ps_ferrovia
+			has_completed_focus = PTX_ps_mais_habitacao
+			has_completed_focus = PTX_ps_salario_minimo
+			has_completed_focus = PTX_ps_sns_executivo
+			has_completed_focus = PTX_ps_trabalho_digno
+			has_completed_focus = PTX_reforcar_sns
+			has_completed_focus = PTX_tamega
+			has_completed_focus = PTX_tap_vender
+			has_completed_focus = PTX_turismo
+			has_completed_focus = PTX_turismo_zero
+			has_completed_focus = PTX_verao_em_chamas
+		}
+	}
+}
+
+PTX_cat_eleicoes = {
+	icon = PTX_cat_eleicoes
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_em_campanha
+	}
+}
+
+PTX_cat_contra = {
+	icon = PTX_cat_contra
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_em_campanha
+		has_country_flag = ptx_el_fase2
+	}
+}
+
+PTX_cat_golpe = {
+	icon = PTX_cat_golpe
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		has_country_flag = ptx_conspiracao
+	}
+}
+
+PTX_cat_ultramar = {
+	icon = PTX_cat_ultramar
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		OR = {
+			original_tag = POR
+			has_country_flag = ptx_fac
+		}
+		has_country_flag = ptx_ul_algum
+	}
+}
+
+PTX_cat_provincia = {
+	icon = PTX_cat_provincia
+	allowed = {
+		OR = {
+			original_tag = ANG
+			original_tag = MZB
+			original_tag = GNB
+			original_tag = CAB
+			original_tag = SAO
+			original_tag = ETI
+			original_tag = PMU
+			original_tag = PIN
+		}
+	}
+	visible = {
+		has_country_flag = ptx_ul_provincia
+	}
+}
+
+PTX_cat_lados = {
+	icon = PTX_cat_guerra
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		is_ai = no
+		has_global_flag = ptx_escolher_lado
+		has_country_flag = ptx_fac
+	}
+}
+

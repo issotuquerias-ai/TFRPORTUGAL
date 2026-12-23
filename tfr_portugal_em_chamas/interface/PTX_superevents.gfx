@@ -1,0 +1,410 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ptx_se_pandemia"
+		texturefile = "gfx/super_events/PTX/pandemia.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_verao"
+		texturefile = "gfx/super_events/PTX/verao.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_queda"
+		texturefile = "gfx/super_events/PTX/queda.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_guerra"
+		texturefile = "gfx/super_events/PTX/guerra.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_paz"
+		texturefile = "gfx/super_events/PTX/paz.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_ps"
+		texturefile = "gfx/super_events/PTX/gov_ps.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_ad"
+		texturefile = "gfx/super_events/PTX/gov_ad.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_chega"
+		texturefile = "gfx/super_events/PTX/gov_chega.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_esquerda"
+		texturefile = "gfx/super_events/PTX/gov_esquerda.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_il"
+		texturefile = "gfx/super_events/PTX/gov_il.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_bloco"
+		texturefile = "gfx/super_events/PTX/gov_bloco.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_gov_pcp"
+		texturefile = "gfx/super_events/PTX/gov_pcp.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_cravos"
+		texturefile = "gfx/super_events/PTX/cravos.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_veraoquente"
+		texturefile = "gfx/super_events/PTX/veraoquente.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fp25"
+		texturefile = "gfx/super_events/PTX/fp25.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_quarteis"
+		texturefile = "gfx/super_events/PTX/quarteis.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_rei"
+		texturefile = "gfx/super_events/PTX/rei.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_abril"
+		texturefile = "gfx/super_events/PTX/abril.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_atlantico"
+		texturefile = "gfx/super_events/PTX/atlantico.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_europa"
+		texturefile = "gfx/super_events/PTX/europa.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_alianca"
+		texturefile = "gfx/super_events/PTX/alianca.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_quarta"
+		texturefile = "gfx/super_events/PTX/quarta.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_sidonio"
+		texturefile = "gfx/super_events/PTX/sidonio.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_futuro"
+		texturefile = "gfx/super_events/PTX/futuro.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_delgado"
+		texturefile = "gfx/super_events/PTX/delgado.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_novissimo"
+		texturefile = "gfx/super_events/PTX/novissimo.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_popular"
+		texturefile = "gfx/super_events/PTX/popular.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_cunhal"
+		texturefile = "gfx/super_events/PTX/cunhal.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_otelo"
+		texturefile = "gfx/super_events/PTX/otelo.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_mrpp"
+		texturefile = "gfx/super_events/PTX/mrpp.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_comuna"
+		texturefile = "gfx/super_events/PTX/comuna.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_iberia"
+		texturefile = "gfx/super_events/PTX/iberia.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_olivenca"
+		texturefile = "gfx/super_events/PTX/olivenca.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_lusofonia"
+		texturefile = "gfx/super_events/PTX/lusofonia.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_neutral"
+		texturefile = "gfx/super_events/PTX/neutral.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_reino"
+		texturefile = "gfx/super_events/PTX/reino.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_integral"
+		texturefile = "gfx/super_events/PTX/integral.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_encoberto"
+		texturefile = "gfx/super_events/PTX/encoberto.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_quinto"
+		texturefile = "gfx/super_events/PTX/quinto.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_mundial"
+		texturefile = "gfx/super_events/PTX/mundial.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_cadeira"
+		texturefile = "gfx/super_events/PTX/cadeira.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_cumprido"
+		texturefile = "gfx/super_events/PTX/fim_cumprido.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_europa"
+		texturefile = "gfx/super_events/PTX/fim_europa.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_mundo"
+		texturefile = "gfx/super_events/PTX/fim_mundo.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_iberia"
+		texturefile = "gfx/super_events/PTX/fim_iberia.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_revolucao"
+		texturefile = "gfx/super_events/PTX/fim_revolucao.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_sos"
+		texturefile = "gfx/super_events/PTX/fim_sos.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_rep"
+		texturefile = "gfx/super_events/PTX/v_rep.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_rev"
+		texturefile = "gfx/super_events/PTX/v_rev.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_jun"
+		texturefile = "gfx/super_events/PTX/v_jun.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_cor"
+		texturefile = "gfx/super_events/PTX/v_cor.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_nac"
+		texturefile = "gfx/super_events/PTX/v_nac.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_mal"
+		texturefile = "gfx/super_events/PTX/v_mal.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_rec"
+		texturefile = "gfx/super_events/PTX/v_rec.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_fp"
+		texturefile = "gfx/super_events/PTX/v_fp.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_mrp"
+		texturefile = "gfx/super_events/PTX/v_mrp.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_est"
+		texturefile = "gfx/super_events/PTX/v_est.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_agr"
+		texturefile = "gfx/super_events/PTX/v_agr.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_mz"
+		texturefile = "gfx/super_events/PTX/v_mz.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_car"
+		texturefile = "gfx/super_events/PTX/v_car.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_fat"
+		texturefile = "gfx/super_events/PTX/v_fat.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_aco"
+		texturefile = "gfx/super_events/PTX/v_aco.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_mad"
+		texturefile = "gfx/super_events/PTX/v_mad.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_bar"
+		texturefile = "gfx/super_events/PTX/v_bar.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_v_mir"
+		texturefile = "gfx/super_events/PTX/v_mir.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_regresso"
+		texturefile = "gfx/super_events/PTX/regresso.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_imperio"
+		texturefile = "gfx/super_events/PTX/imperio.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_ptx_se_fim_regresso"
+		texturefile = "gfx/super_events/PTX/fim_regresso.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

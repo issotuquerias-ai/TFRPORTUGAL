@@ -1,0 +1,30 @@
+state = {
+	id = 1743
+	name = "STATE_1743"
+	manpower = 820000
+	state_category = town
+
+	resources = {
+		steel = 9
+	}
+
+	history = {
+		owner = POR
+		add_core_of = POR
+		victory_points = { 970 6 }
+		victory_points = { 17091 4 }
+		victory_points = { 17092 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			970 = { naval_base = 3 }
+			17091 = { naval_base = 4 }
+		}
+	}
+
+	provinces = {
+		970 17091 17092 
+	}
+}

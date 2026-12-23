@@ -1,0 +1,3402 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ptx_se_pandemia_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_pandemia_imagem"
+			spriteType = "GFX_ptx_se_pandemia"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_pandemia_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_pandemia_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_pandemia_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_verao_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_verao_imagem"
+			spriteType = "GFX_ptx_se_verao"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_verao_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_verao_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_verao_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_queda_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_queda_imagem"
+			spriteType = "GFX_ptx_se_queda"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_queda_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_queda_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_queda_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_guerra_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_guerra_imagem"
+			spriteType = "GFX_ptx_se_guerra"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_guerra_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_guerra_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_guerra_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_paz_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_paz_imagem"
+			spriteType = "GFX_ptx_se_paz"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_paz_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_paz_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_paz_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_ps_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_ps_imagem"
+			spriteType = "GFX_ptx_se_gov_ps"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_ps_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_ps_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_ps_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_ad_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_ad_imagem"
+			spriteType = "GFX_ptx_se_gov_ad"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_ad_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_ad_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_ad_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_chega_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_chega_imagem"
+			spriteType = "GFX_ptx_se_gov_chega"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_chega_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_chega_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_chega_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_esquerda_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_esquerda_imagem"
+			spriteType = "GFX_ptx_se_gov_esquerda"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_esquerda_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_esquerda_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_esquerda_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_il_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_il_imagem"
+			spriteType = "GFX_ptx_se_gov_il"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_il_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_il_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_il_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_bloco_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_bloco_imagem"
+			spriteType = "GFX_ptx_se_gov_bloco"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_bloco_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_bloco_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_bloco_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_gov_pcp_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_gov_pcp_imagem"
+			spriteType = "GFX_ptx_se_gov_pcp"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_pcp_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_gov_pcp_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_gov_pcp_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_cravos_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_cravos_imagem"
+			spriteType = "GFX_ptx_se_cravos"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cravos_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cravos_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_cravos_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_veraoquente_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_veraoquente_imagem"
+			spriteType = "GFX_ptx_se_veraoquente"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_veraoquente_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_veraoquente_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_veraoquente_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fp25_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fp25_imagem"
+			spriteType = "GFX_ptx_se_fp25"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fp25_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fp25_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fp25_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_quarteis_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_quarteis_imagem"
+			spriteType = "GFX_ptx_se_quarteis"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quarteis_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quarteis_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_quarteis_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_rei_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_rei_imagem"
+			spriteType = "GFX_ptx_se_rei"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_rei_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_rei_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_rei_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_abril_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_abril_imagem"
+			spriteType = "GFX_ptx_se_abril"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_abril_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_abril_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_abril_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_atlantico_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_atlantico_imagem"
+			spriteType = "GFX_ptx_se_atlantico"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_atlantico_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_atlantico_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_atlantico_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_europa_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_europa_imagem"
+			spriteType = "GFX_ptx_se_europa"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_europa_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_europa_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_europa_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_alianca_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_alianca_imagem"
+			spriteType = "GFX_ptx_se_alianca"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_alianca_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_alianca_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_alianca_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_quarta_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_quarta_imagem"
+			spriteType = "GFX_ptx_se_quarta"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quarta_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quarta_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_quarta_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_sidonio_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_sidonio_imagem"
+			spriteType = "GFX_ptx_se_sidonio"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_sidonio_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_sidonio_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_sidonio_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_futuro_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_futuro_imagem"
+			spriteType = "GFX_ptx_se_futuro"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_futuro_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_futuro_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_futuro_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_delgado_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_delgado_imagem"
+			spriteType = "GFX_ptx_se_delgado"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_delgado_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_delgado_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_delgado_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_novissimo_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_novissimo_imagem"
+			spriteType = "GFX_ptx_se_novissimo"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_novissimo_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_novissimo_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_novissimo_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_popular_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_popular_imagem"
+			spriteType = "GFX_ptx_se_popular"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_popular_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_popular_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_popular_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_cunhal_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_cunhal_imagem"
+			spriteType = "GFX_ptx_se_cunhal"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cunhal_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cunhal_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_cunhal_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_otelo_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_otelo_imagem"
+			spriteType = "GFX_ptx_se_otelo"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_otelo_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_otelo_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_otelo_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_mrpp_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_mrpp_imagem"
+			spriteType = "GFX_ptx_se_mrpp"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_mrpp_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_mrpp_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_mrpp_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_comuna_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_comuna_imagem"
+			spriteType = "GFX_ptx_se_comuna"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_comuna_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_comuna_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_comuna_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_iberia_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_iberia_imagem"
+			spriteType = "GFX_ptx_se_iberia"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_iberia_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_iberia_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_iberia_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_olivenca_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_olivenca_imagem"
+			spriteType = "GFX_ptx_se_olivenca"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_olivenca_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_olivenca_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_olivenca_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_lusofonia_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_lusofonia_imagem"
+			spriteType = "GFX_ptx_se_lusofonia"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_lusofonia_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_lusofonia_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_lusofonia_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_neutral_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_neutral_imagem"
+			spriteType = "GFX_ptx_se_neutral"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_neutral_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_neutral_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_neutral_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_reino_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_reino_imagem"
+			spriteType = "GFX_ptx_se_reino"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_reino_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_reino_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_reino_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_integral_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_integral_imagem"
+			spriteType = "GFX_ptx_se_integral"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_integral_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_integral_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_integral_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_encoberto_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_encoberto_imagem"
+			spriteType = "GFX_ptx_se_encoberto"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_encoberto_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_encoberto_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_encoberto_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_quinto_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_quinto_imagem"
+			spriteType = "GFX_ptx_se_quinto"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quinto_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_quinto_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_quinto_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_mundial_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_mundial_imagem"
+			spriteType = "GFX_ptx_se_mundial"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_mundial_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_mundial_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_mundial_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_cadeira_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_cadeira_imagem"
+			spriteType = "GFX_ptx_se_cadeira"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cadeira_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_cadeira_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_cadeira_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_cumprido_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_cumprido_imagem"
+			spriteType = "GFX_ptx_se_fim_cumprido"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_cumprido_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_cumprido_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_cumprido_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_europa_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_europa_imagem"
+			spriteType = "GFX_ptx_se_fim_europa"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_europa_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_europa_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_europa_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_mundo_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_mundo_imagem"
+			spriteType = "GFX_ptx_se_fim_mundo"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_mundo_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_mundo_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_mundo_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_iberia_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_iberia_imagem"
+			spriteType = "GFX_ptx_se_fim_iberia"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_iberia_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_iberia_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_iberia_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_revolucao_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_revolucao_imagem"
+			spriteType = "GFX_ptx_se_fim_revolucao"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_revolucao_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_revolucao_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_revolucao_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_sos_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_sos_imagem"
+			spriteType = "GFX_ptx_se_fim_sos"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_sos_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_sos_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_sos_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_rep_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_rep_imagem"
+			spriteType = "GFX_ptx_se_v_rep"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rep_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rep_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_rep_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_rev_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_rev_imagem"
+			spriteType = "GFX_ptx_se_v_rev"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rev_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rev_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_rev_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_jun_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_jun_imagem"
+			spriteType = "GFX_ptx_se_v_jun"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_jun_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_jun_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_jun_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_cor_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_cor_imagem"
+			spriteType = "GFX_ptx_se_v_cor"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_cor_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_cor_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_cor_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_nac_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_nac_imagem"
+			spriteType = "GFX_ptx_se_v_nac"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_nac_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_nac_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_nac_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_mal_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_mal_imagem"
+			spriteType = "GFX_ptx_se_v_mal"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mal_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mal_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_mal_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_rec_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_rec_imagem"
+			spriteType = "GFX_ptx_se_v_rec"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rec_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_rec_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_rec_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_fp_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_fp_imagem"
+			spriteType = "GFX_ptx_se_v_fp"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_fp_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_fp_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_fp_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_mrp_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_mrp_imagem"
+			spriteType = "GFX_ptx_se_v_mrp"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mrp_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mrp_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_mrp_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_est_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_est_imagem"
+			spriteType = "GFX_ptx_se_v_est"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_est_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_est_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_est_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_agr_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_agr_imagem"
+			spriteType = "GFX_ptx_se_v_agr"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_agr_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_agr_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_agr_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_mz_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_mz_imagem"
+			spriteType = "GFX_ptx_se_v_mz"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mz_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mz_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_mz_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_car_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_car_imagem"
+			spriteType = "GFX_ptx_se_v_car"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_car_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_car_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_car_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_fat_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_fat_imagem"
+			spriteType = "GFX_ptx_se_v_fat"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_fat_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_fat_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_fat_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_aco_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_aco_imagem"
+			spriteType = "GFX_ptx_se_v_aco"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_aco_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_aco_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_aco_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_mad_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_mad_imagem"
+			spriteType = "GFX_ptx_se_v_mad"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mad_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mad_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_mad_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_bar_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_bar_imagem"
+			spriteType = "GFX_ptx_se_v_bar"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_bar_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_bar_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_bar_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_v_mir_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_v_mir_imagem"
+			spriteType = "GFX_ptx_se_v_mir"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mir_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_v_mir_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_v_mir_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_regresso_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_regresso_imagem"
+			spriteType = "GFX_ptx_se_regresso"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_regresso_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_regresso_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_regresso_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_imperio_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_imperio_imagem"
+			spriteType = "GFX_ptx_se_imperio"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_imperio_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_imperio_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_imperio_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+	containerWindowType = {
+		name = "ptx_se_fim_regresso_janela"
+		size = { width = 982 height = 594 }
+		position = { x = 0 y = 0 }
+		Orientation = center
+		Origo = center
+		clipping = no
+		moveable = yes
+		background = {
+			name = "ptx_se_fim_regresso_imagem"
+			spriteType = "GFX_ptx_se_fim_regresso"
+			position = { x = 0 y = 30 }
+		}
+		iconType = {
+			name = "Background"
+			spriteType = "GFX_Super_event_bg"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "ptx_se_titulo"
+			position = { x = 260 y = 20 }
+			font = "VCR02_20"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_regresso_t"
+			maxWidth = 490
+			maxHeight = 20
+			fixedsize = yes
+			format = center
+		}
+		instantTextBoxType = {
+			name = "ptx_se_citacao"
+			position = { x = 250 y = 435 }
+			font = "VCR02_16"
+			borderSize = { x = 0 y = 0 }
+			text = "ptx_se_fim_regresso_d"
+			maxWidth = 500
+			maxHeight = 100
+			fixedsize = yes
+			format = center
+		}
+		buttonType = {
+			name = "Super_Event_Close"
+			position = { x = 350 y = 585 }
+			buttonText = "ptx_se_fim_regresso_b"
+			buttonFont = "VCR02_16"
+			quadTextureSprite = "GFX_spacebar"
+			clicksound = click_ok
+		}
+	}
+
+}

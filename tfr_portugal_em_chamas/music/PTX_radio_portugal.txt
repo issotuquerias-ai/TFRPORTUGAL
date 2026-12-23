@@ -1,0 +1,334 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+music_station = "ptx_radio_portugal"
+
+music = {
+	song = "ptx_m_gymnopedie"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_verao_vivaldi"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_beethoven7"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_maria_da_fonte"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_ase"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_rosa"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_alianca_dem"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_novo_mundo"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_geringonca"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_choque"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_danubio"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_margem_sul"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_madrugada"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_montanha"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_chumbo"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_quarteis"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_rejouissance"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_abril"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_atlantico"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_alegria"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_thaxted"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_quarta"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_marcha_funebre"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_alla_marcia"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_delgado"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_toccata"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_internacional"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_cunhal"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_revolucionario"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_educador"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_marselhesa"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_capricho"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_espanha"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_lusofonia"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_gnossienne"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_reino"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_miserere"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_cold_song"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_quinto"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_mundial"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_cadeira"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_portuguesa"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_alegria_final"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_mundo_final"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_iberia_final"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_internacional_final"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "ptx_m_cravos_final"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+

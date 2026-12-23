@@ -1,0 +1,2302 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_PTXI_obra_feita"
+		texturefile = "gfx/interface/ideas/PTX/obra_feita.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_feridas_troika"
+		texturefile = "gfx/interface/ideas/PTX/feridas_troika.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_interior_abandonado"
+		texturefile = "gfx/interface/ideas/PTX/interior_abandonado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_interior_ouvido"
+		texturefile = "gfx/interface/ideas/PTX/interior_ouvido.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_confinamento"
+		texturefile = "gfx/interface/ideas/PTX/confinamento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_sns_reforcado"
+		texturefile = "gfx/interface/ideas/PTX/sns_reforcado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_sns_renovado"
+		texturefile = "gfx/interface/ideas/PTX/sns_renovado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_republica_em_crise"
+		texturefile = "gfx/interface/ideas/PTX/republica_em_crise.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_execucao_prr"
+		texturefile = "gfx/interface/ideas/PTX/execucao_prr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_energia_limpa"
+		texturefile = "gfx/interface/ideas/PTX/energia_limpa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_energia_soberana"
+		texturefile = "gfx/interface/ideas/PTX/energia_soberana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_alta_velocidade"
+		texturefile = "gfx/interface/ideas/PTX/alta_velocidade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_alqueva"
+		texturefile = "gfx/interface/ideas/PTX/alqueva.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_capital_tecnologica"
+		texturefile = "gfx/interface/ideas/PTX/capital_tecnologica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_industria_drones"
+		texturefile = "gfx/interface/ideas/PTX/industria_drones.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_milagre_portugues"
+		texturefile = "gfx/interface/ideas/PTX/milagre_portugues.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reforma_militar"
+		texturefile = "gfx/interface/ideas/PTX/reforma_militar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_brigada_intervencao"
+		texturefile = "gfx/interface/ideas/PTX/brigada_intervencao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comandos"
+		texturefile = "gfx/interface/ideas/PTX/comandos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_arma_submarina"
+		texturefile = "gfx/interface/ideas/PTX/arma_submarina.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_novos_cacas"
+		texturefile = "gfx/interface/ideas/PTX/novos_cacas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_servico_militar"
+		texturefile = "gfx/interface/ideas/PTX/servico_militar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fuzileiros"
+		texturefile = "gfx/interface/ideas/PTX/fuzileiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_plataforma_continental"
+		texturefile = "gfx/interface/ideas/PTX/plataforma_continental.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ciberdefesa"
+		texturefile = "gfx/interface/ideas/PTX/ciberdefesa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pequena_nacao"
+		texturefile = "gfx/interface/ideas/PTX/pequena_nacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pacto_abril"
+		texturefile = "gfx/interface/ideas/PTX/pacto_abril.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pacto_social"
+		texturefile = "gfx/interface/ideas/PTX/pacto_social.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pais_que_ficou"
+		texturefile = "gfx/interface/ideas/PTX/pais_que_ficou.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_habitacao_publica"
+		texturefile = "gfx/interface/ideas/PTX/habitacao_publica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_transparencia"
+		texturefile = "gfx/interface/ideas/PTX/transparencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_de_direito"
+		texturefile = "gfx/interface/ideas/PTX/estado_de_direito.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_voz_propria"
+		texturefile = "gfx/interface/ideas/PTX/voz_propria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_social"
+		texturefile = "gfx/interface/ideas/PTX/estado_social.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_europeismo"
+		texturefile = "gfx/interface/ideas/PTX/europeismo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_patria_europeia"
+		texturefile = "gfx/interface/ideas/PTX/patria_europeia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_europeu"
+		texturefile = "gfx/interface/ideas/PTX/exercito_europeu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_eixo_iberico"
+		texturefile = "gfx/interface/ideas/PTX/eixo_iberico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cidadania_europeia"
+		texturefile = "gfx/interface/ideas/PTX/cidadania_europeia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_choque_liberal"
+		texturefile = "gfx/interface/ideas/PTX/choque_liberal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cidade_aberta"
+		texturefile = "gfx/interface/ideas/PTX/cidade_aberta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_tigre_atlantico"
+		texturefile = "gfx/interface/ideas/PTX/tigre_atlantico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_escudo_atlantico"
+		texturefile = "gfx/interface/ideas/PTX/escudo_atlantico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_senhores_do_mar"
+		texturefile = "gfx/interface/ideas/PTX/senhores_do_mar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_zona_franca"
+		texturefile = "gfx/interface/ideas/PTX/zona_franca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nomadas_digitais"
+		texturefile = "gfx/interface/ideas/PTX/nomadas_digitais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_dois_por_cento"
+		texturefile = "gfx/interface/ideas/PTX/dois_por_cento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cabos_submarinos"
+		texturefile = "gfx/interface/ideas/PTX/cabos_submarinos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_praca_financeira"
+		texturefile = "gfx/interface/ideas/PTX/praca_financeira.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comando_oeiras"
+		texturefile = "gfx/interface/ideas/PTX/comando_oeiras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_lusofonia"
+		texturefile = "gfx/interface/ideas/PTX/lusofonia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_velha_alianca"
+		texturefile = "gfx/interface/ideas/PTX/velha_alianca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_prec"
+		texturefile = "gfx/interface/ideas/PTX/prec.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_poder_popular"
+		texturefile = "gfx/interface/ideas/PTX/poder_popular.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comuna"
+		texturefile = "gfx/interface/ideas/PTX/comuna.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_centralismo_democratico"
+		texturefile = "gfx/interface/ideas/PTX/centralismo_democratico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_republica_popular"
+		texturefile = "gfx/interface/ideas/PTX/republica_popular.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reforma_agraria"
+		texturefile = "gfx/interface/ideas/PTX/reforma_agraria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_controlo_operario"
+		texturefile = "gfx/interface/ideas/PTX/controlo_operario.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_soldados_unidos"
+		texturefile = "gfx/interface/ideas/PTX/soldados_unidos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_povo"
+		texturefile = "gfx/interface/ideas/PTX/exercito_povo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_milicias_populares"
+		texturefile = "gfx/interface/ideas/PTX/milicias_populares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_democracia_rede"
+		texturefile = "gfx/interface/ideas/PTX/democracia_rede.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_vigilancia"
+		texturefile = "gfx/interface/ideas/PTX/vigilancia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_lei_marcial"
+		texturefile = "gfx/interface/ideas/PTX/lei_marcial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_recolher"
+		texturefile = "gfx/interface/ideas/PTX/recolher.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_maior_novo"
+		texturefile = "gfx/interface/ideas/PTX/estado_maior_novo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exame_previo"
+		texturefile = "gfx/interface/ideas/PTX/exame_previo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_tribunais_militares"
+		texturefile = "gfx/interface/ideas/PTX/tribunais_militares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_transicao_vigiada"
+		texturefile = "gfx/interface/ideas/PTX/transicao_vigiada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_quarta_republica"
+		texturefile = "gfx/interface/ideas/PTX/quarta_republica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_presidencia_forte"
+		texturefile = "gfx/interface/ideas/PTX/presidencia_forte.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_dever_civico"
+		texturefile = "gfx/interface/ideas/PTX/dever_civico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_soberania_primeiro"
+		texturefile = "gfx/interface/ideas/PTX/soberania_primeiro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_corporativo"
+		texturefile = "gfx/interface/ideas/PTX/estado_corporativo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_novissimo"
+		texturefile = "gfx/interface/ideas/PTX/estado_novissimo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_policia_vigilancia"
+		texturefile = "gfx/interface/ideas/PTX/policia_vigilancia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_licao_de_salazar"
+		texturefile = "gfx/interface/ideas/PTX/licao_de_salazar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mocidade"
+		texturefile = "gfx/interface/ideas/PTX/mocidade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_monarquia_restaurada"
+		texturefile = "gfx/interface/ideas/PTX/monarquia_restaurada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rei_arbitro"
+		texturefile = "gfx/interface/ideas/PTX/rei_arbitro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reino_liberal"
+		texturefile = "gfx/interface/ideas/PTX/reino_liberal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_camara_pares"
+		texturefile = "gfx/interface/ideas/PTX/camara_pares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_casa_civil"
+		texturefile = "gfx/interface/ideas/PTX/casa_civil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ordens_militares"
+		texturefile = "gfx/interface/ideas/PTX/ordens_militares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ordem_de_cristo"
+		texturefile = "gfx/interface/ideas/PTX/ordem_de_cristo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_diplomacia_dinastica"
+		texturefile = "gfx/interface/ideas/PTX/diplomacia_dinastica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_integralismo"
+		texturefile = "gfx/interface/ideas/PTX/integralismo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_poder_moderador"
+		texturefile = "gfx/interface/ideas/PTX/poder_moderador.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_o_desejado"
+		texturefile = "gfx/interface/ideas/PTX/o_desejado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_quinto_imperio"
+		texturefile = "gfx/interface/ideas/PTX/quinto_imperio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_naus_grafeno"
+		texturefile = "gfx/interface/ideas/PTX/naus_grafeno.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_luto_incendios"
+		texturefile = "gfx/interface/ideas/PTX/luto_incendios.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_suspeita"
+		texturefile = "gfx/interface/ideas/PTX/suspeita.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_limpeza_geral"
+		texturefile = "gfx/interface/ideas/PTX/limpeza_geral.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_greve_geral"
+		texturefile = "gfx/interface/ideas/PTX/greve_geral.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_regioes"
+		texturefile = "gfx/interface/ideas/PTX/regioes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_litio_publico"
+		texturefile = "gfx/interface/ideas/PTX/litio_publico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_guerra_ibe"
+		texturefile = "gfx/interface/ideas/PTX/guerra_ibe.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_santos_populares"
+		texturefile = "gfx/interface/ideas/PTX/santos_populares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_orgulho_nacional"
+		texturefile = "gfx/interface/ideas/PTX/orgulho_nacional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_crise_habitacao"
+		texturefile = "gfx/interface/ideas/PTX/crise_habitacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_habitacao_travada"
+		texturefile = "gfx/interface/ideas/PTX/habitacao_travada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_construir_portugal"
+		texturefile = "gfx/interface/ideas/PTX/construir_portugal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_contas_saradas"
+		texturefile = "gfx/interface/ideas/PTX/contas_saradas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_novo_aeroporto"
+		texturefile = "gfx/interface/ideas/PTX/novo_aeroporto.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_tap_publica"
+		texturefile = "gfx/interface/ideas/PTX/tap_publica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bombeiros"
+		texturefile = "gfx/interface/ideas/PTX/bombeiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_governo_ps"
+		texturefile = "gfx/interface/ideas/PTX/governo_ps.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_creche_feliz"
+		texturefile = "gfx/interface/ideas/PTX/creche_feliz.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_trabalho_digno"
+		texturefile = "gfx/interface/ideas/PTX/trabalho_digno.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_plano_ferroviario"
+		texturefile = "gfx/interface/ideas/PTX/plano_ferroviario.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ala_esquerda"
+		texturefile = "gfx/interface/ideas/PTX/ala_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ala_moderada"
+		texturefile = "gfx/interface/ideas/PTX/ala_moderada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_concertacao"
+		texturefile = "gfx/interface/ideas/PTX/concertacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_portugues_bruxelas"
+		texturefile = "gfx/interface/ideas/PTX/portugues_bruxelas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_soares"
+		texturefile = "gfx/interface/ideas/PTX/legado_soares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_governo_ad"
+		texturefile = "gfx/interface/ideas/PTX/governo_ad.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_irs_jovem"
+		texturefile = "gfx/interface/ideas/PTX/irs_jovem.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reforma_estado"
+		texturefile = "gfx/interface/ideas/PTX/reforma_estado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agua_que_une"
+		texturefile = "gfx/interface/ideas/PTX/agua_que_une.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pactos_regime"
+		texturefile = "gfx/interface/ideas/PTX/pactos_regime.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_maioria_direita"
+		texturefile = "gfx/interface/ideas/PTX/maioria_direita.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_natalidade"
+		texturefile = "gfx/interface/ideas/PTX/natalidade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_sa_carneiro"
+		texturefile = "gfx/interface/ideas/PTX/legado_sa_carneiro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_governo_chega"
+		texturefile = "gfx/interface/ideas/PTX/governo_chega.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_combate_corrupcao"
+		texturefile = "gfx/interface/ideas/PTX/combate_corrupcao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_revisao_constitucional"
+		texturefile = "gfx/interface/ideas/PTX/revisao_constitucional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_geringonca"
+		texturefile = "gfx/interface/ideas/PTX/geringonca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rendimento_basico"
+		texturefile = "gfx/interface/ideas/PTX/rendimento_basico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_passe_verde"
+		texturefile = "gfx/interface/ideas/PTX/passe_verde.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_energia_publica"
+		texturefile = "gfx/interface/ideas/PTX/energia_publica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_justica_climatica"
+		texturefile = "gfx/interface/ideas/PTX/justica_climatica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_desobediencia"
+		texturefile = "gfx/interface/ideas/PTX/desobediencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_governo_il"
+		texturefile = "gfx/interface/ideas/PTX/governo_il.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_licenciamento_zero"
+		texturefile = "gfx/interface/ideas/PTX/licenciamento_zero.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_justica_rapida"
+		texturefile = "gfx/interface/ideas/PTX/justica_rapida.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estonia_do_sul"
+		texturefile = "gfx/interface/ideas/PTX/estonia_do_sul.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_escada_social"
+		texturefile = "gfx/interface/ideas/PTX/escada_social.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_orcamento_simples"
+		texturefile = "gfx/interface/ideas/PTX/orcamento_simples.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bloco_central"
+		texturefile = "gfx/interface/ideas/PTX/bloco_central.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reforma_eleitoral"
+		texturefile = "gfx/interface/ideas/PTX/reforma_eleitoral.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_independentes"
+		texturefile = "gfx/interface/ideas/PTX/independentes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aparelho_partilhado"
+		texturefile = "gfx/interface/ideas/PTX/aparelho_partilhado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legislatura_completa"
+		texturefile = "gfx/interface/ideas/PTX/legislatura_completa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_democracia_avancada"
+		texturefile = "gfx/interface/ideas/PTX/democracia_avancada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cgtp"
+		texturefile = "gfx/interface/ideas/PTX/cgtp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_preparar_escudo"
+		texturefile = "gfx/interface/ideas/PTX/preparar_escudo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_paredes_vidro"
+		texturefile = "gfx/interface/ideas/PTX/paredes_vidro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_conselho_revolucao"
+		texturefile = "gfx/interface/ideas/PTX/conselho_revolucao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_contra_revolucao"
+		texturefile = "gfx/interface/ideas/PTX/contra_revolucao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_anos_de_chumbo"
+		texturefile = "gfx/interface/ideas/PTX/anos_de_chumbo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_intendencia"
+		texturefile = "gfx/interface/ideas/PTX/intendencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_pintasilgo"
+		texturefile = "gfx/interface/ideas/PTX/legado_pintasilgo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_plataforma_publica"
+		texturefile = "gfx/interface/ideas/PTX/plataforma_publica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fontismo"
+		texturefile = "gfx/interface/ideas/PTX/fontismo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_porto_espacial"
+		texturefile = "gfx/interface/ideas/PTX/porto_espacial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nuvens_sines"
+		texturefile = "gfx/interface/ideas/PTX/nuvens_sines.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mercado_comum"
+		texturefile = "gfx/interface/ideas/PTX/mercado_comum.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_orgulho_lingua"
+		texturefile = "gfx/interface/ideas/PTX/orgulho_lingua.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_tesouro_comum"
+		texturefile = "gfx/interface/ideas/PTX/tesouro_comum.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_constituicao_europeia"
+		texturefile = "gfx/interface/ideas/PTX/constituicao_europeia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_guarda_costeira"
+		texturefile = "gfx/interface/ideas/PTX/guarda_costeira.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comunidade_lusofona"
+		texturefile = "gfx/interface/ideas/PTX/comunidade_lusofona.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cidadania_lusofona"
+		texturefile = "gfx/interface/ideas/PTX/cidadania_lusofona.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mercado_lusofono"
+		texturefile = "gfx/interface/ideas/PTX/mercado_lusofono.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_forca_lusofona"
+		texturefile = "gfx/interface/ideas/PTX/forca_lusofona.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_causa_timor"
+		texturefile = "gfx/interface/ideas/PTX/causa_timor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_convidada_galega"
+		texturefile = "gfx/interface/ideas/PTX/convidada_galega.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_agostinho"
+		texturefile = "gfx/interface/ideas/PTX/legado_agostinho.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mundo_portugues"
+		texturefile = "gfx/interface/ideas/PTX/mundo_portugues.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_iberismo"
+		texturefile = "gfx/interface/ideas/PTX/iberismo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comboio_iberico"
+		texturefile = "gfx/interface/ideas/PTX/comboio_iberico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rede_iberica"
+		texturefile = "gfx/interface/ideas/PTX/rede_iberica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_olivenca_federal"
+		texturefile = "gfx/interface/ideas/PTX/olivenca_federal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_saramago"
+		texturefile = "gfx/interface/ideas/PTX/legado_saramago.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_uniao_iberica"
+		texturefile = "gfx/interface/ideas/PTX/uniao_iberica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_neutralidade"
+		texturefile = "gfx/interface/ideas/PTX/neutralidade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_sede_onu"
+		texturefile = "gfx/interface/ideas/PTX/sede_onu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bancos_discretos"
+		texturefile = "gfx/interface/ideas/PTX/bancos_discretos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_neutralidade_armada"
+		texturefile = "gfx/interface/ideas/PTX/neutralidade_armada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_terra_de_abrigo"
+		texturefile = "gfx/interface/ideas/PTX/terra_de_abrigo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_porto_franco"
+		texturefile = "gfx/interface/ideas/PTX/porto_franco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_navios_hospital"
+		texturefile = "gfx/interface/ideas/PTX/navios_hospital.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_aristides"
+		texturefile = "gfx/interface/ideas/PTX/legado_aristides.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_neutralidade_perpetua"
+		texturefile = "gfx/interface/ideas/PTX/neutralidade_perpetua.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_republica_em_obras"
+		texturefile = "gfx/interface/ideas/PTX/republica_em_obras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_presidencia_executiva"
+		texturefile = "gfx/interface/ideas/PTX/presidencia_executiva.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_deputado_com_morada"
+		texturefile = "gfx/interface/ideas/PTX/deputado_com_morada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_limite_mandatos"
+		texturefile = "gfx/interface/ideas/PTX/limite_mandatos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_policia_unificada"
+		texturefile = "gfx/interface/ideas/PTX/policia_unificada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_servico_civico"
+		texturefile = "gfx/interface/ideas/PTX/servico_civico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_contrapesos"
+		texturefile = "gfx/interface/ideas/PTX/contrapesos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_quarta_republica_civil"
+		texturefile = "gfx/interface/ideas/PTX/quarta_republica_civil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_cunhal"
+		texturefile = "gfx/interface/ideas/PTX/legado_cunhal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_otelo"
+		texturefile = "gfx/interface/ideas/PTX/legado_otelo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_copcon"
+		texturefile = "gfx/interface/ideas/PTX/copcon.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_linha_vermelha"
+		texturefile = "gfx/interface/ideas/PTX/linha_vermelha.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_legado_arnaldo"
+		texturefile = "gfx/interface/ideas/PTX/legado_arnaldo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_depuracao"
+		texturefile = "gfx/interface/ideas/PTX/depuracao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_guardas_vermelhos"
+		texturefile = "gfx/interface/ideas/PTX/guardas_vermelhos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pensamento_matos"
+		texturefile = "gfx/interface/ideas/PTX/pensamento_matos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_republica_vermelha"
+		texturefile = "gfx/interface/ideas/PTX/republica_vermelha.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_partidos_autorizados"
+		texturefile = "gfx/interface/ideas/PTX/partidos_autorizados.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_tutela_militar"
+		texturefile = "gfx/interface/ideas/PTX/tutela_militar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_general_sem_medo"
+		texturefile = "gfx/interface/ideas/PTX/general_sem_medo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_contas_do_professor"
+		texturefile = "gfx/interface/ideas/PTX/contas_do_professor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_lapis_azul"
+		texturefile = "gfx/interface/ideas/PTX/lapis_azul.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_campo_sem_nome"
+		texturefile = "gfx/interface/ideas/PTX/campo_sem_nome.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_oposicao_de_sua_majestade"
+		texturefile = "gfx/interface/ideas/PTX/oposicao_de_sua_majestade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_primos_brasil"
+		texturefile = "gfx/interface/ideas/PTX/primos_brasil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cavaleiros"
+		texturefile = "gfx/interface/ideas/PTX/cavaleiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_trovas"
+		texturefile = "gfx/interface/ideas/PTX/trovas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bateria_tamega"
+		texturefile = "gfx/interface/ideas/PTX/bateria_tamega.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cortica"
+		texturefile = "gfx/interface/ideas/PTX/cortica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_semicondutores"
+		texturefile = "gfx/interface/ideas/PTX/semicondutores.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_economia_azul"
+		texturefile = "gfx/interface/ideas/PTX/economia_azul.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_modelo_amalia"
+		texturefile = "gfx/interface/ideas/PTX/modelo_amalia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fundo_soberano"
+		texturefile = "gfx/interface/ideas/PTX/fundo_soberano.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_decada_ganha"
+		texturefile = "gfx/interface/ideas/PTX/decada_ganha.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_paraquedistas"
+		texturefile = "gfx/interface/ideas/PTX/paraquedistas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_leopardos"
+		texturefile = "gfx/interface/ideas/PTX/leopardos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_capacetes_azuis"
+		texturefile = "gfx/interface/ideas/PTX/capacetes_azuis.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_constelacao"
+		texturefile = "gfx/interface/ideas/PTX/constelacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_kc390"
+		texturefile = "gfx/interface/ideas/PTX/kc390.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_operacoes_especiais"
+		texturefile = "gfx/interface/ideas/PTX/operacoes_especiais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_artilharia"
+		texturefile = "gfx/interface/ideas/PTX/artilharia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_caca_quinta_geracao"
+		texturefile = "gfx/interface/ideas/PTX/caca_quinta_geracao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_caca_europeu"
+		texturefile = "gfx/interface/ideas/PTX/caca_europeu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_defesa_antiaerea"
+		texturefile = "gfx/interface/ideas/PTX/defesa_antiaerea.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reserva_territorial"
+		texturefile = "gfx/interface/ideas/PTX/reserva_territorial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fragatas_novas"
+		texturefile = "gfx/interface/ideas/PTX/fragatas_novas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_escola_sagres"
+		texturefile = "gfx/interface/ideas/PTX/escola_sagres.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_casa_arrumada"
+		texturefile = "gfx/interface/ideas/PTX/casa_arrumada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_regresso"
+		texturefile = "gfx/interface/ideas/PTX/regresso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_febre_mundial"
+		texturefile = "gfx/interface/ideas/PTX/febre_mundial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agosto_sem_fumo"
+		texturefile = "gfx/interface/ideas/PTX/agosto_sem_fumo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_portugal_cumprido"
+		texturefile = "gfx/interface/ideas/PTX/portugal_cumprido.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_candidata_capital"
+		texturefile = "gfx/interface/ideas/PTX/candidata_capital.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_capital_europa"
+		texturefile = "gfx/interface/ideas/PTX/capital_europa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nove_bandeiras"
+		texturefile = "gfx/interface/ideas/PTX/nove_bandeiras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cabos_lusofonos"
+		texturefile = "gfx/interface/ideas/PTX/cabos_lusofonos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mediador_lusofono"
+		texturefile = "gfx/interface/ideas/PTX/mediador_lusofono.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mundo_em_portugues"
+		texturefile = "gfx/interface/ideas/PTX/mundo_em_portugues.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_um_ano_casados"
+		texturefile = "gfx/interface/ideas/PTX/um_ano_casados.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_seis_estados"
+		texturefile = "gfx/interface/ideas/PTX/seis_estados.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_hispania"
+		texturefile = "gfx/interface/ideas/PTX/hispania.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_revolucao_mundial"
+		texturefile = "gfx/interface/ideas/PTX/revolucao_mundial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_internacional"
+		texturefile = "gfx/interface/ideas/PTX/internacional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_paz_dos_povos"
+		texturefile = "gfx/interface/ideas/PTX/paz_dos_povos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_terra_sem_amos"
+		texturefile = "gfx/interface/ideas/PTX/terra_sem_amos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_linha_rio_maior"
+		texturefile = "gfx/interface/ideas/PTX/linha_rio_maior.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pontes_do_tejo"
+		texturefile = "gfx/interface/ideas/PTX/pontes_do_tejo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_guerra_das_serras"
+		texturefile = "gfx/interface/ideas/PTX/guerra_das_serras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_senhas"
+		texturefile = "gfx/interface/ideas/PTX/senhas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_zona_neutra"
+		texturefile = "gfx/interface/ideas/PTX/zona_neutra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ligas_camponesas"
+		texturefile = "gfx/interface/ideas/PTX/ligas_camponesas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_popular"
+		texturefile = "gfx/interface/ideas/PTX/exercito_popular.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comandos_na_frente"
+		texturefile = "gfx/interface/ideas/PTX/comandos_na_frente.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_plano_estado_maior"
+		texturefile = "gfx/interface/ideas/PTX/plano_estado_maior.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cidade_invicta"
+		texturefile = "gfx/interface/ideas/PTX/cidade_invicta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_frente_republicana"
+		texturefile = "gfx/interface/ideas/PTX/frente_republicana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ofensiva_final"
+		texturefile = "gfx/interface/ideas/PTX/ofensiva_final.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_um_so_cemiterio"
+		texturefile = "gfx/interface/ideas/PTX/um_so_cemiterio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ceu_por_nossa_conta"
+		texturefile = "gfx/interface/ideas/PTX/ceu_por_nossa_conta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estradas_cortadas"
+		texturefile = "gfx/interface/ideas/PTX/estradas_cortadas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_campeoes_do_mundo"
+		texturefile = "gfx/interface/ideas/PTX/campeoes_do_mundo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_balcao_unico"
+		texturefile = "gfx/interface/ideas/PTX/balcao_unico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nevoeiro_perpetuo"
+		texturefile = "gfx/interface/ideas/PTX/nevoeiro_perpetuo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_imperio_da_crianca"
+		texturefile = "gfx/interface/ideas/PTX/imperio_da_crianca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_senhor_falta_cumprir"
+		texturefile = "gfx/interface/ideas/PTX/senhor_falta_cumprir.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_orgulhosamente_sos"
+		texturefile = "gfx/interface/ideas/PTX/orgulhosamente_sos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_costa_vigiada"
+		texturefile = "gfx/interface/ideas/PTX/costa_vigiada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_liberdade_outra_vez"
+		texturefile = "gfx/interface/ideas/PTX/liberdade_outra_vez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cada_terra"
+		texturefile = "gfx/interface/ideas/PTX/cada_terra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_muros_da_terra"
+		texturefile = "gfx/interface/ideas/PTX/muros_da_terra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_sargentos"
+		texturefile = "gfx/interface/ideas/PTX/sargentos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_carrinhas"
+		texturefile = "gfx/interface/ideas/PTX/carrinhas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_drones_casamento"
+		texturefile = "gfx/interface/ideas/PTX/drones_casamento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_combate_noturno"
+		texturefile = "gfx/interface/ideas/PTX/combate_noturno.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comboio_blindado"
+		texturefile = "gfx/interface/ideas/PTX/comboio_blindado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_guarda_de_bairro"
+		texturefile = "gfx/interface/ideas/PTX/guarda_de_bairro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_olhos_de_madrid"
+		texturefile = "gfx/interface/ideas/PTX/olhos_de_madrid.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reconhecimento"
+		texturefile = "gfx/interface/ideas/PTX/reconhecimento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gasoleo_de_sines"
+		texturefile = "gfx/interface/ideas/PTX/gasoleo_de_sines.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pista_de_beja"
+		texturefile = "gfx/interface/ideas/PTX/pista_de_beja.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_selo_branco"
+		texturefile = "gfx/interface/ideas/PTX/selo_branco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_novembro"
+		texturefile = "gfx/interface/ideas/PTX/novembro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_justica_de_fafe"
+		texturefile = "gfx/interface/ideas/PTX/justica_de_fafe.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nem_um_nem_outro"
+		texturefile = "gfx/interface/ideas/PTX/nem_um_nem_outro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_lhengua"
+		texturefile = "gfx/interface/ideas/PTX/lhengua.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pauliteiros"
+		texturefile = "gfx/interface/ideas/PTX/pauliteiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_burros"
+		texturefile = "gfx/interface/ideas/PTX/burros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_verao_quente"
+		texturefile = "gfx/interface/ideas/PTX/verao_quente.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_luto_academico"
+		texturefile = "gfx/interface/ideas/PTX/luto_academico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_campinos"
+		texturefile = "gfx/interface/ideas/PTX/campinos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_forno_aceso"
+		texturefile = "gfx/interface/ideas/PTX/forno_aceso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_touro_capitao"
+		texturefile = "gfx/interface/ideas/PTX/touro_capitao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pais_em_obras"
+		texturefile = "gfx/interface/ideas/PTX/pais_em_obras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_calcada_nova"
+		texturefile = "gfx/interface/ideas/PTX/calcada_nova.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_remendado"
+		texturefile = "gfx/interface/ideas/PTX/exercito_remendado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cadeira_que_faltava"
+		texturefile = "gfx/interface/ideas/PTX/cadeira_que_faltava.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_inteiro"
+		texturefile = "gfx/interface/ideas/PTX/exercito_inteiro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nacao_por_turnos"
+		texturefile = "gfx/interface/ideas/PTX/nacao_por_turnos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_quinhentas_cooperativas"
+		texturefile = "gfx/interface/ideas/PTX/quinhentas_cooperativas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_plano_cumprido"
+		texturefile = "gfx/interface/ideas/PTX/plano_cumprido.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_dinamizacao_cultural"
+		texturefile = "gfx/interface/ideas/PTX/dinamizacao_cultural.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_oficiais_com_mandato"
+		texturefile = "gfx/interface/ideas/PTX/oficiais_com_mandato.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercito_popular_regular"
+		texturefile = "gfx/interface/ideas/PTX/exercito_popular_regular.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_povo_em_armas"
+		texturefile = "gfx/interface/ideas/PTX/povo_em_armas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ordem_e_cimento"
+		texturefile = "gfx/interface/ideas/PTX/ordem_e_cimento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_obras_publicas_militares"
+		texturefile = "gfx/interface/ideas/PTX/obras_publicas_militares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_olho_da_junta"
+		texturefile = "gfx/interface/ideas/PTX/olho_da_junta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comandos_de_ferro"
+		texturefile = "gfx/interface/ideas/PTX/comandos_de_ferro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_contas_de_quartel"
+		texturefile = "gfx/interface/ideas/PTX/contas_de_quartel.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_poucos_e_bons"
+		texturefile = "gfx/interface/ideas/PTX/poucos_e_bons.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_divisao_por_distrito"
+		texturefile = "gfx/interface/ideas/PTX/divisao_por_distrito.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_recibos_do_rei"
+		texturefile = "gfx/interface/ideas/PTX/recibos_do_rei.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fontismo_ii"
+		texturefile = "gfx/interface/ideas/PTX/fontismo_ii.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_coroa_com_recibo"
+		texturefile = "gfx/interface/ideas/PTX/coroa_com_recibo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cacadores_do_reino"
+		texturefile = "gfx/interface/ideas/PTX/cacadores_do_reino.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aliados_de_sempre"
+		texturefile = "gfx/interface/ideas/PTX/aliados_de_sempre.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_so_com_o_nosso"
+		texturefile = "gfx/interface/ideas/PTX/so_com_o_nosso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cabaz_sem_iva"
+		texturefile = "gfx/interface/ideas/PTX/cabaz_sem_iva.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pe_de_meia"
+		texturefile = "gfx/interface/ideas/PTX/pe_de_meia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_estado_paga"
+		texturefile = "gfx/interface/ideas/PTX/estado_paga.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cluster_defesa"
+		texturefile = "gfx/interface/ideas/PTX/cluster_defesa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_primeira_casa"
+		texturefile = "gfx/interface/ideas/PTX/primeira_casa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_heranca_social"
+		texturefile = "gfx/interface/ideas/PTX/heranca_social.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_menos_horas"
+		texturefile = "gfx/interface/ideas/PTX/menos_horas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_concorrencia"
+		texturefile = "gfx/interface/ideas/PTX/concorrencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_dois_votos"
+		texturefile = "gfx/interface/ideas/PTX/dois_votos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pacto_obras"
+		texturefile = "gfx/interface/ideas/PTX/pacto_obras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_dois_tercos"
+		texturefile = "gfx/interface/ideas/PTX/dois_tercos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_valorizacao_do_trabalho"
+		texturefile = "gfx/interface/ideas/PTX/valorizacao_do_trabalho.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_investimento_publico"
+		texturefile = "gfx/interface/ideas/PTX/investimento_publico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mais_vida"
+		texturefile = "gfx/interface/ideas/PTX/mais_vida.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_porta_da_comissao"
+		texturefile = "gfx/interface/ideas/PTX/porta_da_comissao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_causa_de_timor"
+		texturefile = "gfx/interface/ideas/PTX/causa_de_timor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_iberolux"
+		texturefile = "gfx/interface/ideas/PTX/iberolux.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agenda_de_nova_iorque"
+		texturefile = "gfx/interface/ideas/PTX/agenda_de_nova_iorque.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mapa_na_parede"
+		texturefile = "gfx/interface/ideas/PTX/mapa_na_parede.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agencia_do_ultramar"
+		texturefile = "gfx/interface/ideas/PTX/agencia_do_ultramar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_treze_anos"
+		texturefile = "gfx/interface/ideas/PTX/treze_anos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_autonomia_progressiva"
+		texturefile = "gfx/interface/ideas/PTX/autonomia_progressiva.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_imperio_no_papel"
+		texturefile = "gfx/interface/ideas/PTX/imperio_no_papel.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_carta_lusiada"
+		texturefile = "gfx/interface/ideas/PTX/carta_lusiada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_divida_de_honra"
+		texturefile = "gfx/interface/ideas/PTX/divida_de_honra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_senado_flutuante"
+		texturefile = "gfx/interface/ideas/PTX/senado_flutuante.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_federacao_de_iguais"
+		texturefile = "gfx/interface/ideas/PTX/federacao_de_iguais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_federacao_com_sede"
+		texturefile = "gfx/interface/ideas/PTX/federacao_com_sede.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_federacao_lusiada"
+		texturefile = "gfx/interface/ideas/PTX/federacao_lusiada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_selo_de_1815"
+		texturefile = "gfx/interface/ideas/PTX/selo_de_1815.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pedido_de_perdao"
+		texturefile = "gfx/interface/ideas/PTX/pedido_de_perdao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mesa_redonda_do_rei"
+		texturefile = "gfx/interface/ideas/PTX/mesa_redonda_do_rei.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_uniao_pessoal"
+		texturefile = "gfx/interface/ideas/PTX/uniao_pessoal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_reino_unido_lusitano"
+		texturefile = "gfx/interface/ideas/PTX/reino_unido_lusitano.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mapa_por_dobrar"
+		texturefile = "gfx/interface/ideas/PTX/mapa_por_dobrar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_imperio_do_espirito"
+		texturefile = "gfx/interface/ideas/PTX/imperio_do_espirito.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_imperio_a_serio"
+		texturefile = "gfx/interface/ideas/PTX/imperio_a_serio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mapa_aberto"
+		texturefile = "gfx/interface/ideas/PTX/mapa_aberto.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_solidariedade_ativa"
+		texturefile = "gfx/interface/ideas/PTX/solidariedade_ativa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_portos_solidarios"
+		texturefile = "gfx/interface/ideas/PTX/portos_solidarios.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_frente_popular_mundial"
+		texturefile = "gfx/interface/ideas/PTX/frente_popular_mundial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_caixas_de_livros"
+		texturefile = "gfx/interface/ideas/PTX/caixas_de_livros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_internacional_de_almada"
+		texturefile = "gfx/interface/ideas/PTX/internacional_de_almada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_revolucao_portatil"
+		texturefile = "gfx/interface/ideas/PTX/revolucao_portatil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_a_enxada_e_de_todos"
+		texturefile = "gfx/interface/ideas/PTX/a_enxada_e_de_todos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_luz_acesa"
+		texturefile = "gfx/interface/ideas/PTX/luz_acesa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mochilas_pesadas"
+		texturefile = "gfx/interface/ideas/PTX/mochilas_pesadas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_abril_contagioso"
+		texturefile = "gfx/interface/ideas/PTX/abril_contagioso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pasta_dos_tratados"
+		texturefile = "gfx/interface/ideas/PTX/pasta_dos_tratados.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_artigo_105"
+		texturefile = "gfx/interface/ideas/PTX/artigo_105.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_oliventinos"
+		texturefile = "gfx/interface/ideas/PTX/oliventinos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_processo_em_haia"
+		texturefile = "gfx/interface/ideas/PTX/processo_em_haia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_exercicio_em_elvas"
+		texturefile = "gfx/interface/ideas/PTX/exercicio_em_elvas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_pais_quase_todo_mar"
+		texturefile = "gfx/interface/ideas/PTX/pais_quase_todo_mar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_comunidade_de_iguais"
+		texturefile = "gfx/interface/ideas/PTX/comunidade_de_iguais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_circular_em_portugues"
+		texturefile = "gfx/interface/ideas/PTX/circular_em_portugues.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_divida_por_clima"
+		texturefile = "gfx/interface/ideas/PTX/divida_por_clima.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_instrutores"
+		texturefile = "gfx/interface/ideas/PTX/instrutores.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ponte_para_bruxelas"
+		texturefile = "gfx/interface/ideas/PTX/ponte_para_bruxelas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_eixo_do_atlantico_sul"
+		texturefile = "gfx/interface/ideas/PTX/eixo_do_atlantico_sul.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_casa_dos_sotaques"
+		texturefile = "gfx/interface/ideas/PTX/casa_dos_sotaques.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_selo_da_republica"
+		texturefile = "gfx/interface/ideas/PTX/rep_selo_da_republica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_linhas_de_torres"
+		texturefile = "gfx/interface/ideas/PTX/rep_linhas_de_torres.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_linhas_de_torres2"
+		texturefile = "gfx/interface/ideas/PTX/rep_linhas_de_torres2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_guarda_republicana"
+		texturefile = "gfx/interface/ideas/PTX/rep_guarda_republicana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_salvacao_nacional"
+		texturefile = "gfx/interface/ideas/PTX/rep_salvacao_nacional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_comissariado"
+		texturefile = "gfx/interface/ideas/PTX/rep_comissariado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_exercito_da_republica"
+		texturefile = "gfx/interface/ideas/PTX/rep_exercito_da_republica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_comissao_da_verdade"
+		texturefile = "gfx/interface/ideas/PTX/rep_comissao_da_verdade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_tribunais_especiais"
+		texturefile = "gfx/interface/ideas/PTX/rep_tribunais_especiais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_reconstrucao_rep"
+		texturefile = "gfx/interface/ideas/PTX/rep_reconstrucao_rep.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_reconstrucao_rep2"
+		texturefile = "gfx/interface/ideas/PTX/rep_reconstrucao_rep2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_exercito_de_todos"
+		texturefile = "gfx/interface/ideas/PTX/rep_exercito_de_todos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_missao_lusofona"
+		texturefile = "gfx/interface/ideas/PTX/rep_missao_lusofona.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_soldados_unidos"
+		texturefile = "gfx/interface/ideas/PTX/rev_soldados_unidos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_comissoes"
+		texturefile = "gfx/interface/ideas/PTX/rev_comissoes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_reforma_agraria_gc"
+		texturefile = "gfx/interface/ideas/PTX/rev_reforma_agraria_gc.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_mandados_em_branco"
+		texturefile = "gfx/interface/ideas/PTX/rev_mandados_em_branco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_partido_dirige"
+		texturefile = "gfx/interface/ideas/PTX/rev_partido_dirige.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_povo_decide"
+		texturefile = "gfx/interface/ideas/PTX/rev_povo_decide.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_militares_garantem"
+		texturefile = "gfx/interface/ideas/PTX/rev_militares_garantem.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_exercito_popular_gc"
+		texturefile = "gfx/interface/ideas/PTX/rev_exercito_popular_gc.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_plano_quinquenal_gc"
+		texturefile = "gfx/interface/ideas/PTX/rev_plano_quinquenal_gc.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_vigilancia_rev"
+		texturefile = "gfx/interface/ideas/PTX/rev_vigilancia_rev.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rev_internacional_sul"
+		texturefile = "gfx/interface/ideas/PTX/rev_internacional_sul.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_ordem_e_silencio"
+		texturefile = "gfx/interface/ideas/PTX/jun_ordem_e_silencio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_cadeia_de_comando"
+		texturefile = "gfx/interface/ideas/PTX/jun_cadeia_de_comando.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_tribunais_militares_j"
+		texturefile = "gfx/interface/ideas/PTX/jun_tribunais_militares_j.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_lapis_azul_j"
+		texturefile = "gfx/interface/ideas/PTX/jun_lapis_azul_j.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_exercito_do_norte"
+		texturefile = "gfx/interface/ideas/PTX/jun_exercito_do_norte.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_portugal_e_o_futuro"
+		texturefile = "gfx/interface/ideas/PTX/jun_portugal_e_o_futuro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_linha_dura"
+		texturefile = "gfx/interface/ideas/PTX/jun_linha_dura.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_devolver_o_poder"
+		texturefile = "gfx/interface/ideas/PTX/jun_devolver_o_poder.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_estado_corporativo"
+		texturefile = "gfx/interface/ideas/PTX/jun_estado_corporativo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_ordem_e_obra"
+		texturefile = "gfx/interface/ideas/PTX/jun_ordem_e_obra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_jun_forca_expedicionaria"
+		texturefile = "gfx/interface/ideas/PTX/jun_forca_expedicionaria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_vinte_e_cinco_dias"
+		texturefile = "gfx/interface/ideas/PTX/cor_vinte_e_cinco_dias.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_voluntarios_reais"
+		texturefile = "gfx/interface/ideas/PTX/cor_voluntarios_reais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_serras_do_marao"
+		texturefile = "gfx/interface/ideas/PTX/cor_serras_do_marao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_carta_constitucional"
+		texturefile = "gfx/interface/ideas/PTX/cor_carta_constitucional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_reino_organico"
+		texturefile = "gfx/interface/ideas/PTX/cor_reino_organico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_trono_e_altar"
+		texturefile = "gfx/interface/ideas/PTX/cor_trono_e_altar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_exercito_real"
+		texturefile = "gfx/interface/ideas/PTX/cor_exercito_real.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_corte_de_mafra"
+		texturefile = "gfx/interface/ideas/PTX/cor_corte_de_mafra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_comunidade_real"
+		texturefile = "gfx/interface/ideas/PTX/cor_comunidade_real.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_cor_cruzada_nova"
+		texturefile = "gfx/interface/ideas/PTX/cor_cruzada_nova.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_tochas"
+		texturefile = "gfx/interface/ideas/PTX/nac_tochas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_claques_nac"
+		texturefile = "gfx/interface/ideas/PTX/nac_claques_nac.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_moradas"
+		texturefile = "gfx/interface/ideas/PTX/nac_moradas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_falta_de_bracos"
+		texturefile = "gfx/interface/ideas/PTX/nac_falta_de_bracos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_chefe_unico"
+		texturefile = "gfx/interface/ideas/PTX/nac_chefe_unico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_bandos"
+		texturefile = "gfx/interface/ideas/PTX/nac_bandos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_milicia_nacional"
+		texturefile = "gfx/interface/ideas/PTX/nac_milicia_nacional.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_estado_do_medo"
+		texturefile = "gfx/interface/ideas/PTX/nac_estado_do_medo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_juventude_nac"
+		texturefile = "gfx/interface/ideas/PTX/nac_juventude_nac.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_nac_internacional_negra"
+		texturefile = "gfx/interface/ideas/PTX/nac_internacional_negra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_impressoras"
+		texturefile = "gfx/interface/ideas/PTX/mal_impressoras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_celulas_mal"
+		texturefile = "gfx/interface/ideas/PTX/mal_celulas_mal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_sobrevivencialistas"
+		texturefile = "gfx/interface/ideas/PTX/mal_sobrevivencialistas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_fardas_mal"
+		texturefile = "gfx/interface/ideas/PTX/mal_fardas_mal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_a_lista"
+		texturefile = "gfx/interface/ideas/PTX/mal_a_lista.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_colapso"
+		texturefile = "gfx/interface/ideas/PTX/mal_colapso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_estado_milicia"
+		texturefile = "gfx/interface/ideas/PTX/mal_estado_milicia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mal_vazio"
+		texturefile = "gfx/interface/ideas/PTX/mal_vazio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_estetica"
+		texturefile = "gfx/interface/ideas/PTX/rec_estetica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_acampamento"
+		texturefile = "gfx/interface/ideas/PTX/rec_acampamento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_cavaleiros_rec"
+		texturefile = "gfx/interface/ideas/PTX/rec_cavaleiros_rec.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_remigracao"
+		texturefile = "gfx/interface/ideas/PTX/rec_remigracao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_ordem_interior"
+		texturefile = "gfx/interface/ideas/PTX/rec_ordem_interior.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_partido_rec"
+		texturefile = "gfx/interface/ideas/PTX/rec_partido_rec.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_europa_fortaleza"
+		texturefile = "gfx/interface/ideas/PTX/rec_europa_fortaleza.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rec_novo_homem"
+		texturefile = "gfx/interface/ideas/PTX/rec_novo_homem.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_clandestinos_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_clandestinos_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_recuperacao"
+		texturefile = "gfx/interface/ideas/PTX/fp_recuperacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_justica_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_justica_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_projeto_global"
+		texturefile = "gfx/interface/ideas/PTX/fp_projeto_global.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_bracos_armados"
+		texturefile = "gfx/interface/ideas/PTX/fp_bracos_armados.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_refinaria_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_refinaria_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_exercito_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_exercito_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_comites_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_comites_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fp_autogestao_fp"
+		texturefile = "gfx/interface/ideas/PTX/fp_autogestao_fp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_murais"
+		texturefile = "gfx/interface/ideas/PTX/mrp_murais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_pensamento"
+		texturefile = "gfx/interface/ideas/PTX/mrp_pensamento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_guerra_prolongada"
+		texturefile = "gfx/interface/ideas/PTX/mrp_guerra_prolongada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_linha_vermelha"
+		texturefile = "gfx/interface/ideas/PTX/mrp_linha_vermelha.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_linha_negra"
+		texturefile = "gfx/interface/ideas/PTX/mrp_linha_negra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_guardas_vermelhos"
+		texturefile = "gfx/interface/ideas/PTX/mrp_guardas_vermelhos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_vidro_mrp"
+		texturefile = "gfx/interface/ideas/PTX/mrp_vidro_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_comunas_mrp"
+		texturefile = "gfx/interface/ideas/PTX/mrp_comunas_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mrp_olhos_pequim"
+		texturefile = "gfx/interface/ideas/PTX/mrp_olhos_pequim.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_sem_chefes"
+		texturefile = "gfx/interface/ideas/PTX/est_sem_chefes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_torre_cabra"
+		texturefile = "gfx/interface/ideas/PTX/est_torre_cabra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_hospitais_cbr"
+		texturefile = "gfx/interface/ideas/PTX/est_hospitais_cbr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_brigadas_antifa"
+		texturefile = "gfx/interface/ideas/PTX/est_brigadas_antifa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_autogestao_est"
+		texturefile = "gfx/interface/ideas/PTX/est_autogestao_est.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_reitoria"
+		texturefile = "gfx/interface/ideas/PTX/est_reitoria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_universidade_livre"
+		texturefile = "gfx/interface/ideas/PTX/est_universidade_livre.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_federacao_anarq"
+		texturefile = "gfx/interface/ideas/PTX/est_federacao_anarq.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_est_rede_fuga"
+		texturefile = "gfx/interface/ideas/PTX/est_rede_fuga.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_marcha_lenta"
+		texturefile = "gfx/interface/ideas/PTX/agr_marcha_lenta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_estradas_agr"
+		texturefile = "gfx/interface/ideas/PTX/agr_estradas_agr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_celeiro_do_pais"
+		texturefile = "gfx/interface/ideas/PTX/agr_celeiro_do_pais.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_cooperativas_agr"
+		texturefile = "gfx/interface/ideas/PTX/agr_cooperativas_agr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_grandes_casas"
+		texturefile = "gfx/interface/ideas/PTX/agr_grandes_casas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_blindados_agr"
+		texturefile = "gfx/interface/ideas/PTX/agr_blindados_agr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_agua_agr"
+		texturefile = "gfx/interface/ideas/PTX/agr_agua_agr.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_agr_pais_rural"
+		texturefile = "gfx/interface/ideas/PTX/agr_pais_rural.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_gesto_zero"
+		texturefile = "gfx/interface/ideas/PTX/mz_gesto_zero.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_esquadras"
+		texturefile = "gfx/interface/ideas/PTX/mz_esquadras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_servico_publico"
+		texturefile = "gfx/interface/ideas/PTX/mz_servico_publico.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_mao_pesada"
+		texturefile = "gfx/interface/ideas/PTX/mz_mao_pesada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_corpo_de_intervencao"
+		texturefile = "gfx/interface/ideas/PTX/mz_corpo_de_intervencao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_suplemento"
+		texturefile = "gfx/interface/ideas/PTX/mz_suplemento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_pais_seguro"
+		texturefile = "gfx/interface/ideas/PTX/mz_pais_seguro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mz_estado_policia"
+		texturefile = "gfx/interface/ideas/PTX/mz_estado_policia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_narcolanchas"
+		texturefile = "gfx/interface/ideas/PTX/car_narcolanchas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_silencio_car"
+		texturefile = "gfx/interface/ideas/PTX/car_silencio_car.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_lavandaria"
+		texturefile = "gfx/interface/ideas/PTX/car_lavandaria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_sicarios"
+		texturefile = "gfx/interface/ideas/PTX/car_sicarios.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_conselho_car"
+		texturefile = "gfx/interface/ideas/PTX/car_conselho_car.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_guerra_car"
+		texturefile = "gfx/interface/ideas/PTX/car_guerra_car.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_zona_franca_car"
+		texturefile = "gfx/interface/ideas/PTX/car_zona_franca_car.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_narcoestado"
+		texturefile = "gfx/interface/ideas/PTX/car_narcoestado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_car_exercito_privado"
+		texturefile = "gfx/interface/ideas/PTX/car_exercito_privado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fat_zona_branca"
+		texturefile = "gfx/interface/ideas/PTX/fat_zona_branca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fat_oito_mil_camas"
+		texturefile = "gfx/interface/ideas/PTX/fat_oito_mil_camas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fat_voluntariado"
+		texturefile = "gfx/interface/ideas/PTX/fat_voluntariado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fat_mesa_fatima"
+		texturefile = "gfx/interface/ideas/PTX/fat_mesa_fatima.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_fat_consolata"
+		texturefile = "gfx/interface/ideas/PTX/fat_consolata.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_nove_ilhas_a"
+		texturefile = "gfx/interface/ideas/PTX/aco_nove_ilhas_a.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_lajes"
+		texturefile = "gfx/interface/ideas/PTX/aco_lajes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_anticiclone"
+		texturefile = "gfx/interface/ideas/PTX/aco_anticiclone.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_leite_acores"
+		texturefile = "gfx/interface/ideas/PTX/aco_leite_acores.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_independentes_a"
+		texturefile = "gfx/interface/ideas/PTX/aco_independentes_a.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_autonomia_a"
+		texturefile = "gfx/interface/ideas/PTX/aco_autonomia_a.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_mar_profundo"
+		texturefile = "gfx/interface/ideas/PTX/aco_mar_profundo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_aco_festas_espirito"
+		texturefile = "gfx/interface/ideas/PTX/aco_festas_espirito.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_porto_seguro_m"
+		texturefile = "gfx/interface/ideas/PTX/mad_porto_seguro_m.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_levadas_m"
+		texturefile = "gfx/interface/ideas/PTX/mad_levadas_m.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_praca_offshore"
+		texturefile = "gfx/interface/ideas/PTX/mad_praca_offshore.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_registo_naval"
+		texturefile = "gfx/interface/ideas/PTX/mad_registo_naval.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_flama_poder"
+		texturefile = "gfx/interface/ideas/PTX/mad_flama_poder.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_autonomistas_m"
+		texturefile = "gfx/interface/ideas/PTX/mad_autonomistas_m.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mad_cruzeiros"
+		texturefile = "gfx/interface/ideas/PTX/mad_cruzeiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_baldios"
+		texturefile = "gfx/interface/ideas/PTX/bar_baldios.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_lobos"
+		texturefile = "gfx/interface/ideas/PTX/bar_lobos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_sem_mina"
+		texturefile = "gfx/interface/ideas/PTX/bar_sem_mina.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_mina_do_povo"
+		texturefile = "gfx/interface/ideas/PTX/bar_mina_do_povo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_forno_do_povo"
+		texturefile = "gfx/interface/ideas/PTX/bar_forno_do_povo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_patrimonio"
+		texturefile = "gfx/interface/ideas/PTX/bar_patrimonio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_bar_republica_baldios"
+		texturefile = "gfx/interface/ideas/PTX/bar_republica_baldios.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_dues_lhenguas"
+		texturefile = "gfx/interface/ideas/PTX/mir_dues_lhenguas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_barragens_mir"
+		texturefile = "gfx/interface/ideas/PTX/mir_barragens_mir.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_pauliteiros"
+		texturefile = "gfx/interface/ideas/PTX/mir_pauliteiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_burricos"
+		texturefile = "gfx/interface/ideas/PTX/mir_burricos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_luz_de_graca"
+		texturefile = "gfx/interface/ideas/PTX/mir_luz_de_graca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_conceilho"
+		texturefile = "gfx/interface/ideas/PTX/mir_conceilho.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_mir_llengua"
+		texturefile = "gfx/interface/ideas/PTX/mir_llengua.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_pcp_comites"
+		texturefile = "gfx/interface/ideas/PTX/gp_pcp_comites.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_pcp_cortina"
+		texturefile = "gfx/interface/ideas/PTX/gp_pcp_cortina.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_be_assembleias"
+		texturefile = "gfx/interface/ideas/PTX/gp_be_assembleias.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_be_brigadas"
+		texturefile = "gfx/interface/ideas/PTX/gp_be_brigadas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_livre_assembleia"
+		texturefile = "gfx/interface/ideas/PTX/gp_livre_assembleia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_livre_artigo7"
+		texturefile = "gfx/interface/ideas/PTX/gp_livre_artigo7.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_pan_emergencia"
+		texturefile = "gfx/interface/ideas/PTX/gp_pan_emergencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_pan_santuario"
+		texturefile = "gfx/interface/ideas/PTX/gp_pan_santuario.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_ps_salvacao"
+		texturefile = "gfx/interface/ideas/PTX/gp_ps_salvacao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_jpp_funchal"
+		texturefile = "gfx/interface/ideas/PTX/gp_jpp_funchal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_psd_junta"
+		texturefile = "gfx/interface/ideas/PTX/gp_psd_junta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_cds_regencia"
+		texturefile = "gfx/interface/ideas/PTX/gp_cds_regencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_il_estado_minimo"
+		texturefile = "gfx/interface/ideas/PTX/gp_il_estado_minimo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_il_portos_francos"
+		texturefile = "gfx/interface/ideas/PTX/gp_il_portos_francos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_chega_sitio"
+		texturefile = "gfx/interface/ideas/PTX/gp_chega_sitio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_chega_ultramar"
+		texturefile = "gfx/interface/ideas/PTX/gp_chega_ultramar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_amigo"
+		texturefile = "gfx/interface/ideas/PTX/gp_amigo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_sozinhos"
+		texturefile = "gfx/interface/ideas/PTX/gp_sozinhos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_gp_golpe_recente"
+		texturefile = "gfx/interface/ideas/PTX/gp_golpe_recente.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_provincia"
+		texturefile = "gfx/interface/ideas/PTX/ul_provincia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_lisboa"
+		texturefile = "gfx/interface/ideas/PTX/ul_lisboa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_terra"
+		texturefile = "gfx/interface/ideas/PTX/ul_terra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_autonomia"
+		texturefile = "gfx/interface/ideas/PTX/ul_autonomia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_regiao"
+		texturefile = "gfx/interface/ideas/PTX/ul_regiao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_independencia"
+		texturefile = "gfx/interface/ideas/PTX/ul_independencia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ul_imperio"
+		texturefile = "gfx/interface/ideas/PTX/ul_imperio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_regressado"
+		texturefile = "gfx/interface/ideas/PTX/rg_regressado.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_exame"
+		texturefile = "gfx/interface/ideas/PTX/rg_exame.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_policia"
+		texturefile = "gfx/interface/ideas/PTX/rg_policia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_tres_f"
+		texturefile = "gfx/interface/ideas/PTX/rg_tres_f.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_habitualmente"
+		texturefile = "gfx/interface/ideas/PTX/rg_habitualmente.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_a_salto"
+		texturefile = "gfx/interface/ideas/PTX/rg_a_salto.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_tres_frentes"
+		texturefile = "gfx/interface/ideas/PTX/rg_tres_frentes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rg_ultimo_imperio"
+		texturefile = "gfx/interface/ideas/PTX/rg_ultimo_imperio.png"
+	}
+}

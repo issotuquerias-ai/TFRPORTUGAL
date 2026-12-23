@@ -1,0 +1,513 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = ptx_arvore_iberia
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = PTX_ib_raiz }
+	shortcut = {
+		name = PTX_atalho_politica
+		target = PTX_ib_raiz
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_ultramar_raiz
+		trigger = {
+			has_country_flag = ptx_exp_ultramar
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_lusiada_raiz
+		trigger = {
+			has_country_flag = ptx_exp_lusiada
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_reinounido_raiz
+		trigger = {
+			has_country_flag = ptx_exp_reinounido
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_quintoimp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_quintoimp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_internacional_raiz
+		trigger = {
+			has_country_flag = ptx_exp_internacional
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_exporta_raiz
+		trigger = {
+			has_country_flag = ptx_exp_exporta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_atl_raiz
+		trigger = {
+			has_country_flag = ptx_exp_atl
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_cplp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_cplp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_economia
+		target = PTX_bazuca
+	}
+	shortcut = {
+		name = PTX_atalho_militar
+		target = PTX_forcas_armadas
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shared_focus = PTX_bazuca
+	shared_focus = PTX_forcas_armadas
+	shared_focus = PTX_pe_rep_raiz
+	shared_focus = PTX_pm_rep_raiz
+	shared_focus = PTX_pe_prec_raiz
+	shared_focus = PTX_pm_prec_raiz
+	shared_focus = PTX_pe_junta_raiz
+	shared_focus = PTX_pm_junta_raiz
+	shared_focus = PTX_pe_rei_raiz
+	shared_focus = PTX_pm_rei_raiz
+	shared_focus = PTX_x_ultramar_raiz
+	shared_focus = PTX_x_lusiada_raiz
+	shared_focus = PTX_x_reinounido_raiz
+	shared_focus = PTX_x_quintoimp_raiz
+	shared_focus = PTX_x_internacional_raiz
+	shared_focus = PTX_x_exporta_raiz
+	shared_focus = PTX_x_atl_raiz
+	shared_focus = PTX_x_cplp_raiz
+
+	focus = {
+		id = PTX_ib_raiz
+		icon = GFX_focus_PTX_ib_raiz
+		x = 12
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 80
+			add_popularity = { ideology = social_liberal popularity = 0.02 }
+			add_popularity = { ideology = social_democrat popularity = 0.02 }
+			add_ideas = PTXI_iberismo
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = PTX_ib_bitola
+		icon = GFX_focus_PTX_ib_bitola
+		x = 3
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_ib_raiz }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			ptx_infraestrutura = yes
+			ptx_infraestrutura = yes
+			add_ideas = PTXI_comboio_iberico
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_rios
+		icon = GFX_focus_PTX_ib_rios
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_ib_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { farming_development_var_temp = 0.1 }
+			add_farming_development = yes
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_mercado_eletrico
+		icon = GFX_focus_PTX_ib_mercado_eletrico
+		x = 14
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_ib_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { industrial_development_var_temp = 0.08 }
+			add_industrial_development = yes
+			add_ideas = PTXI_rede_iberica
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_hospital_fronteira
+		icon = GFX_focus_PTX_ib_hospital_fronteira
+		x = 20
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_ib_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { society_development_var_temp = 0.08 }
+			add_society_development = yes
+			add_stability = 0.02
+			set_temp_variable = { poverty_development_var_temp = 0.05 }
+			add_poverty_development = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_saramago_jangada
+		icon = GFX_focus_PTX_ib_saramago_jangada
+		x = 5
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_ib_bitola focus = PTX_ib_rios }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = libertarian_socialist popularity = 0.03 }
+			set_temp_variable = { society_development_var_temp = 0.08 }
+			add_society_development = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_galego
+		icon = GFX_focus_PTX_ib_galego
+		x = 10
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_ib_rios focus = PTX_ib_mercado_eletrico }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 40
+			add_ideas = PTXI_convidada_galega
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_cimeiras
+		icon = GFX_focus_PTX_ib_cimeiras
+		x = 16
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_ib_mercado_eletrico focus = PTX_ib_hospital_fronteira }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 60
+			add_popularity = { ideology = social_liberal popularity = 0.02 }
+			SPR = { add_opinion_modifier = { target = ROOT modifier = PTX_eixo_iberico } }
+			add_opinion_modifier = { target = SPR modifier = PTX_eixo_iberico }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_tropas_iberas
+		icon = GFX_focus_PTX_ib_tropas_iberas
+		x = 22
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_ib_hospital_fronteira }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 15
+			ptx_fabrica_militar = yes
+			add_command_power = 10
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_cortes_elvas
+		icon = GFX_focus_PTX_ib_cortes_elvas
+		x = 7
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_ib_saramago_jangada focus = PTX_ib_galego }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_cataluna
+		icon = GFX_focus_PTX_ib_cataluna
+		x = 13
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_ib_galego focus = PTX_ib_cimeiras }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			country_event = { id = ptx.127 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_olivenca_paz
+		icon = GFX_focus_PTX_ib_olivenca_paz
+		x = 19
+		y = 3
+		cost = 5
+		prerequisite = { focus = PTX_ib_cimeiras focus = PTX_ib_tropas_iberas }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 40
+			add_ideas = PTXI_olivenca_federal
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_saramago
+		icon = GFX_focus_PTX_ib_saramago
+		x = 12
+		y = 4
+		cost = 5
+		prerequisite = { focus = PTX_ib_cortes_elvas focus = PTX_ib_cataluna focus = PTX_ib_olivenca_paz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_lider_rui_moreira = yes
+			add_ideas = PTXI_iberolux
+			add_popularity = { ideology = libertarian_socialist popularity = 0.04 }
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ab_federacao_iberica
+		icon = GFX_focus_PTX_ab_federacao_iberica
+		x = 12
+		y = 5
+		cost = 7
+		prerequisite = { focus = PTX_ib_saramago }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			country_exists = SPR
+			NOT = { has_war_with = SPR }
+		}
+		completion_reward = {
+			SPR = { country_event = { id = ptx.24 } }
+			custom_effect_tooltip = PTX_proposta_iberica_tt
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = PTX_ib_lisboa_capital
+		icon = GFX_focus_PTX_ib_lisboa_capital
+		x = 7
+		y = 6
+		cost = 5
+		prerequisite = { focus = PTX_ab_federacao_iberica }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			ptx_fabrica_civil = yes
+			ptx_estaleiro = yes
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_tratado
+		icon = GFX_focus_PTX_ib_tratado
+		x = 17
+		y = 6
+		cost = 5
+		prerequisite = { focus = PTX_ab_federacao_iberica }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 80
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_bom_vento
+		icon = GFX_focus_PTX_ib_bom_vento
+		x = 12
+		y = 7
+		cost = 5
+		prerequisite = { focus = PTX_ib_lisboa_capital focus = PTX_ib_tratado }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = {
+				limit = { has_idea = PTXI_iberismo }
+				swap_ideas = { remove_idea = PTXI_iberismo add_idea = PTXI_uniao_iberica }
+			}
+			else_if = {
+				limit = { NOT = { has_idea = PTXI_uniao_iberica } }
+				add_ideas = PTXI_uniao_iberica
+			}
+			add_stability = 0.04
+			ptx_se_iberia = yes
+			set_country_flag = ptx_quer_iberia
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_ib_d_hispania
+		icon = GFX_focus_PTX_ib_d_hispania
+		x = 9
+		y = 8
+		cost = 7
+		prerequisite = { focus = PTX_ib_bom_vento }
+		mutually_exclusive = { focus = PTX_ib_d_cumprido }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_carregar_hispania = yes
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	focus = {
+		id = PTX_ib_d_cumprido
+		icon = GFX_focus_PTX_ib_d_cumprido
+		x = 15
+		y = 8
+		cost = 7
+		prerequisite = { focus = PTX_ib_bom_vento }
+		mutually_exclusive = { focus = PTX_ib_d_hispania }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_carregar_cumprido = yes
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+}

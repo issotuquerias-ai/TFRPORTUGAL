@@ -1,0 +1,43 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_arranque = {
+	# Portugal nao esta na lista de paises com conteudo do The Fire Rises: repoe o que esse estatuto lhe tira
+	if = {
+		limit = {
+			has_idea = ai_disabled_production
+		}
+		remove_ideas = ai_disabled_production
+	}
+	country_lock_all_division_template = no
+	if = {
+		limit = {
+			amount_research_slots < 3
+		}
+		set_research_slots = 4
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:print_money_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:print_money_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:quantitative_tightening_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:quantitative_tightening_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:war_taxes_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:war_taxes_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:develop_state_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:develop_state_economic_action }
+	}
+}

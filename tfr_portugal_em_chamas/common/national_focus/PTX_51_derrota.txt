@@ -1,0 +1,372 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = ptx_arvore_derrota
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = PTX_dr_noite }
+	shortcut = {
+		name = PTX_atalho_politica
+		target = PTX_dr_noite
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_ultramar_raiz
+		trigger = {
+			has_country_flag = ptx_exp_ultramar
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_lusiada_raiz
+		trigger = {
+			has_country_flag = ptx_exp_lusiada
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_reinounido_raiz
+		trigger = {
+			has_country_flag = ptx_exp_reinounido
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_quintoimp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_quintoimp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_internacional_raiz
+		trigger = {
+			has_country_flag = ptx_exp_internacional
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_exporta_raiz
+		trigger = {
+			has_country_flag = ptx_exp_exporta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_atl_raiz
+		trigger = {
+			has_country_flag = ptx_exp_atl
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_expansao
+		target = PTX_x_cplp_raiz
+		trigger = {
+			has_country_flag = ptx_exp_cplp
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_economia
+		target = PTX_bazuca
+	}
+	shortcut = {
+		name = PTX_atalho_militar
+		target = PTX_forcas_armadas
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rep_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rep
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_prec_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_prec
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_junta_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_junta
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_reconstruir
+		target = PTX_pe_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shortcut = {
+		name = PTX_atalho_exercito
+		target = PTX_pm_rei_raiz
+		trigger = {
+			has_country_flag = ptx_depois_da_guerra
+			has_country_flag = ptx_lado_rei
+		}
+	}
+	shared_focus = PTX_bazuca
+	shared_focus = PTX_forcas_armadas
+	shared_focus = PTX_pe_rep_raiz
+	shared_focus = PTX_pm_rep_raiz
+	shared_focus = PTX_pe_prec_raiz
+	shared_focus = PTX_pm_prec_raiz
+	shared_focus = PTX_pe_junta_raiz
+	shared_focus = PTX_pm_junta_raiz
+	shared_focus = PTX_pe_rei_raiz
+	shared_focus = PTX_pm_rei_raiz
+	shared_focus = PTX_x_ultramar_raiz
+	shared_focus = PTX_x_lusiada_raiz
+	shared_focus = PTX_x_reinounido_raiz
+	shared_focus = PTX_x_quintoimp_raiz
+	shared_focus = PTX_x_internacional_raiz
+	shared_focus = PTX_x_exporta_raiz
+	shared_focus = PTX_x_atl_raiz
+	shared_focus = PTX_x_cplp_raiz
+
+	focus = {
+		id = PTX_dr_noite
+		icon = GFX_focus_PTX_dr_noite
+		x = 9
+		y = 0
+		cost = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_aceitar
+		icon = GFX_focus_PTX_dr_aceitar
+		x = 4
+		y = 1
+		cost = 3
+		prerequisite = { focus = PTX_dr_noite }
+		mutually_exclusive = { focus = PTX_dr_reivindicar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	focus = {
+		id = PTX_dr_pasta
+		icon = GFX_focus_PTX_dr_pasta
+		x = 4
+		y = 2
+		cost = 3
+		prerequisite = { focus = PTX_dr_aceitar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_el_carregar_vencedor = yes
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	focus = {
+		id = PTX_dr_reivindicar
+		icon = GFX_focus_PTX_dr_reivindicar
+		x = 14
+		y = 1
+		cost = 3
+		prerequisite = { focus = PTX_dr_noite }
+		mutually_exclusive = { focus = PTX_dr_aceitar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.04
+			add_political_power = 30
+			set_country_flag = ptx_conspiracao
+			set_variable = { ptx_golpe = 5 }
+			set_variable = { ptx_suspeita = 5 }
+			custom_effect_tooltip = PTX_cj_abre_tt
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = PTX_dr_rua
+		icon = GFX_focus_PTX_dr_rua
+		x = 11
+		y = 2
+		cost = 3
+		prerequisite = { focus = PTX_dr_reivindicar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 15
+			set_country_flag = ptx_cj_rua
+			add_to_variable = { ptx_golpe = 3 }
+			custom_effect_tooltip = PTX_golpe_3_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_tribunais
+		icon = GFX_focus_PTX_dr_tribunais
+		x = 13
+		y = 2
+		cost = 3
+		prerequisite = { focus = PTX_dr_reivindicar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 15
+			set_country_flag = ptx_cj_tribunais
+			add_to_variable = { ptx_golpe = 3 }
+			custom_effect_tooltip = PTX_golpe_3_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_quarteis
+		icon = GFX_focus_PTX_dr_quarteis
+		x = 15
+		y = 2
+		cost = 4
+		prerequisite = { focus = PTX_dr_reivindicar }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 5
+			set_country_flag = ptx_cj_quarteis
+			add_to_variable = { ptx_golpe = 3 }
+			custom_effect_tooltip = PTX_golpe_3_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_fora
+		icon = GFX_focus_PTX_dr_fora
+		x = 17
+		y = 2
+		cost = 3
+		prerequisite = { focus = PTX_dr_reivindicar }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 15
+			set_country_flag = ptx_cj_fora
+			add_to_variable = { ptx_golpe = 3 }
+			custom_effect_tooltip = PTX_golpe_3_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_lista
+		icon = GFX_focus_PTX_dr_lista
+		x = 14
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_dr_rua focus = PTX_dr_tribunais focus = PTX_dr_quarteis focus = PTX_dr_fora }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			OR = {
+				AND = {
+					has_completed_focus = PTX_dr_rua
+					has_completed_focus = PTX_dr_tribunais
+				}
+				AND = {
+					has_completed_focus = PTX_dr_rua
+					has_completed_focus = PTX_dr_quarteis
+				}
+				AND = {
+					has_completed_focus = PTX_dr_rua
+					has_completed_focus = PTX_dr_fora
+				}
+				AND = {
+					has_completed_focus = PTX_dr_tribunais
+					has_completed_focus = PTX_dr_quarteis
+				}
+				AND = {
+					has_completed_focus = PTX_dr_tribunais
+					has_completed_focus = PTX_dr_fora
+				}
+				AND = {
+					has_completed_focus = PTX_dr_quarteis
+					has_completed_focus = PTX_dr_fora
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_to_variable = { ptx_golpe = 4 }
+			custom_effect_tooltip = PTX_golpe_4_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_dr_hora
+		icon = GFX_focus_PTX_dr_hora
+		x = 14
+		y = 4
+		cost = 4
+		prerequisite = { focus = PTX_dr_lista }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_to_variable = { ptx_golpe = 4 }
+			custom_effect_tooltip = PTX_golpe_4_tt
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+}

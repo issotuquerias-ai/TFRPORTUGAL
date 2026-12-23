@@ -1,0 +1,956 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = ptx_arvore_g_mrp
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = PTX_g_mrp_raiz }
+	shortcut = {
+		name = PTX_atalho_guerra
+		target = PTX_g_mrp_raiz
+	}
+	shortcut = {
+		name = PTX_atalho_depois
+		target = PTX_g_mrp_d_raiz
+	}
+	shortcut = {
+		name = PTX_atalho_mundo
+		target = PTX_g_mrp_m_raiz
+	}
+
+	focus = {
+		id = PTX_g_mrp_raiz
+		icon = GFX_focus_PTX_g_mrp_raiz
+		x = 1
+		y = 0
+		cost = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_war_support = 0.07
+			add_political_power = 50
+			add_ideas = PTXI_mrp_murais
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_vidreiros
+		icon = GFX_focus_PTX_g_mrp_vidreiros
+		x = 5
+		y = 0
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_vidro_mrp
+			custom_effect_tooltip = PTX_f_mrp_vidreiros_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Vidreiros do 18 de Janeiro\" division_template = \"Batalhão de Voluntários\" start_experience_factor = 0.2 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Vidreiros do 18 de Janeiro\" division_template = \"Batalhão de Voluntários\" start_experience_factor = 0.2 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_molotov
+		icon = GFX_focus_PTX_g_mrp_molotov
+		x = 9
+		y = 0
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_vidreiros }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 10
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = POR
+			}
+			custom_effect_tooltip = PTX_f_mrp_molotov_ini_tt
+			every_other_country = {
+				limit = {
+					has_country_flag = ptx_fac
+					has_war_with = ROOT
+				}
+				add_stability = -0.02
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_pinhal
+		icon = GFX_focus_PTX_g_mrp_pinhal
+		x = 13
+		y = 0
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_molotov }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_guerra_prolongada
+			ptx_gc_fortificar = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_luta
+		icon = GFX_focus_PTX_g_mrp_luta
+		x = 17
+		y = 0
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_pinhal }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 30
+			custom_effect_tooltip = PTX_f_mrp_luta_ini_tt
+			every_other_country = {
+				limit = {
+					has_country_flag = ptx_fac
+					has_war_with = ROOT
+				}
+				add_war_support = -0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_campo
+		icon = GFX_focus_PTX_g_mrp_campo
+		x = 17
+		y = 1
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_luta }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_manpower = 8000
+			set_temp_variable = { farming_development_var_temp = 0.04 }
+			add_farming_development = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_treino
+		icon = GFX_focus_PTX_g_mrp_treino
+		x = 13
+		y = 1
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_campo }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 20
+			custom_effect_tooltip = PTX_f_mrp_treino_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Brigada da Praia da Vieira\" division_template = \"Guerrilha\" start_experience_factor = 0.5 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_social
+		icon = GFX_focus_PTX_g_mrp_social
+		x = 9
+		y = 1
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_treino }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_war_support = 0.04
+			custom_effect_tooltip = PTX_f_mrp_social_af_tt
+			every_other_country = {
+				limit = {
+					has_country_flag = ptx_f_rev
+				}
+				add_stability = -0.06
+				add_war_support = -0.06
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_tortura
+		icon = GFX_focus_PTX_g_mrp_tortura
+		x = 5
+		y = 1
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_social }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_pensamento
+			add_stability = -0.05
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_reuniao
+		icon = GFX_focus_PTX_g_mrp_reuniao
+		x = 1
+		y = 1
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_tortura }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_vermelha
+		icon = GFX_focus_PTX_g_mrp_vermelha
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = { focus = PTX_g_mrp_reuniao }
+		mutually_exclusive = { focus = PTX_g_mrp_negra }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_linha_vermelha
+			ptx_lider_gcq_vermelha = yes
+			add_popularity = { ideology = totalitarian_socialist popularity = 0.1 }
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_negra
+		icon = GFX_focus_PTX_g_mrp_negra
+		x = 5
+		y = 2
+		cost = 6
+		prerequisite = { focus = PTX_g_mrp_reuniao }
+		mutually_exclusive = { focus = PTX_g_mrp_vermelha }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_linha_negra
+			ptx_lider_gcq_negra = yes
+			add_popularity = { ideology = libertarian_socialist popularity = 0.05 }
+			add_popularity = { ideology = communist popularity = 0.05 }
+			add_stability = 0.04
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_guardas
+		icon = GFX_focus_PTX_g_mrp_guardas
+		x = 1
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_vermelha }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_ideas = PTXI_mrp_guardas_vermelhos
+			add_manpower = 9000
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_autocrit
+		icon = GFX_focus_PTX_g_mrp_autocrit
+		x = 5
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_vermelha }
+		prerequisite = { focus = PTX_g_mrp_guardas }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.06
+			add_war_support = 0.06
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_padaria
+		icon = GFX_focus_PTX_g_mrp_padaria
+		x = 9
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_negra }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.06
+			set_temp_variable = { poverty_development_var_temp = 0.04 }
+			add_poverty_development = yes
+			set_temp_variable = { farming_development_var_temp = 0.03 }
+			add_farming_development = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_pontes_n
+		icon = GFX_focus_PTX_g_mrp_pontes_n
+		x = 13
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_negra focus = PTX_g_mrp_padaria }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_stability = 0.04
+			add_manpower = 4000
+			ptx_gc_tregua_est = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_pequim
+		icon = GFX_focus_PTX_g_mrp_pequim
+		x = 17
+		y = 3
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_padaria focus = PTX_g_mrp_autocrit focus = PTX_g_mrp_guardas }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = PTXI_mrp_olhos_pequim
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+				producer = POR
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_exerc
+		icon = GFX_focus_PTX_g_mrp_exerc
+		x = 13
+		y = 4
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_pequim focus = PTX_g_mrp_pontes_n focus = PTX_g_mrp_autocrit }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			custom_effect_tooltip = PTX_f_mrp_exerc_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Coluna Ribeiro Santos\" division_template = \"Regimento de Infantaria\" start_experience_factor = 0.4 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Coluna Ribeiro Santos\" division_template = \"Regimento de Infantaria\" start_experience_factor = 0.4 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_nazare
+		icon = GFX_focus_PTX_g_mrp_nazare
+		x = 9
+		y = 4
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_exerc }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.02
+			set_temp_variable = { farming_development_var_temp = 0.02 }
+			add_farming_development = yes
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_leiria
+		icon = GFX_focus_PTX_g_mrp_leiria
+		x = 5
+		y = 4
+		cost = 4
+		prerequisite = { focus = PTX_g_mrp_nazare focus = PTX_g_mrp_exerc }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_command_power = 25
+			custom_effect_tooltip = PTX_f_mrp_leiria_af_tt
+			every_other_country = {
+				limit = {
+					has_country_flag = ptx_f_rep
+				}
+				add_stability = -0.04
+				add_war_support = -0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_assalto
+		icon = GFX_focus_PTX_g_mrp_assalto
+		x = 1
+		y = 4
+		cost = 6
+		prerequisite = { focus = PTX_g_mrp_leiria }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_timed_idea = { idea = PTXI_ofensiva_final days = 120 }
+			add_command_power = 40
+			add_war_support = 0.06
+			ptx_gc_carros = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_raiz
+		icon = GFX_focus_PTX_g_mrp_d_raiz
+		x = 31
+		y = 0
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			has_country_flag = ptx_depois_da_guerra
+		}
+		completion_reward = {
+			add_war_support = 0.06
+			add_political_power = 70
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_comunas
+		icon = GFX_focus_PTX_g_mrp_d_comunas
+		x = 26
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = PTXI_mrp_comunas_mrp
+			set_temp_variable = { farming_development_var_temp = 0.05 }
+			add_farming_development = yes
+			add_stability = -0.05
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_salto
+		icon = GFX_focus_PTX_g_mrp_d_salto
+		x = 31
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_raiz }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			ptx_fabrica_militar = yes
+			set_temp_variable = { industrial_development_var_temp = 0.06 }
+			add_industrial_development = yes
+			ptx_fabrica_civil = yes
+			add_stability = -0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_escola
+		icon = GFX_focus_PTX_g_mrp_d_escola
+		x = 36
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_raiz }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			set_temp_variable = { academic_development_var_temp = -0.04 }
+			add_academic_development = yes
+			set_temp_variable = { farming_development_var_temp = 0.06 }
+			add_farming_development = yes
+			add_war_support = 0.04
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_fome
+		icon = GFX_focus_PTX_g_mrp_d_fome
+		x = 24
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_comunas }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { poverty_development_var_temp = -0.06 }
+			add_poverty_development = yes
+			add_stability = -0.08
+			set_temp_variable = { farming_development_var_temp = -0.04 }
+			add_farming_development = yes
+			set_temp_variable = { income_var_temp = 4 }
+			add_income = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_cem
+		icon = GFX_focus_PTX_g_mrp_d_cem
+		x = 29
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_comunas focus = PTX_g_mrp_d_salto }
+		mutually_exclusive = { focus = PTX_g_mrp_d_recuo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 70
+			set_temp_variable = { society_development_var_temp = -0.04 }
+			add_society_development = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_recuo
+		icon = GFX_focus_PTX_g_mrp_d_recuo
+		x = 33
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_salto focus = PTX_g_mrp_d_escola }
+		mutually_exclusive = { focus = PTX_g_mrp_d_cem }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.08
+			set_temp_variable = { poverty_development_var_temp = 0.05 }
+			add_poverty_development = yes
+			if = {
+				limit = { has_idea = PTXI_mrp_comunas_mrp }
+				remove_ideas = PTXI_mrp_comunas_mrp
+			}
+			add_political_power = 30
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_museu
+		icon = GFX_focus_PTX_g_mrp_d_museu
+		x = 37
+		y = 2
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_d_escola }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			set_temp_variable = { society_development_var_temp = 0.05 }
+			add_society_development = yes
+			set_temp_variable = { academic_development_var_temp = 0.03 }
+			add_academic_development = yes
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_d_fim
+		icon = GFX_focus_PTX_g_mrp_d_fim
+		x = 31
+		y = 3
+		cost = 7
+		prerequisite = { focus = PTX_g_mrp_d_cem focus = PTX_g_mrp_d_recuo }
+		prerequisite = { focus = PTX_g_mrp_d_fome focus = PTX_g_mrp_d_museu focus = PTX_g_mrp_d_recuo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 120
+			add_war_support = 0.06
+			add_stability = 0.05
+			ptx_se_v_mrp = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_p_mrpp
+		icon = GFX_focus_PTX_g_mrp_p_mrpp
+		x = 31
+		y = 4
+		cost = 6
+		prerequisite = { focus = PTX_g_mrp_d_fim }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			ptx_carregar_mrpp = yes
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_raiz
+		icon = GFX_focus_PTX_g_mrp_m_raiz
+		x = 48
+		y = 0
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			has_country_flag = ptx_depois_da_guerra
+		}
+		completion_reward = {
+			add_political_power = 40
+			add_war_support = 0.03
+			custom_effect_tooltip = PTX_f_mrp_m_raiz_amg_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = PRC
+					}
+					add_opinion_modifier = {
+						target = PRC
+						modifier = PTX_cimeira
+					}
+					reverse_add_opinion_modifier = {
+						target = PRC
+						modifier = PTX_cimeira
+					}
+				}
+			}
+			custom_effect_tooltip = PTX_f_mrp_m_raiz_zng_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = USA
+					}
+					add_opinion_modifier = {
+						target = USA
+						modifier = PTX_desconfianca
+					}
+					reverse_add_opinion_modifier = {
+						target = USA
+						modifier = PTX_desconfianca
+					}
+				}
+				if = {
+					limit = {
+						country_exists = SPR
+					}
+					add_opinion_modifier = {
+						target = SPR
+						modifier = PTX_desconfianca
+					}
+					reverse_add_opinion_modifier = {
+						target = SPR
+						modifier = PTX_desconfianca
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_galiza
+		icon = GFX_focus_PTX_g_mrp_m_galiza
+		x = 43
+		y = 1
+		cost = 7
+		prerequisite = { focus = PTX_g_mrp_m_raiz }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		will_lead_to_war_with = SPR
+		available = {
+			country_exists = SPR
+		}
+		completion_reward = {
+			army_experience = 15
+			custom_effect_tooltip = PTX_f_mrp_m_galiza_wgs_tt
+			hidden_effect = {
+				171 = { add_claim_by = ROOT }
+				if = {
+					limit = {
+						country_exists = SPR
+					}
+					create_wargoal = {
+						type = take_claimed_state
+						target = SPR
+						generator = { 171 }
+					}
+				}
+			}
+			hidden_effect = {
+				news_event = { id = ptx.460 hours = 6 }
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_macau
+		icon = GFX_focus_PTX_g_mrp_m_macau
+		x = 48
+		y = 1
+		cost = 5
+		prerequisite = { focus = PTX_g_mrp_m_raiz }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 8 }
+			add_income = yes
+			add_political_power = 40
+			custom_effect_tooltip = PTX_f_mrp_m_macau_amg_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = PRC
+					}
+					add_opinion_modifier = {
+						target = PRC
+						modifier = PTX_cimeira
+					}
+					reverse_add_opinion_modifier = {
+						target = PRC
+						modifier = PTX_cimeira
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_marrocos
+		icon = GFX_focus_PTX_g_mrp_m_marrocos
+		x = 53
+		y = 1
+		cost = 7
+		prerequisite = { focus = PTX_g_mrp_m_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		will_lead_to_war_with = MOR
+		available = {
+			country_exists = MOR
+			num_divisions > 14
+		}
+		bypass = {
+			NOT = {
+				country_exists = MOR
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			custom_effect_tooltip = PTX_f_mrp_m_marrocos_wg_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = MOR
+					}
+					create_wargoal = {
+						type = annex_everything
+						target = MOR
+					}
+				}
+			}
+			hidden_effect = {
+				news_event = { id = ptx.461 hours = 6 }
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_iberia
+		icon = GFX_focus_PTX_g_mrp_m_iberia
+		x = 46
+		y = 2
+		cost = 8
+		prerequisite = { focus = PTX_g_mrp_m_galiza focus = PTX_g_mrp_m_marrocos }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		will_lead_to_war_with = SPR
+		available = {
+			country_exists = SPR
+			num_divisions > 14
+		}
+		bypass = {
+			NOT = {
+				country_exists = SPR
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.08
+			add_stability = -0.04
+			custom_effect_tooltip = PTX_f_mrp_m_iberia_wg_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = SPR
+					}
+					create_wargoal = {
+						type = topple_government
+						target = SPR
+					}
+				}
+			}
+			hidden_effect = {
+				news_event = { id = ptx.460 hours = 6 }
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_africa
+		icon = GFX_focus_PTX_g_mrp_m_africa
+		x = 51
+		y = 2
+		cost = 6
+		prerequisite = { focus = PTX_g_mrp_m_macau focus = PTX_g_mrp_m_marrocos }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		will_lead_to_war_with = GNB
+		available = {
+			country_exists = GNB
+		}
+		bypass = {
+			NOT = {
+				country_exists = GNB
+			}
+		}
+		completion_reward = {
+			add_war_support = -0.04
+			add_stability = -0.03
+			custom_effect_tooltip = PTX_f_mrp_m_africa_wg_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						country_exists = GNB
+					}
+					create_wargoal = {
+						type = annex_everything
+						target = GNB
+					}
+				}
+			}
+			hidden_effect = {
+				news_event = { id = ptx.462 hours = 6 }
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_mrp_m_fim
+		icon = GFX_focus_PTX_g_mrp_m_fim
+		x = 48
+		y = 3
+		cost = 7
+		prerequisite = { focus = PTX_g_mrp_m_iberia focus = PTX_g_mrp_m_africa }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 110
+			add_war_support = 0.06
+			add_stability = 0.04
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+}

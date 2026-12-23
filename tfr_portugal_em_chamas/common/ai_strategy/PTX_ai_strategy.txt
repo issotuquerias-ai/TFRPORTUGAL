@@ -1,0 +1,1833 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# as fações portuguesas tratam-se como inimigas
+PTX_ia_POR = {
+	allowed = {
+		original_tag = POR
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTR = {
+	allowed = {
+		original_tag = PTR
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTV = {
+	allowed = {
+		original_tag = PTV
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTJ = {
+	allowed = {
+		original_tag = PTJ
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTC = {
+	allowed = {
+		original_tag = PTC
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTK = {
+	allowed = {
+		original_tag = PTK
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTL = {
+	allowed = {
+		original_tag = PTL
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTT = {
+	allowed = {
+		original_tag = PTT
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTZ = {
+	allowed = {
+		original_tag = PTZ
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTS = {
+	allowed = {
+		original_tag = PTS
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTE = {
+	allowed = {
+		original_tag = PTE
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTQ = {
+	allowed = {
+		original_tag = PTQ
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTB = {
+	allowed = {
+		original_tag = PTB
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTG = {
+	allowed = {
+		original_tag = PTG
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTI = {
+	allowed = {
+		original_tag = PTI
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTA = {
+	allowed = {
+		original_tag = PTA
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTM = {
+	allowed = {
+		original_tag = PTM
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTN = {
+	allowed = {
+		original_tag = PTN
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTW
+		value = 400
+	}
+}
+
+PTX_ia_PTW = {
+	allowed = {
+		original_tag = PTW
+	}
+	enable = {
+		has_global_flag = ptx_guerra_portuguesa
+		has_country_flag = ptx_fac
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = POR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTR
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTV
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTJ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTC
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTK
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTL
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTT
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTZ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTS
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTE
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTQ
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTB
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTG
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTA
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTM
+		value = 400
+	}
+	ai_strategy = {
+		type = antagonize
+		id = PTN
+		value = 400
+	}
+}
+

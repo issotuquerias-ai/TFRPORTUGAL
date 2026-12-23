@@ -1,0 +1,1690 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_guerra"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_guerra.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_campanha"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_campanha.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_fundos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_fundos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_lusofonia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_lusofonia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_iberia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_iberia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_rep"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_rep.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_rev"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_rev.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_jun"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_jun.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_cor"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_cor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_nac"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_nac.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_mal"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_mal.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_rec"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_rec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_fp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_fp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_mrp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_est"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_est.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_agr"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_agr.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_mz"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_mz.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_car"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_car.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_fat"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_fat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_aco"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_aco.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_mad"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_mad.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_bar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_bar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_f_mir"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_f_mir.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_pos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_pos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_conquista"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_conquista.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_governo"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_governo.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_eleicoes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_eleicoes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_contra"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_contra.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_golpe"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_golpe.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_ultramar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_ultramar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_provincia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_provincia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_voluntarios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_voluntarios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_contrabando"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_contrabando.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mudar_de_lado"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mudar_de_lado.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_a1"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_a1.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_corredor"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_corredor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fatima"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fatima.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mercado"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mercado.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_debate"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_debate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_arruada"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_arruada.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mocao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mocao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_obra_civil"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_obra_civil.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_escritorios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_escritorios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_obra_militar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_obra_militar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_estaleiro"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_estaleiro.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_linha"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_linha.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cimeira"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cimeira.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_proclamar_iberia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_proclamar_iberia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cimeira_madrid"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cimeira_madrid.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rep_bombeiros"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rep_bombeiros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rep_bce"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rep_bce.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rep_tv"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rep_tv.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rep_reservistas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rep_reservistas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rev_comissoes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rev_comissoes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rev_herdades"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rev_herdades.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rev_grandola"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rev_grandola.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rev_brigadas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rev_brigadas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_jun_recolher"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_jun_recolher.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_jun_paiois"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_jun_paiois.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_jun_tribunais"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_jun_tribunais.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_jun_paraquedistas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_jun_paraquedistas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cor_beija_mao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cor_beija_mao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cor_guarda"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cor_guarda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cor_cardeal"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cor_cardeal.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cor_titulos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cor_titulos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_nac_rusgas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_nac_rusgas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_nac_bancadas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_nac_bancadas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_nac_fuga"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_nac_fuga.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_nac_armas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_nac_armas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mal_celulas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mal_celulas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mal_campos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mal_campos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mal_silencio"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mal_silencio.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mal_bunker"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mal_bunker.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rec_cruzada"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rec_cruzada.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rec_conventos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rec_conventos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rec_tribunal"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rec_tribunal.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_rec_cavaleiros"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_rec_cavaleiros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fp_expropriar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fp_expropriar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fp_clandestinidade"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fp_clandestinidade.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fp_atentados"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fp_atentados.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fp_comunicado"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fp_comunicado.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mrp_reeducacao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mrp_reeducacao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mrp_murais"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mrp_murais.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mrp_exercito"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mrp_exercito.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mrp_retificacao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mrp_retificacao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_est_tunas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_est_tunas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_est_laboratorios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_est_laboratorios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_est_magna"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_est_magna.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_est_praxe"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_est_praxe.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_agr_a1"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_agr_a1.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_agr_celeiros"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_agr_celeiros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_agr_cacadores"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_agr_cacadores.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_agr_feira"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_agr_feira.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mz_esquadras"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mz_esquadras.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mz_juizes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mz_juizes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mz_intervencao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mz_intervencao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mz_subsidios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mz_subsidios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_car_lanchas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_car_lanchas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_car_comandante"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_car_comandante.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_car_segurancas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_car_segurancas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_car_lavar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_car_lavar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fat_refugiados"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fat_refugiados.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fat_mediar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fat_mediar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fat_esmolas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fat_esmolas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_fat_hospital"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_fat_hospital.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_aco_lajes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_aco_lajes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_aco_pescas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_aco_pescas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_aco_voluntarios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_aco_voluntarios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_aco_geotermia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_aco_geotermia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mad_zona_franca"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mad_zona_franca.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mad_turistas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mad_turistas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mad_levadas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mad_levadas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mad_milicia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mad_milicia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_bar_estrada"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_bar_estrada.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_bar_baldios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_bar_baldios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_bar_pastores"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_bar_pastores.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_bar_fao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_bar_fao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mir_lhengua"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mir_lhengua.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mir_pauliteiros"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mir_pauliteiros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mir_contrabando"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mir_contrabando.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_mir_zamora"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_mir_zamora.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_hospitais"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_hospitais.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_radio"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_radio.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_comboios"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_comboios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_combustivel"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_combustivel.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_prisioneiros"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_prisioneiros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gc_drones"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gc_drones.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_pontes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_pontes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_desminar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_desminar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_amnistia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_amnistia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_julgamentos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_julgamentos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_desmobilizar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_desmobilizar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_regresso"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_regresso.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_reconhecimento"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_reconhecimento.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_pos_memorial"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_pos_memorial.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_olivenca"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_olivenca.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_galiza"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_galiza.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_guine"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_guine.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_cabo_verde"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_cabo_verde.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_marrocos"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_marrocos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_con_cabinda"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_con_cabinda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_habitacao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_habitacao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_matas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_matas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_sns"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_sns.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_tgv"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_tgv.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_aeroporto"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_aeroporto.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_dessalinizar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_dessalinizar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_salario"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_salario.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_irs_jovem"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_irs_jovem.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_regressar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_regressar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_litio"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_litio.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_tap"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_tap.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_gov_taxa_turistica"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_gov_taxa_turistica.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_arruada"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_arruada.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_cartazes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_cartazes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_porta"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_porta.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_redes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_redes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sondagem"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sondagem.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_programa"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_programa.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_comicio"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_comicio.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_feiras"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_feiras.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_autarcas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_autarcas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_antena"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_antena.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_universidades"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_universidades.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_honra"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_honra.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_debate"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_debate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_caravana"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_caravana.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_promessa"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_promessa.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_ataque"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_ataque.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_voto_util"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_voto_util.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_ultimo"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_ultimo.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_112"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_112.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_180"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_180.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1743"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1743.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1728"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1728.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1733"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1733.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1738"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1738.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1736"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1736.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1734"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1734.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1748"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1748.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1741"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1741.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_697"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_697.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_698"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_698.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1730"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1730.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1731"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1731.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1735"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1735.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_181"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_181.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1737"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1737.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1739"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1739.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1740"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1740.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1742"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1742.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1744"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1744.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1745"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1745.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1746"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1746.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_179"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_179.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1729"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1729.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1732"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1732.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_d_1747"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_d_1747.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_pcp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_pcp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_pcp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_pcp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_be"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_be.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_be"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_be.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_livre"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_livre.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_livre"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_livre.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_pan"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_pan.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_pan"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_pan.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_ps"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_ps.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_ps"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_ps.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_jpp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_jpp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_jpp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_jpp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_ad"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_ad.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_ad"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_ad.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_il"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_il.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_il"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_il.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_contra_chega"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_contra_chega.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_el_sabotar_chega"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_el_sabotar_chega.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_recontagem"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_recontagem.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_avenida"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_avenida.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_greve"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_greve.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_tribunal"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_tribunal.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_fugas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_fugas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_redes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_redes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_jantares"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_jantares.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_coroneis"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_coroneis.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_policia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_policia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_pontes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_pontes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_embaixada"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_embaixada.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_dinheiro"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_dinheiro.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_baixar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_baixar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_cj_golpe"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_cj_golpe.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_ang_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_ang_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_ang_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_ang_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_ang_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_ang_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_ang_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_ang_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mzb_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mzb_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mzb_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mzb_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mzb_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mzb_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mzb_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mzb_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_gnb_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_gnb_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_gnb_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_gnb_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_gnb_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_gnb_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_gnb_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_gnb_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_cab_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_cab_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_cab_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_cab_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_cab_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_cab_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_cab_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_cab_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_sao_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_sao_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_sao_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_sao_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_sao_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_sao_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_sao_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_sao_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_eti_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eti_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_eti_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eti_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_eti_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eti_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_eti_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eti_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mac_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mac_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mac_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mac_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mac_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mac_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_mac_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_mac_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_pin_criar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_pin_criar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_pin_jogar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_pin_jogar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_pin_integrar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_pin_integrar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_pin_reclamar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_pin_reclamar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_voltar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_voltar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_verbas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_verbas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_tropas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_tropas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ul_eleicoes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eleicoes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_rep"
+		texturefile = "gfx/interface/decisions/PTX/lado_rep.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_rev"
+		texturefile = "gfx/interface/decisions/PTX/lado_rev.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_jun"
+		texturefile = "gfx/interface/decisions/PTX/lado_jun.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_cor"
+		texturefile = "gfx/interface/decisions/PTX/lado_cor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_nac"
+		texturefile = "gfx/interface/decisions/PTX/lado_nac.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_mal"
+		texturefile = "gfx/interface/decisions/PTX/lado_mal.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_rec"
+		texturefile = "gfx/interface/decisions/PTX/lado_rec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_fp"
+		texturefile = "gfx/interface/decisions/PTX/lado_fp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_mrp"
+		texturefile = "gfx/interface/decisions/PTX/lado_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_est"
+		texturefile = "gfx/interface/decisions/PTX/lado_est.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_agr"
+		texturefile = "gfx/interface/decisions/PTX/lado_agr.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_mz"
+		texturefile = "gfx/interface/decisions/PTX/lado_mz.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_car"
+		texturefile = "gfx/interface/decisions/PTX/lado_car.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_fat"
+		texturefile = "gfx/interface/decisions/PTX/lado_fat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_aco"
+		texturefile = "gfx/interface/decisions/PTX/lado_aco.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_mad"
+		texturefile = "gfx/interface/decisions/PTX/lado_mad.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_bar"
+		texturefile = "gfx/interface/decisions/PTX/lado_bar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_mir"
+		texturefile = "gfx/interface/decisions/PTX/lado_mir.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_lado_por"
+		texturefile = "gfx/interface/decisions/PTX/lado_por.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_sul"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_sul.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_quinto"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_quinto.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_lusiada"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_lusiada.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_coroa"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_coroa.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_cplp"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_cplp.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_pacto"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_pacto.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_sul_europa"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_sul_europa.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_iberica"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_iberica.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_macaronesia"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_macaronesia.png"
+	}
+	spriteType = {
+		name = "GFX_PTX_faccao_cristandade"
+		texturefile = "gfx/interface/PTX/faccoes/PTX_faccao_cristandade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_mrppismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_mrppismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_cunhalismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_cunhalismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_goncalvismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_goncalvismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_democracia_avancada"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_democracia_avancada.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_poder_popular"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_poder_popular.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_frente_esquerda"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_frente_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_bloco_central"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_bloco_central.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_soarismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_soarismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_pintasilguismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_pintasilguismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_iberismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_iberismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_abrilismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_abrilismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_lusofonia"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_lusofonia.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_sacarneirismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_sacarneirismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_fontismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_fontismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_monarquia_constitucional"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_monarquia_constitucional.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_sidonismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_sidonismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_spinolismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_spinolismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_quarta_republica"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_quarta_republica.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_couceirismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_couceirismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_integralismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_integralismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_sebastianismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_sebastianismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_salazarismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_salazarismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_emergencia_climatica"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_emergencia_climatica.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_salvacao_nacional"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_salvacao_nacional.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_atlantismo"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_atlantismo.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_ordem_e_reforma"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_ordem_e_reforma.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_ordem_crista"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_ordem_crista.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ptx_tecnocracia_liberal"
+		texturefile = "gfx/interface/ideologies/PTX/ptx_tecnocracia_liberal.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_social_democracy"
+		texturefile = "gfx/interface/ideologies/PTX/POR/ps.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_frente_esquerda"
+		texturefile = "gfx/interface/ideologies/PTX/POR/ps.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_classical_liberalism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/psd.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_sacarneirismo"
+		texturefile = "gfx/interface/ideologies/PTX/POR/psd.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_fontismo"
+		texturefile = "gfx/interface/ideologies/PTX/POR/psd.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_christian_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/cds.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_neoliberalism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/il.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/be.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_democracia_avancada"
+		texturefile = "gfx/interface/ideologies/PTX/POR/pcp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_cunhalismo"
+		texturefile = "gfx/interface/ideologies/PTX/POR/pcp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_marxism_leninism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/pcp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ptx_mrppismo"
+		texturefile = "gfx/interface/ideologies/PTX/POR/mrpp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_national_conservativism_auth"
+		texturefile = "gfx/interface/ideologies/PTX/POR/chega.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_POR_ultra_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/POR/chega.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_ajuda"
+		texturefile = "gfx/event_pictures/PTX/ajuda.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_batalha"
+		texturefile = "gfx/event_pictures/PTX/batalha.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_ceu"
+		texturefile = "gfx/event_pictures/PTX/ceu.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_chaimites"
+		texturefile = "gfx/event_pictures/PTX/chaimites.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_constituinte"
+		texturefile = "gfx/event_pictures/PTX/constituinte.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_dois"
+		texturefile = "gfx/event_pictures/PTX/dois.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_estendal"
+		texturefile = "gfx/event_pictures/PTX/estendal.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_gaivotas"
+		texturefile = "gfx/event_pictures/PTX/gaivotas.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_grua"
+		texturefile = "gfx/event_pictures/PTX/grua.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_mar"
+		texturefile = "gfx/event_pictures/PTX/mar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_motim"
+		texturefile = "gfx/event_pictures/PTX/motim.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_multidao"
+		texturefile = "gfx/event_pictures/PTX/multidao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_nevoeiro"
+		texturefile = "gfx/event_pictures/PTX/nevoeiro.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_passadico"
+		texturefile = "gfx/event_pictures/PTX/passadico.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_ponte"
+		texturefile = "gfx/event_pictures/PTX/ponte.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_porta"
+		texturefile = "gfx/event_pictures/PTX/porta.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_radar"
+		texturefile = "gfx/event_pictures/PTX/radar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_remo"
+		texturefile = "gfx/event_pictures/PTX/remo.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_rosa"
+		texturefile = "gfx/event_pictures/PTX/rosa.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_sagres"
+		texturefile = "gfx/event_pictures/PTX/sagres.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_aco"
+		texturefile = "gfx/event_pictures/PTX/vit_aco.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_agr"
+		texturefile = "gfx/event_pictures/PTX/vit_agr.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_bar"
+		texturefile = "gfx/event_pictures/PTX/vit_bar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_car"
+		texturefile = "gfx/event_pictures/PTX/vit_car.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_cor"
+		texturefile = "gfx/event_pictures/PTX/vit_cor.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_est"
+		texturefile = "gfx/event_pictures/PTX/vit_est.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_fat"
+		texturefile = "gfx/event_pictures/PTX/vit_fat.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_fp"
+		texturefile = "gfx/event_pictures/PTX/vit_fp.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_jun"
+		texturefile = "gfx/event_pictures/PTX/vit_jun.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_mad"
+		texturefile = "gfx/event_pictures/PTX/vit_mad.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_mal"
+		texturefile = "gfx/event_pictures/PTX/vit_mal.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_mir"
+		texturefile = "gfx/event_pictures/PTX/vit_mir.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_mrp"
+		texturefile = "gfx/event_pictures/PTX/vit_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_mz"
+		texturefile = "gfx/event_pictures/PTX/vit_mz.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_nac"
+		texturefile = "gfx/event_pictures/PTX/vit_nac.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_rec"
+		texturefile = "gfx/event_pictures/PTX/vit_rec.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_rep"
+		texturefile = "gfx/event_pictures/PTX/vit_rep.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_evento_vit_rev"
+		texturefile = "gfx/event_pictures/PTX/vit_rev.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_africa"
+		texturefile = "gfx/event_pictures/PTX/noticias/africa.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_algarve"
+		texturefile = "gfx/event_pictures/PTX/noticias/algarve.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_coimbra"
+		texturefile = "gfx/event_pictures/PTX/noticias/coimbra.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_estrada"
+		texturefile = "gfx/event_pictures/PTX/noticias/estrada.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_evora"
+		texturefile = "gfx/event_pictures/PTX/noticias/evora.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_fronteira"
+		texturefile = "gfx/event_pictures/PTX/noticias/fronteira.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_guerra"
+		texturefile = "gfx/event_pictures/PTX/noticias/guerra.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_guimaraes"
+		texturefile = "gfx/event_pictures/PTX/noticias/guimaraes.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_lisboa"
+		texturefile = "gfx/event_pictures/PTX/noticias/lisboa.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_mar"
+		texturefile = "gfx/event_pictures/PTX/noticias/mar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_margem"
+		texturefile = "gfx/event_pictures/PTX/noticias/margem.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_porto"
+		texturefile = "gfx/event_pictures/PTX/noticias/porto.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_queda"
+		texturefile = "gfx/event_pictures/PTX/noticias/queda.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_ruina"
+		texturefile = "gfx/event_pictures/PTX/noticias/ruina.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_sines"
+		texturefile = "gfx/event_pictures/PTX/noticias/sines.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_tanques"
+		texturefile = "gfx/event_pictures/PTX/noticias/tanques.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_aco"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_aco.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_agr"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_agr.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_bar"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_bar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_car"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_car.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_cor"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_cor.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_est"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_est.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_fat"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_fat.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_fp"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_fp.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_jun"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_jun.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_mad"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_mad.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_mal"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_mal.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_mir"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_mir.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_mrp"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_mrp.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_mz"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_mz.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_nac"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_nac.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_rec"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_rec.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_rep"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_rep.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_vit_rev"
+		texturefile = "gfx/event_pictures/PTX/noticias/vit_rev.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_ang"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_ang.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_mzb"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_mzb.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_gnb"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_gnb.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_cab"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_cab.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_sao"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_sao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_eti"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_eti.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_mac"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_mac.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_pin"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_pin.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_rg_vimieiro"
+		texturefile = "gfx/event_pictures/PTX/v43/rg_vimieiro.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_rg_cadeira"
+		texturefile = "gfx/event_pictures/PTX/v43/rg_cadeira.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_rg_fim"
+		texturefile = "gfx/event_pictures/PTX/v43/rg_fim.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v43_ul_imperio"
+		texturefile = "gfx/event_pictures/PTX/v43/ul_imperio.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v44_gc_espera"
+		texturefile = "gfx/event_pictures/PTX/v44/gc_espera.png"
+	}
+}

@@ -1,0 +1,4093 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# ---------------- 4.2: ELEICOES SINCRONIZADAS COM O THE FIRE RISES
+ptx_el_iniciar = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_el_iniciado }
+		}
+		set_country_flag = ptx_el_iniciado
+		set_variable = { ptx_v_pcp = party_popularity_100@communist }
+		set_variable = { ptx_v_be = party_popularity_100@libertarian_socialist }
+		set_variable = { ptx_v_ps = party_popularity_100@social_democrat }
+		set_variable = { ptx_v_ad = party_popularity_100@market_liberal }
+		add_to_variable = { ptx_v_ad = party_popularity_100@conservative }
+		set_variable = { ptx_v_il = party_popularity_100@social_liberal }
+		set_variable = { ptx_v_chega = party_popularity_100@authoritarian_democrat }
+		set_variable = { ptx_v_outros = party_popularity_100@totalitarian_socialist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@nationalist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@fascist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@national_socialist }
+		set_variable = { ptx_v_livre = 2 }
+		set_variable = { ptx_v_pan = 2 }
+		set_variable = { ptx_v_jpp = 0.3 }
+		set_temp_variable = { ptx_el_tot = 0 }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_pcp }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_be }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_livre }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_pan }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_ps }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_jpp }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_ad }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_il }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_chega }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_outros }
+		if = {
+			limit = {
+				check_variable = { ptx_el_tot < 50 }
+			}
+			set_variable = { ptx_v_pcp = 7 }
+			set_variable = { ptx_v_be = 8 }
+			set_variable = { ptx_v_livre = 2 }
+			set_variable = { ptx_v_pan = 2 }
+			set_variable = { ptx_v_ps = 23 }
+			set_variable = { ptx_v_jpp = 0.3 }
+			set_variable = { ptx_v_ad = 31 }
+			set_variable = { ptx_v_il = 9 }
+			set_variable = { ptx_v_chega = 11 }
+			set_variable = { ptx_v_outros = 7 }
+		}
+		ptx_el_normalizar = yes
+		set_variable = { ptx_el_semanas = 0 }
+		set_variable = { ptx_el_distritos = 0 }
+		if = {
+			limit = {
+				date < 2020.11.1
+			}
+			set_country_flag = ptx_el_data_fixa
+		}
+		else = {
+			country_event = { id = ptx.980 days = 182 }
+		}
+	}
+	set_country_flag = ptx_em_campanha
+	country_event = { id = ptx.981 days = 30 }
+}
+
+ptx_el_cand_pcp = {
+	custom_effect_tooltip = PTX_el_cand_pcp_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_pcp
+		set_country_flag = ptx_candk_pcp
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_be = {
+	custom_effect_tooltip = PTX_el_cand_be_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_be
+		set_country_flag = ptx_candk_be
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_livre = {
+	custom_effect_tooltip = PTX_el_cand_livre_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_livre
+		set_country_flag = ptx_candk_livre
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_pan = {
+	custom_effect_tooltip = PTX_el_cand_pan_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_pan
+		set_country_flag = ptx_candk_pan
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_ps = {
+	custom_effect_tooltip = PTX_el_cand_ps_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_ps
+		set_country_flag = ptx_candk_ps
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_jpp = {
+	custom_effect_tooltip = PTX_el_cand_jpp_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_jpp
+		set_country_flag = ptx_candk_jpp
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_psd = {
+	custom_effect_tooltip = PTX_el_cand_psd_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_psd
+		set_country_flag = ptx_candk_ad
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_cds = {
+	custom_effect_tooltip = PTX_el_cand_cds_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_cds
+		set_country_flag = ptx_candk_ad
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_il = {
+	custom_effect_tooltip = PTX_el_cand_il_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_il
+		set_country_flag = ptx_candk_il
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_cand_chega = {
+	custom_effect_tooltip = PTX_el_cand_chega_tt
+	hidden_effect = {
+		set_country_flag = ptx_cand_chega
+		set_country_flag = ptx_candk_chega
+		ptx_el_iniciar = yes
+	}
+}
+
+ptx_el_normalizar = {
+	if = {
+		limit = {
+			check_variable = { ptx_v_ad > 0 }
+		}
+		set_temp_variable = { ptx_el_tot = 0 }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_pcp }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_be }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_livre }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_pan }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_ps }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_jpp }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_ad }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_il }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_chega }
+		add_to_temp_variable = { ptx_el_tot = ptx_v_outros }
+		multiply_variable = { ptx_v_pcp = 100 }
+		divide_variable = { ptx_v_pcp = ptx_el_tot }
+		multiply_variable = { ptx_v_be = 100 }
+		divide_variable = { ptx_v_be = ptx_el_tot }
+		multiply_variable = { ptx_v_livre = 100 }
+		divide_variable = { ptx_v_livre = ptx_el_tot }
+		multiply_variable = { ptx_v_pan = 100 }
+		divide_variable = { ptx_v_pan = ptx_el_tot }
+		multiply_variable = { ptx_v_ps = 100 }
+		divide_variable = { ptx_v_ps = ptx_el_tot }
+		multiply_variable = { ptx_v_jpp = 100 }
+		divide_variable = { ptx_v_jpp = ptx_el_tot }
+		multiply_variable = { ptx_v_ad = 100 }
+		divide_variable = { ptx_v_ad = ptx_el_tot }
+		multiply_variable = { ptx_v_il = 100 }
+		divide_variable = { ptx_v_il = ptx_el_tot }
+		multiply_variable = { ptx_v_chega = 100 }
+		divide_variable = { ptx_v_chega = ptx_el_tot }
+		multiply_variable = { ptx_v_outros = 100 }
+		divide_variable = { ptx_v_outros = ptx_el_tot }
+	}
+}
+
+ptx_el_arrumar = {
+	if = {
+		limit = {
+			check_variable = { ptx_v_pcp < 0.1 }
+		}
+		set_variable = { ptx_v_pcp = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_be < 0.1 }
+		}
+		set_variable = { ptx_v_be = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_livre < 0.1 }
+		}
+		set_variable = { ptx_v_livre = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_pan < 0.1 }
+		}
+		set_variable = { ptx_v_pan = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_ps < 0.1 }
+		}
+		set_variable = { ptx_v_ps = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_jpp < 0.1 }
+		}
+		set_variable = { ptx_v_jpp = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_ad < 0.1 }
+		}
+		set_variable = { ptx_v_ad = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_il < 0.1 }
+		}
+		set_variable = { ptx_v_il = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_chega < 0.1 }
+		}
+		set_variable = { ptx_v_chega = 0.1 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_outros < 0.1 }
+		}
+		set_variable = { ptx_v_outros = 0.1 }
+	}
+	ptx_el_normalizar = yes
+}
+
+ptx_el_subir = {
+	custom_effect_tooltip = PTX_el_subir_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_pcp
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_pcp }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_pcp = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_be
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_be }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_be = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_livre
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_livre }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_livre = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_pan
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_pan }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_pan = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_ps
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_ps }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_ps = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_jpp
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_jpp }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_jpp = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_ad
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_ad }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_ad = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_il
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_il }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_il = ptx_el_ganho }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_candk_chega
+			}
+			set_temp_variable = { ptx_el_resto = 100 }
+			subtract_from_temp_variable = { ptx_el_resto = ptx_v_chega }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_jpp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = ptx_el_ganho }
+			divide_temp_variable = { ptx_el_t = ptx_el_resto }
+			subtract_from_variable = { ptx_v_outros = ptx_el_t }
+			add_to_variable = { ptx_v_chega = ptx_el_ganho }
+		}
+		ptx_el_arrumar = yes
+	}
+}
+
+ptx_el_dar_proprio = {
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_pcp
+		}
+		add_to_variable = { ptx_v_pcp = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_be
+		}
+		add_to_variable = { ptx_v_be = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_livre
+		}
+		add_to_variable = { ptx_v_livre = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_pan
+		}
+		add_to_variable = { ptx_v_pan = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_ps
+		}
+		add_to_variable = { ptx_v_ps = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_jpp
+		}
+		add_to_variable = { ptx_v_jpp = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_ad
+		}
+		add_to_variable = { ptx_v_ad = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_il
+		}
+		add_to_variable = { ptx_v_il = ptx_el_t }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_candk_chega
+		}
+		add_to_variable = { ptx_v_chega = ptx_el_t }
+	}
+}
+
+ptx_el_lider = {
+	clr_country_flag = ptx_el_lider_pcp
+	clr_country_flag = ptx_el_lider_be
+	clr_country_flag = ptx_el_lider_livre
+	clr_country_flag = ptx_el_lider_pan
+	clr_country_flag = ptx_el_lider_ps
+	clr_country_flag = ptx_el_lider_jpp
+	clr_country_flag = ptx_el_lider_ad
+	clr_country_flag = ptx_el_lider_il
+	clr_country_flag = ptx_el_lider_chega
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_pcp }
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_pcp > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_pcp > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_pcp > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_pcp > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_pcp > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_pcp > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_pcp > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_pcp > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_pcp
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_be }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_be > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_be > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_be > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_be > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_be > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_be > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_be > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_be > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_be
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_livre }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_livre > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_livre > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_livre > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_livre > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_livre > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_livre > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_livre > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_livre > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_livre
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_pan }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_pan > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_pan > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_pan > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_pan > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_pan > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_pan > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_pan > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_pan > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_pan
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_ps }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_ps > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_ps > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_ps > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_ps > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_ps > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_ps > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_ps > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_ps > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_ps
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_jpp }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_jpp > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_jpp > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_jpp > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_jpp > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_jpp > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_jpp > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_jpp > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_jpp > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_jpp
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_ad }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_ad > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_ad > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_ad > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_ad > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_ad > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_ad > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_ad > ptx_v_il }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_ad > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_ad
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_il }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_il > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_il > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_il > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_il > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_il > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_il > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_il > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_chega
+				check_variable = { ptx_v_il > ptx_v_chega }
+			}
+		}
+		set_country_flag = ptx_el_lider_il
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_chega }
+			OR = {
+				has_country_flag = ptx_candk_pcp
+				check_variable = { ptx_v_chega > ptx_v_pcp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_be
+				check_variable = { ptx_v_chega > ptx_v_be }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_livre
+				check_variable = { ptx_v_chega > ptx_v_livre }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_pan
+				check_variable = { ptx_v_chega > ptx_v_pan }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ps
+				check_variable = { ptx_v_chega > ptx_v_ps }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_jpp
+				check_variable = { ptx_v_chega > ptx_v_jpp }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_ad
+				check_variable = { ptx_v_chega > ptx_v_ad }
+			}
+
+			OR = {
+				has_country_flag = ptx_candk_il
+				check_variable = { ptx_v_chega > ptx_v_il }
+			}
+		}
+		set_country_flag = ptx_el_lider_chega
+	}
+}
+
+ptx_el_atacar = {
+	custom_effect_tooltip = PTX_el_atacar_tt
+	hidden_effect = {
+		ptx_el_lider = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_pcp
+			}
+			subtract_from_variable = { ptx_v_pcp = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_be
+			}
+			subtract_from_variable = { ptx_v_be = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_livre
+			}
+			subtract_from_variable = { ptx_v_livre = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_pan
+			}
+			subtract_from_variable = { ptx_v_pan = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_ps
+			}
+			subtract_from_variable = { ptx_v_ps = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_jpp
+			}
+			subtract_from_variable = { ptx_v_jpp = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_ad
+			}
+			subtract_from_variable = { ptx_v_ad = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_il
+			}
+			subtract_from_variable = { ptx_v_il = ptx_el_dano }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_el_lider_chega
+			}
+			subtract_from_variable = { ptx_v_chega = ptx_el_dano }
+		}
+		set_temp_variable = { ptx_el_t = ptx_el_dano }
+		multiply_temp_variable = { ptx_el_t = 0.5 }
+		add_to_variable = { ptx_v_outros = ptx_el_t }
+		ptx_el_dar_proprio = yes
+		ptx_el_arrumar = yes
+	}
+}
+
+ptx_el_voto_util = {
+	custom_effect_tooltip = PTX_el_voto_util_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_ps
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			add_to_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			add_to_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			add_to_variable = { ptx_v_ps = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			add_to_variable = { ptx_v_ps = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_be
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			add_to_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			add_to_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			add_to_variable = { ptx_v_be = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			add_to_variable = { ptx_v_be = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_livre
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			add_to_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			add_to_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			add_to_variable = { ptx_v_livre = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			add_to_variable = { ptx_v_livre = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_pan
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			add_to_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			add_to_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			add_to_variable = { ptx_v_pan = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pcp = ptx_el_t }
+			add_to_variable = { ptx_v_pan = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_pcp
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ps = ptx_el_t }
+			add_to_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_be = ptx_el_t }
+			add_to_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_livre = ptx_el_t }
+			add_to_variable = { ptx_v_pcp = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_pan = ptx_el_t }
+			add_to_variable = { ptx_v_pcp = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_ad
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			add_to_variable = { ptx_v_ad = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			add_to_variable = { ptx_v_ad = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_il
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			add_to_variable = { ptx_v_il = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_chega = ptx_el_t }
+			add_to_variable = { ptx_v_il = ptx_el_t }
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_candk_chega
+			}
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_ad = ptx_el_t }
+			add_to_variable = { ptx_v_chega = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = 0.2 }
+			subtract_from_variable = { ptx_v_il = ptx_el_t }
+			add_to_variable = { ptx_v_chega = ptx_el_t }
+		}
+		ptx_el_arrumar = yes
+	}
+}
+
+ptx_el_ruido = {
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_pcp = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_pcp = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_be = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_be = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_livre = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_livre = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_pan = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_pan = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_ps = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_ps = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_jpp = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_jpp = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_ad = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_ad = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_il = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_il = 0.95 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_chega = 1.05 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_chega = 0.95 }
+		}
+	}
+
+	ptx_el_normalizar = yes
+}
+
+ptx_el_ruido_leve = {
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_pcp = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_pcp = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_be = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_be = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_livre = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_livre = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_pan = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_pan = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_ps = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_ps = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_jpp = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_jpp = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_ad = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_ad = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_il = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_il = 0.975 }
+		}
+	}
+
+	random_list = {
+		30 = {
+			multiply_variable = { ptx_v_chega = 1.025 }
+		}
+		40 = { }
+		30 = {
+			multiply_variable = { ptx_v_chega = 0.975 }
+		}
+	}
+
+	ptx_el_normalizar = yes
+}
+
+ptx_el_rivais = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_pcp }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_pcp = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_pcp = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_be }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_be = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_be = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_livre }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_livre = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_livre = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_pan }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_pan = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_pan = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_ps }
+		}
+		random_list = {
+			45 = {
+				add_to_variable = { ptx_v_ps = 0.15 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_ps = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_jpp }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_jpp = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_jpp = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_ad }
+		}
+		random_list = {
+			45 = {
+				add_to_variable = { ptx_v_ad = 0.15 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_ad = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_il }
+		}
+		random_list = {
+			35 = {
+				add_to_variable = { ptx_v_il = 0.12 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_il = 0.08 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_candk_chega }
+		}
+		random_list = {
+			45 = {
+				add_to_variable = { ptx_v_chega = 0.15 }
+			}
+			35 = { }
+			20 = {
+				subtract_from_variable = { ptx_v_chega = 0.08 }
+			}
+		}
+	}
+	ptx_el_arrumar = yes
+}
+
+ptx_el_semana = {
+	add_to_variable = { ptx_el_semanas = 1 }
+	ptx_el_rivais = yes
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_el_fase2 }
+			OR = {
+				date > 2020.9.30
+				check_variable = { ptx_el_semanas > 9 }
+			}
+		}
+		set_country_flag = ptx_el_fase2
+		country_event = { id = ptx.1001 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_el_fase3 }
+			OR = {
+				AND = {
+					has_country_flag = ptx_el_data_fixa
+					date > 2020.12.31
+				}
+				AND = {
+					NOT = { has_country_flag = ptx_el_data_fixa }
+					check_variable = { ptx_el_semanas > 21 }
+				}
+			}
+		}
+		set_country_flag = ptx_el_fase2
+		set_country_flag = ptx_el_fase3
+		country_event = { id = ptx.1002 }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_el_data_fixa
+			date > 2021.1.29
+		}
+		country_event = { id = ptx.980 }
+	}
+	set_temp_variable = { ptx_el_m = ptx_el_semanas }
+	modulo_temp_variable = { ptx_el_m = 4 }
+	if = {
+		limit = {
+			check_variable = { ptx_el_m = 2 }
+			is_ai = no
+		}
+		random_list = {
+			40 = { }
+			12 = {
+				country_event = { id = ptx.1003 }
+			}
+			12 = {
+				country_event = { id = ptx.1004 }
+			}
+			12 = {
+				country_event = { id = ptx.1005 }
+			}
+			12 = {
+				country_event = { id = ptx.1006 }
+			}
+			12 = {
+				country_event = { id = ptx.1007 }
+			}
+		}
+	}
+}
+
+ptx_el_surpresa = {
+	clr_country_flag = ptx_el_surpresa_pcp
+	clr_country_flag = ptx_el_surpresa_be
+	clr_country_flag = ptx_el_surpresa_livre
+	clr_country_flag = ptx_el_surpresa_pan
+	clr_country_flag = ptx_el_surpresa_ps
+	clr_country_flag = ptx_el_surpresa_jpp
+	clr_country_flag = ptx_el_surpresa_ad
+	clr_country_flag = ptx_el_surpresa_il
+	clr_country_flag = ptx_el_surpresa_chega
+	random_list = {
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_livre }
+				}
+				set_country_flag = ptx_el_surpresa_livre
+				add_to_variable = { ptx_v_livre = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_pan }
+				}
+				set_country_flag = ptx_el_surpresa_pan
+				add_to_variable = { ptx_v_pan = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_il }
+				}
+				set_country_flag = ptx_el_surpresa_il
+				add_to_variable = { ptx_v_il = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_be }
+				}
+				set_country_flag = ptx_el_surpresa_be
+				add_to_variable = { ptx_v_be = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_jpp }
+				}
+				set_country_flag = ptx_el_surpresa_jpp
+				add_to_variable = { ptx_v_jpp = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+		10 = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = ptx_candk_pcp }
+				}
+				set_country_flag = ptx_el_surpresa_pcp
+				add_to_variable = { ptx_v_pcp = 1.4 }
+			}
+			else = {
+				set_country_flag = ptx_el_surpresa_chega
+				add_to_variable = { ptx_v_chega = 1.4 }
+			}
+		}
+	}
+	ptx_el_arrumar = yes
+}
+
+ptx_el_contar = {
+	set_temp_variable = { ptx_el_ganho = ptx_el_distritos }
+	multiply_temp_variable = { ptx_el_ganho = 0.05 }
+	hidden_effect = { ptx_el_subir = yes }
+	ptx_el_ruido = yes
+	clr_country_flag = ptx_em_campanha
+	clr_country_flag = ptx_el_fase2
+	clr_country_flag = ptx_el_fase3
+	clr_country_flag = ptx_eleicao_ganha
+	clr_country_flag = ptx_el_1_pcp
+	clr_country_flag = ptx_el_1_be
+	clr_country_flag = ptx_el_1_livre
+	clr_country_flag = ptx_el_1_pan
+	clr_country_flag = ptx_el_1_ps
+	clr_country_flag = ptx_el_1_jpp
+	clr_country_flag = ptx_el_1_ad
+	clr_country_flag = ptx_el_1_il
+	clr_country_flag = ptx_el_1_chega
+	clr_country_flag = ptx_ganhou_gov_pcp
+	clr_country_flag = ptx_el_gov_gov_pcp
+	clr_country_flag = ptx_ganhou_gov_esquerda
+	clr_country_flag = ptx_el_gov_gov_esquerda
+	clr_country_flag = ptx_ganhou_gov_ps
+	clr_country_flag = ptx_el_gov_gov_ps
+	clr_country_flag = ptx_ganhou_gov_bloco
+	clr_country_flag = ptx_el_gov_gov_bloco
+	clr_country_flag = ptx_ganhou_gov_ad
+	clr_country_flag = ptx_el_gov_gov_ad
+	clr_country_flag = ptx_ganhou_gov_il
+	clr_country_flag = ptx_el_gov_gov_il
+	clr_country_flag = ptx_ganhou_gov_chega
+	clr_country_flag = ptx_el_gov_gov_chega
+	if = {
+		limit = {
+			check_variable = { ptx_v_pcp > ptx_v_be }
+			check_variable = { ptx_v_pcp > ptx_v_livre }
+			check_variable = { ptx_v_pcp > ptx_v_pan }
+			check_variable = { ptx_v_pcp > ptx_v_ps }
+			check_variable = { ptx_v_pcp > ptx_v_jpp }
+			check_variable = { ptx_v_pcp > ptx_v_ad }
+			check_variable = { ptx_v_pcp > ptx_v_il }
+			check_variable = { ptx_v_pcp > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_pcp
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_be > ptx_v_pcp }
+			check_variable = { ptx_v_be > ptx_v_livre }
+			check_variable = { ptx_v_be > ptx_v_pan }
+			check_variable = { ptx_v_be > ptx_v_ps }
+			check_variable = { ptx_v_be > ptx_v_jpp }
+			check_variable = { ptx_v_be > ptx_v_ad }
+			check_variable = { ptx_v_be > ptx_v_il }
+			check_variable = { ptx_v_be > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_be
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_livre > ptx_v_pcp }
+			check_variable = { ptx_v_livre > ptx_v_be }
+			check_variable = { ptx_v_livre > ptx_v_pan }
+			check_variable = { ptx_v_livre > ptx_v_ps }
+			check_variable = { ptx_v_livre > ptx_v_jpp }
+			check_variable = { ptx_v_livre > ptx_v_ad }
+			check_variable = { ptx_v_livre > ptx_v_il }
+			check_variable = { ptx_v_livre > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_livre
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_pan > ptx_v_pcp }
+			check_variable = { ptx_v_pan > ptx_v_be }
+			check_variable = { ptx_v_pan > ptx_v_livre }
+			check_variable = { ptx_v_pan > ptx_v_ps }
+			check_variable = { ptx_v_pan > ptx_v_jpp }
+			check_variable = { ptx_v_pan > ptx_v_ad }
+			check_variable = { ptx_v_pan > ptx_v_il }
+			check_variable = { ptx_v_pan > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_pan
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_ps > ptx_v_pcp }
+			check_variable = { ptx_v_ps > ptx_v_be }
+			check_variable = { ptx_v_ps > ptx_v_livre }
+			check_variable = { ptx_v_ps > ptx_v_pan }
+			check_variable = { ptx_v_ps > ptx_v_jpp }
+			check_variable = { ptx_v_ps > ptx_v_ad }
+			check_variable = { ptx_v_ps > ptx_v_il }
+			check_variable = { ptx_v_ps > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_ps
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_jpp > ptx_v_pcp }
+			check_variable = { ptx_v_jpp > ptx_v_be }
+			check_variable = { ptx_v_jpp > ptx_v_livre }
+			check_variable = { ptx_v_jpp > ptx_v_pan }
+			check_variable = { ptx_v_jpp > ptx_v_ps }
+			check_variable = { ptx_v_jpp > ptx_v_ad }
+			check_variable = { ptx_v_jpp > ptx_v_il }
+			check_variable = { ptx_v_jpp > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_jpp
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_ad > ptx_v_pcp }
+			check_variable = { ptx_v_ad > ptx_v_be }
+			check_variable = { ptx_v_ad > ptx_v_livre }
+			check_variable = { ptx_v_ad > ptx_v_pan }
+			check_variable = { ptx_v_ad > ptx_v_ps }
+			check_variable = { ptx_v_ad > ptx_v_jpp }
+			check_variable = { ptx_v_ad > ptx_v_il }
+			check_variable = { ptx_v_ad > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_ad
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_il > ptx_v_pcp }
+			check_variable = { ptx_v_il > ptx_v_be }
+			check_variable = { ptx_v_il > ptx_v_livre }
+			check_variable = { ptx_v_il > ptx_v_pan }
+			check_variable = { ptx_v_il > ptx_v_ps }
+			check_variable = { ptx_v_il > ptx_v_jpp }
+			check_variable = { ptx_v_il > ptx_v_ad }
+			check_variable = { ptx_v_il > ptx_v_chega }
+		}
+		set_country_flag = ptx_el_1_il
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_v_chega > ptx_v_pcp }
+			check_variable = { ptx_v_chega > ptx_v_be }
+			check_variable = { ptx_v_chega > ptx_v_livre }
+			check_variable = { ptx_v_chega > ptx_v_pan }
+			check_variable = { ptx_v_chega > ptx_v_ps }
+			check_variable = { ptx_v_chega > ptx_v_jpp }
+			check_variable = { ptx_v_chega > ptx_v_ad }
+			check_variable = { ptx_v_chega > ptx_v_il }
+		}
+		set_country_flag = ptx_el_1_chega
+	}
+	set_temp_variable = { ptx_el_esq_t = 0 }
+	add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
+	add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
+	add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
+	add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
+	add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
+	set_temp_variable = { ptx_el_dir_t = 0 }
+	add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
+	add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
+	add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
+	set_variable = { ptx_el_esq = ptx_el_esq_t }
+	set_variable = { ptx_el_dir = ptx_el_dir_t }
+	if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_el_1_pcp
+					has_country_flag = ptx_el_1_be
+					has_country_flag = ptx_el_1_livre
+					has_country_flag = ptx_el_1_pan
+					has_country_flag = ptx_el_1_ps
+					has_country_flag = ptx_el_1_jpp
+					has_country_flag = ptx_el_1_ad
+					has_country_flag = ptx_el_1_il
+					has_country_flag = ptx_el_1_chega
+				}
+			}
+		}
+		set_country_flag = ptx_el_1_ad
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_pcp
+			has_country_flag = ptx_el_1_pcp
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_pcp
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_be
+			has_country_flag = ptx_el_1_be
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_livre
+			has_country_flag = ptx_el_1_livre
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_pan
+			has_country_flag = ptx_el_1_pan
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_ps
+			has_country_flag = ptx_el_1_ps
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_ps
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_jpp
+			has_country_flag = ptx_el_1_jpp
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_ad
+			has_country_flag = ptx_el_1_ad
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_ad
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_il
+			has_country_flag = ptx_el_1_il
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_il
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_chega
+			has_country_flag = ptx_el_1_chega
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_chega
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_ps
+			NOT = { has_country_flag = ptx_eleicao_ganha }
+			check_variable = { ptx_el_esq > ptx_el_dir }
+			check_variable = { ptx_v_ps > ptx_v_be }
+			check_variable = { ptx_v_ps > ptx_v_livre }
+			check_variable = { ptx_v_ps > ptx_v_pan }
+			check_variable = { ptx_v_ps > ptx_v_pcp }
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_ps
+		set_country_flag = ptx_el_geringonca
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_be
+			NOT = { has_country_flag = ptx_eleicao_ganha }
+			check_variable = { ptx_el_esq > ptx_el_dir }
+			check_variable = { ptx_v_be > 3.99 }
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_livre
+			NOT = { has_country_flag = ptx_eleicao_ganha }
+			check_variable = { ptx_el_esq > ptx_el_dir }
+			check_variable = { ptx_v_livre > 3.99 }
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_pan
+			NOT = { has_country_flag = ptx_eleicao_ganha }
+			check_variable = { ptx_el_esq > ptx_el_dir }
+			check_variable = { ptx_v_pan > 3.99 }
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_candk_pcp
+			NOT = { has_country_flag = ptx_eleicao_ganha }
+			check_variable = { ptx_el_esq > ptx_el_dir }
+			check_variable = { ptx_v_pcp > 3.99 }
+		}
+		set_country_flag = ptx_eleicao_ganha
+		set_country_flag = ptx_ganhou_gov_esquerda
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					has_country_flag = ptx_ganhou_gov_ps
+					check_variable = { ptx_v_ps < 38 }
+				}
+				AND = {
+					has_country_flag = ptx_ganhou_gov_ad
+					check_variable = { ptx_v_ad < 38 }
+				}
+			}
+		}
+		set_country_flag = ptx_ganhou_gov_bloco
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_el_1_ad
+			check_variable = { ptx_el_esq > ptx_el_dir }
+		}
+		set_country_flag = ptx_el_gov_gov_ps
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_pcp
+		}
+		set_country_flag = ptx_el_gov_gov_pcp
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_be
+		}
+		set_country_flag = ptx_el_gov_gov_esquerda
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_livre
+		}
+		set_country_flag = ptx_el_gov_gov_esquerda
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_pan
+		}
+		set_country_flag = ptx_el_gov_gov_esquerda
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_ps
+		}
+		set_country_flag = ptx_el_gov_gov_ps
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_jpp
+		}
+		set_country_flag = ptx_el_gov_gov_esquerda
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_ad
+		}
+		set_country_flag = ptx_el_gov_gov_ad
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_il
+		}
+		set_country_flag = ptx_el_gov_gov_il
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_1_chega
+		}
+		set_country_flag = ptx_el_gov_gov_chega
+	}
+}
+
+ptx_el_grafico = {
+	custom_effect_tooltip = PTX_el_grafico_tt
+	hidden_effect = {
+		set_temp_variable = { ptx_el_teste = party_popularity_100@ruling_party }
+		if = {
+			limit = {
+				check_variable = { ptx_el_teste > 0 }
+			}
+			set_temp_variable = { ptx_a_social_democrat = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_ps }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_social_democrat = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.5 }
+			add_to_temp_variable = { ptx_a_social_democrat = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_jpp }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_social_democrat = ptx_el_t }
+			set_temp_variable = { ptx_a_libertarian_socialist = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_be }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_libertarian_socialist = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_livre }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_libertarian_socialist = ptx_el_t }
+			set_temp_variable = { ptx_el_t = ptx_v_pan }
+			multiply_temp_variable = { ptx_el_t = 0.5 }
+			add_to_temp_variable = { ptx_a_libertarian_socialist = ptx_el_t }
+			set_temp_variable = { ptx_a_communist = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_pcp }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_communist = ptx_el_t }
+			set_temp_variable = { ptx_a_social_liberal = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_il }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_social_liberal = ptx_el_t }
+			set_temp_variable = { ptx_a_market_liberal = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = 0.75 }
+			add_to_temp_variable = { ptx_a_market_liberal = ptx_el_t }
+			set_temp_variable = { ptx_a_conservative = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_ad }
+			multiply_temp_variable = { ptx_el_t = 0.25 }
+			add_to_temp_variable = { ptx_a_conservative = ptx_el_t }
+			set_temp_variable = { ptx_a_authoritarian_democrat = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_chega }
+			multiply_temp_variable = { ptx_el_t = 1 }
+			add_to_temp_variable = { ptx_a_authoritarian_democrat = ptx_el_t }
+			set_temp_variable = { ptx_a_totalitarian_socialist = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = 0.15 }
+			add_to_temp_variable = { ptx_a_totalitarian_socialist = ptx_el_t }
+			set_temp_variable = { ptx_a_nationalist = 0 }
+			set_temp_variable = { ptx_el_t = ptx_v_outros }
+			multiply_temp_variable = { ptx_el_t = 0.85 }
+			add_to_temp_variable = { ptx_a_nationalist = ptx_el_t }
+			set_temp_variable = { ptx_a_fascist = 0 }
+			set_temp_variable = { ptx_a_national_socialist = 0 }
+			set_temp_variable = { ptx_el_i = 0 }
+			while_loop_effect = {
+				limit = {
+					check_variable = { ptx_el_i < 300 }
+				}
+				add_to_temp_variable = { ptx_el_i = 1 }
+				set_temp_variable = { ptx_el_mexeu = 0 }
+				set_temp_variable = { ptx_el_d = ptx_a_social_democrat }
+				set_temp_variable = { ptx_el_p = party_popularity_100@social_democrat }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = social_democrat
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = social_democrat
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_libertarian_socialist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@libertarian_socialist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = libertarian_socialist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = libertarian_socialist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_communist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@communist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = communist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = communist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_social_liberal }
+				set_temp_variable = { ptx_el_p = party_popularity_100@social_liberal }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = social_liberal
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = social_liberal
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_market_liberal }
+				set_temp_variable = { ptx_el_p = party_popularity_100@market_liberal }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = market_liberal
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = market_liberal
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_conservative }
+				set_temp_variable = { ptx_el_p = party_popularity_100@conservative }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = conservative
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = conservative
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_authoritarian_democrat }
+				set_temp_variable = { ptx_el_p = party_popularity_100@authoritarian_democrat }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = authoritarian_democrat
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = authoritarian_democrat
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_totalitarian_socialist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@totalitarian_socialist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = totalitarian_socialist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = totalitarian_socialist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_nationalist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@nationalist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = nationalist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = nationalist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_fascist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@fascist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = fascist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = fascist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				set_temp_variable = { ptx_el_d = ptx_a_national_socialist }
+				set_temp_variable = { ptx_el_p = party_popularity_100@national_socialist }
+				subtract_from_temp_variable = { ptx_el_d = ptx_el_p }
+				if = {
+					limit = {
+						check_variable = { ptx_el_d > 0.7 }
+					}
+					add_popularity = {
+						ideology = national_socialist
+						popularity = 0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { ptx_el_d < -0.7 }
+					}
+					add_popularity = {
+						ideology = national_socialist
+						popularity = -0.01
+					}
+					set_temp_variable = { ptx_el_mexeu = 1 }
+				}
+				if = {
+					limit = {
+						check_variable = { ptx_el_mexeu = 0 }
+					}
+					set_temp_variable = { break = 1 }
+				}
+			}
+		}
+	}
+}
+
+ptx_el_posse_vitoria = {
+	set_country_flag = { flag = ptx_el_resultado days = 400 value = 1 }
+	if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_ad
+		}
+		ptx_tomar_poder_ad = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = market_liberal
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_ps
+		}
+		ptx_tomar_poder_ps = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_esquerda
+		}
+		ptx_tomar_poder_esquerda = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_il
+		}
+		ptx_tomar_poder_il = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_liberal
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_chega
+		}
+		ptx_tomar_poder_chega = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = authoritarian_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_pcp
+		}
+		ptx_tomar_poder_pcp = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = communist
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ganhou_gov_bloco
+		}
+		ptx_tomar_poder_bloco = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	ptx_el_grafico = yes
+}
+
+ptx_el_posse_derrota = {
+	set_country_flag = { flag = ptx_el_resultado days = 400 value = 1 }
+	if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_ad
+		}
+		ptx_tomar_poder_ad = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = market_liberal
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_ps
+		}
+		ptx_tomar_poder_ps = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_esquerda
+		}
+		ptx_tomar_poder_esquerda = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_il
+		}
+		ptx_tomar_poder_il = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_liberal
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_chega
+		}
+		ptx_tomar_poder_chega = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = authoritarian_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_pcp
+		}
+		ptx_tomar_poder_pcp = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = communist
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_bloco
+		}
+		ptx_tomar_poder_bloco = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_el_data_fixa
+			}
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = yes
+				last_election = "2021.1.24"
+				election_frequency = 48
+			}
+		}
+	}
+	ptx_el_grafico = yes
+}
+
+ptx_el_carregar_vencedor = {
+	custom_effect_tooltip = PTX_el_vencedor_tt
+	if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_pcp
+		}
+		ptx_carregar_gov_pcp = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_esquerda
+		}
+		ptx_carregar_gov_esquerda = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_ps
+		}
+		ptx_carregar_gov_ps = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_bloco
+		}
+		ptx_carregar_gov_bloco = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_ad
+		}
+		ptx_carregar_gov_ad = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_il
+		}
+		ptx_carregar_gov_il = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_el_gov_gov_chega
+		}
+		ptx_carregar_gov_chega = yes
+	}
+}
+
+ptx_cj_limites = {
+	if = {
+		limit = {
+			check_variable = { ptx_golpe > 100 }
+		}
+		set_variable = { ptx_golpe = 100 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_golpe < 0 }
+		}
+		set_variable = { ptx_golpe = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_suspeita > 100 }
+		}
+		set_variable = { ptx_suspeita = 100 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_suspeita < 0 }
+		}
+		set_variable = { ptx_suspeita = 0 }
+	}
+}
+
+ptx_cj_mes = {
+	if = {
+		limit = {
+			has_country_flag = ptx_conspiracao
+			NOT = { has_country_flag = ptx_golpe_dado }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_suspeita > 40 }
+			}
+			random_list = {
+				70 = {
+					modifier = {
+						factor = 0.5
+						check_variable = { ptx_suspeita > 64 }
+					}
+				}
+				30 = {
+					country_event = { id = ptx.1021 }
+				}
+			}
+		}
+	}
+}
+
+# ---------------- 4.1: A GUERRA REBENTA AOS POUCOS
+ptx_gc_comecar_cadeia = {
+	custom_effect_tooltip = PTX_gc_cadeia_tt
+	hidden_effect = {
+		ptx_sair_da_nato = yes
+		set_country_flag = ptx_lado_rep
+		set_country_flag = ptx_f_rep
+		set_global_flag = ptx_guerra_portuguesa
+		set_global_flag = ptx_cadeia
+		set_global_flag = ptx_gc_preparacao
+		set_global_flag = { flag = ptx_escolher_lado days = 60 value = 1 }
+		ptx_fechar_pol = yes
+		if = {
+			limit = {
+				has_idea = ai_disabled_production
+			}
+			remove_ideas = ai_disabled_production
+		}
+		country_lock_all_division_template = no
+	}
+	hidden_effect = {
+		ptx_fac_base = yes
+		load_oob = "PTX_PTR"
+		load_focus_tree = { tree = ptx_arvore_g_rep keep_completed = yes }
+		country_event = { id = ptx.951 hours = 6 }
+		country_event = { id = ptx.950 days = 1 }
+		country_event = { id = ptx.952 days = 30 }
+	}
+}
+
+ptx_gc_cadeia_passo = {
+	if = {
+		limit = {
+			has_global_flag = ptx_guerra_portuguesa
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_rev }
+			}
+			set_global_flag = ptx_cad_rev
+			1743 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1746 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			179 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1747 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_rev = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.960 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_jun }
+			}
+			set_global_flag = ptx_cad_jun
+			180 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1734 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_jun = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.961 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_cor }
+			}
+			set_global_flag = ptx_cad_cor
+			1730 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1731 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_cor = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.962 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_nac }
+			}
+			set_global_flag = ptx_cad_nac
+			1728 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_nac = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.963 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_fp }
+			}
+			set_global_flag = ptx_cad_fp
+			1744 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_fp = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.964 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_mrp }
+			}
+			set_global_flag = ptx_cad_mrp
+			1739 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_mrp = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.965 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_est }
+			}
+			set_global_flag = ptx_cad_est
+			1736 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_est = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.966 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_agr }
+			}
+			set_global_flag = ptx_cad_agr
+			1741 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_agr = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.967 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_mz }
+			}
+			set_global_flag = ptx_cad_mz
+			1745 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_mz = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.968 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_mal }
+			}
+			set_global_flag = ptx_cad_mal
+			181 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1735 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_mal = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.969 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_rec }
+			}
+			set_global_flag = ptx_cad_rec
+			1742 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			1737 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_rec = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.970 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_car }
+			}
+			set_global_flag = ptx_cad_car
+			1748 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_car = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.971 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_bar }
+			}
+			set_global_flag = ptx_cad_bar
+			1729 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_bar = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.972 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_mir }
+			}
+			set_global_flag = ptx_cad_mir
+			1732 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_mir = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.973 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_aco }
+			}
+			set_global_flag = ptx_cad_aco
+			698 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_aco = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.974 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_mad }
+			}
+			set_global_flag = ptx_cad_mad
+			697 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_mad = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.975 }
+			}
+			country_event = { id = ptx.950 hours = 28 random_hours = 10 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = ptx_cad_fat }
+			}
+			set_global_flag = ptx_cad_fat
+			1740 = {
+				teleport_armies = {
+					to_state = 112
+					limit = { original_tag = POR }
+				}
+			}
+			ptx_nasce_fat = yes
+			ptx_gc_todas_semana = yes
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.976 }
+			}
+			set_global_flag = ptx_cadeia_fim
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = ptx_cad_decidido }
+				}
+				country_event = { id = ptx.959 days = 1 }
+			}
+		}
+	}
+}
+
+ptx_gc_abrir_fogo = {
+	custom_effect_tooltip = PTX_gc_fogo_tt
+	if = {
+		limit = {
+			has_global_flag = ptx_guerra_portuguesa
+			has_global_flag = ptx_gc_preparacao
+		}
+		hidden_effect = {
+			clr_global_flag = ptx_gc_preparacao
+			set_global_flag = ptx_gc_fogo
+			if = {
+				limit = {
+					has_global_flag = ptx_cadeia
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_rev }
+					}
+					set_global_flag = ptx_cad_rev
+					1743 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1746 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					179 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1747 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_rev = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_jun }
+					}
+					set_global_flag = ptx_cad_jun
+					180 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1734 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_jun = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_cor }
+					}
+					set_global_flag = ptx_cad_cor
+					1730 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1731 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_cor = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_nac }
+					}
+					set_global_flag = ptx_cad_nac
+					1728 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_nac = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_fp }
+					}
+					set_global_flag = ptx_cad_fp
+					1744 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_fp = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_mrp }
+					}
+					set_global_flag = ptx_cad_mrp
+					1739 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_mrp = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_est }
+					}
+					set_global_flag = ptx_cad_est
+					1736 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_est = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_agr }
+					}
+					set_global_flag = ptx_cad_agr
+					1741 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_agr = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_mz }
+					}
+					set_global_flag = ptx_cad_mz
+					1745 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_mz = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_mal }
+					}
+					set_global_flag = ptx_cad_mal
+					181 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1735 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_mal = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_rec }
+					}
+					set_global_flag = ptx_cad_rec
+					1742 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					1737 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_rec = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_car }
+					}
+					set_global_flag = ptx_cad_car
+					1748 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_car = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_bar }
+					}
+					set_global_flag = ptx_cad_bar
+					1729 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_bar = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_mir }
+					}
+					set_global_flag = ptx_cad_mir
+					1732 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_mir = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_aco }
+					}
+					set_global_flag = ptx_cad_aco
+					698 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_aco = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_mad }
+					}
+					set_global_flag = ptx_cad_mad
+					697 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_mad = yes
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = ptx_cad_fat }
+					}
+					set_global_flag = ptx_cad_fat
+					1740 = {
+						teleport_armies = {
+							to_state = 112
+							limit = { original_tag = POR }
+						}
+					}
+					ptx_nasce_fat = yes
+				}
+				set_global_flag = ptx_cadeia_fim
+			}
+			ptx_gc_todas_semana = yes
+			every_country = {
+				limit = {
+					is_ai = no
+					has_country_flag = ptx_fac
+				}
+				country_event = { id = ptx.170 hours = 6 }
+				country_event = { id = ptx.301 days = 2 }
+			}
+			news_event = { id = ptx.400 hours = 12 }
+		}
+		ptx_se_guerra = yes
+	}
+}
+
+# ---------------- 4.2: O GOLPE DE CADA PARTIDO
+ptx_golpe_sucesso = {
+	clr_country_flag = ptx_conspiracao
+	if = {
+		limit = {
+			has_country_flag = ptx_cand_pcp
+		}
+		country_event = { id = ptx.1040 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_be
+		}
+		country_event = { id = ptx.1041 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_livre
+		}
+		country_event = { id = ptx.1042 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_pan
+		}
+		country_event = { id = ptx.1043 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_ps
+		}
+		country_event = { id = ptx.1044 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_jpp
+		}
+		country_event = { id = ptx.1045 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_psd
+		}
+		country_event = { id = ptx.1046 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_cds
+		}
+		country_event = { id = ptx.1047 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_il
+		}
+		country_event = { id = ptx.1048 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_cand_chega
+		}
+		country_event = { id = ptx.1049 }
+	}
+	else = {
+		country_event = { id = ptx.1044 }
+	}
+}
+
+ptx_golpe_tomar_pcp = {
+	custom_effect_tooltip = PTX_golpe_tomar_pcp_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_pcp
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = communist long_name = PTX_golpe_pcp_partido_longo name = PTX_golpe_pcp_partido }
+		set_politics = { ruling_party = communist elections_allowed = no }
+		change_government_type_communist_party_state = yes
+		hidden_effect = { ptx_recrutar_golpe_pcp = yes }
+		promote_character = { character = PTX_golpe_pcp ideology = ptx_cunhalismo }
+		if = {
+			limit = {
+				has_government = communist
+				NOT = { has_country_leader = { character = PTX_golpe_pcp ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_pcp ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_pcp
+				desc = PTX_golpe_pcp_desc
+				picture = "gfx/leaders/PTX/golpe_pcp.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_cunhalismo
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_pcp = yes
+	}
+}
+
+ptx_golpe_tomar_be = {
+	custom_effect_tooltip = PTX_golpe_tomar_be_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_be
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = libertarian_socialist long_name = PTX_golpe_be_partido_longo name = PTX_golpe_be_partido }
+		set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+		change_government_type_revolutionary_front = yes
+		hidden_effect = { ptx_recrutar_golpe_be = yes }
+		promote_character = { character = PTX_golpe_be ideology = ptx_poder_popular }
+		if = {
+			limit = {
+				has_government = libertarian_socialist
+				NOT = { has_country_leader = { character = PTX_golpe_be ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_be ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_be
+				desc = PTX_golpe_be_desc
+				picture = "gfx/leaders/PTX/golpe_be.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_poder_popular
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_be = yes
+	}
+}
+
+ptx_golpe_tomar_livre = {
+	custom_effect_tooltip = PTX_golpe_tomar_livre_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_livre
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = social_democrat long_name = PTX_golpe_livre_partido_longo name = PTX_golpe_livre_partido }
+		set_politics = { ruling_party = social_democrat elections_allowed = no }
+		change_government_type_provisional_government = yes
+		hidden_effect = { ptx_recrutar_golpe_livre = yes }
+		promote_character = { character = PTX_golpe_livre ideology = ptx_pintasilguismo }
+		if = {
+			limit = {
+				has_government = social_democrat
+				NOT = { has_country_leader = { character = PTX_golpe_livre ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_livre ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_livre
+				desc = PTX_golpe_livre_desc
+				picture = "gfx/leaders/PTX/golpe_livre.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_pintasilguismo
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_livre = yes
+	}
+}
+
+ptx_golpe_tomar_pan = {
+	custom_effect_tooltip = PTX_golpe_tomar_pan_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_pan
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = social_democrat long_name = PTX_golpe_pan_partido_longo name = PTX_golpe_pan_partido }
+		set_politics = { ruling_party = social_democrat elections_allowed = no }
+		change_government_type_directorial_system = yes
+		hidden_effect = { ptx_recrutar_golpe_pan = yes }
+		promote_character = { character = PTX_golpe_pan ideology = ptx_emergencia_climatica }
+		if = {
+			limit = {
+				has_government = social_democrat
+				NOT = { has_country_leader = { character = PTX_golpe_pan ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_pan ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_pan
+				desc = PTX_golpe_pan_desc
+				picture = "gfx/leaders/PTX/golpe_pan.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_emergencia_climatica
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_pan = yes
+	}
+}
+
+ptx_golpe_tomar_ps = {
+	custom_effect_tooltip = PTX_golpe_tomar_ps_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_ps
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = social_democrat long_name = PTX_golpe_ps_partido_longo name = PTX_golpe_ps_partido }
+		set_politics = { ruling_party = social_democrat elections_allowed = no }
+		change_government_type_provisional_government = yes
+		hidden_effect = { ptx_recrutar_golpe_ps = yes }
+		promote_character = { character = PTX_golpe_ps ideology = ptx_salvacao_nacional }
+		if = {
+			limit = {
+				has_government = social_democrat
+				NOT = { has_country_leader = { character = PTX_golpe_ps ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_ps ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_ps
+				desc = PTX_golpe_ps_desc
+				picture = "gfx/leaders/PTX/golpe_ps.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_salvacao_nacional
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_ps = yes
+	}
+}
+
+ptx_golpe_tomar_jpp = {
+	custom_effect_tooltip = PTX_golpe_tomar_jpp_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_jpp
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = social_democrat long_name = PTX_golpe_jpp_partido_longo name = PTX_golpe_jpp_partido }
+		set_politics = { ruling_party = social_democrat elections_allowed = no }
+		change_government_type_directorial_system = yes
+		hidden_effect = { ptx_recrutar_golpe_jpp = yes }
+		promote_character = { character = PTX_golpe_jpp ideology = ptx_atlantismo }
+		if = {
+			limit = {
+				has_government = social_democrat
+				NOT = { has_country_leader = { character = PTX_golpe_jpp ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_jpp ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_jpp
+				desc = PTX_golpe_jpp_desc
+				picture = "gfx/leaders/PTX/golpe_jpp.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_atlantismo
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_jpp = yes
+	}
+}
+
+ptx_golpe_tomar_psd = {
+	custom_effect_tooltip = PTX_golpe_tomar_psd_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_psd
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = market_liberal long_name = PTX_golpe_psd_partido_longo name = PTX_golpe_psd_partido }
+		set_politics = { ruling_party = market_liberal elections_allowed = no }
+		change_government_type_military_dictatorship = yes
+		hidden_effect = { ptx_recrutar_golpe_psd = yes }
+		promote_character = { character = PTX_golpe_psd ideology = ptx_ordem_e_reforma }
+		if = {
+			limit = {
+				has_government = market_liberal
+				NOT = { has_country_leader = { character = PTX_golpe_psd ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_psd ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_psd
+				desc = PTX_golpe_psd_desc
+				picture = "gfx/leaders/PTX/golpe_psd.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_ordem_e_reforma
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_psd = yes
+	}
+}
+
+ptx_golpe_tomar_cds = {
+	custom_effect_tooltip = PTX_golpe_tomar_cds_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_cds
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = conservative long_name = PTX_golpe_cds_partido_longo name = PTX_golpe_cds_partido }
+		set_politics = { ruling_party = conservative elections_allowed = no }
+		change_government_type_presidential_dictatorship = yes
+		hidden_effect = { ptx_recrutar_golpe_cds = yes }
+		promote_character = { character = PTX_golpe_cds ideology = ptx_ordem_crista }
+		if = {
+			limit = {
+				has_government = conservative
+				NOT = { has_country_leader = { character = PTX_golpe_cds ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_cds ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_cds
+				desc = PTX_golpe_cds_desc
+				picture = "gfx/leaders/PTX/golpe_cds.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_ordem_crista
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_cds = yes
+	}
+}
+
+ptx_golpe_tomar_il = {
+	custom_effect_tooltip = PTX_golpe_tomar_il_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_il
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = social_liberal long_name = PTX_golpe_il_partido_longo name = PTX_golpe_il_partido }
+		set_politics = { ruling_party = social_liberal elections_allowed = no }
+		change_government_type_directorial_system = yes
+		hidden_effect = { ptx_recrutar_golpe_il = yes }
+		promote_character = { character = PTX_golpe_il ideology = ptx_tecnocracia_liberal }
+		if = {
+			limit = {
+				has_government = social_liberal
+				NOT = { has_country_leader = { character = PTX_golpe_il ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_il ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_il
+				desc = PTX_golpe_il_desc
+				picture = "gfx/leaders/PTX/golpe_il.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_tecnocracia_liberal
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_il = yes
+	}
+}
+
+ptx_golpe_tomar_chega = {
+	custom_effect_tooltip = PTX_golpe_tomar_chega_tt
+	hidden_effect = {
+		set_country_flag = ptx_golpe_chega
+		set_country_flag = ptx_golpe_feito
+		set_party_name = { ideology = authoritarian_democrat long_name = PTX_golpe_chega_partido_longo name = PTX_golpe_chega_partido }
+		set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+		change_government_type_presidential_dictatorship = yes
+		hidden_effect = { ptx_recrutar_golpe_chega = yes }
+		promote_character = { character = PTX_golpe_chega ideology = ptx_quarta_republica }
+		if = {
+			limit = {
+				has_government = authoritarian_democrat
+				NOT = { has_country_leader = { character = PTX_golpe_chega ruling_only = yes } }
+				NOT = { has_country_leader = { name = PTX_golpe_chega ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = PTX_golpe_chega
+				desc = PTX_golpe_chega_desc
+				picture = "gfx/leaders/PTX/golpe_chega.png"
+				expire = "2100.1.1.1"
+				ideology = ptx_quarta_republica
+				traits = { PTX_junta_golpista }
+			}
+		}
+		add_timed_idea = { idea = PTXI_gp_golpe_recente days = 365 }
+		ptx_carregar_golpe_chega = yes
+	}
+}
+
+ptx_criar_faccao_pacto = {
+	if = {
+		limit = {
+			is_in_faction = yes
+			is_faction_leader = no
+		}
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_in_faction = no
+		}
+		create_faction_from_template = { template = PTX_faccao_pacto name = PTX_faccao_pacto }
+	}
+}
+
+ptx_criar_faccao_sul_europa = {
+	if = {
+		limit = {
+			is_in_faction = yes
+			is_faction_leader = no
+		}
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_in_faction = no
+		}
+		create_faction_from_template = { template = PTX_faccao_sul_europa name = PTX_faccao_sul_europa }
+	}
+}
+
+ptx_criar_faccao_iberica = {
+	if = {
+		limit = {
+			is_in_faction = yes
+			is_faction_leader = no
+		}
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_in_faction = no
+		}
+		create_faction_from_template = { template = PTX_faccao_iberica name = PTX_faccao_iberica }
+	}
+}
+
+ptx_criar_faccao_macaronesia = {
+	if = {
+		limit = {
+			is_in_faction = yes
+			is_faction_leader = no
+		}
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_in_faction = no
+		}
+		create_faction_from_template = { template = PTX_faccao_macaronesia name = PTX_faccao_macaronesia }
+	}
+}
+
+ptx_criar_faccao_cristandade = {
+	if = {
+		limit = {
+			is_in_faction = yes
+			is_faction_leader = no
+		}
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_in_faction = no
+		}
+		create_faction_from_template = { template = PTX_faccao_cristandade name = PTX_faccao_cristandade }
+	}
+}
+

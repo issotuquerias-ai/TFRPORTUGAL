@@ -1,0 +1,3 @@
+# Portugal em Chamas 4.3: provincias ultramarinas sem pais no The Fire Rises
+PMU = "countries/PTX Macau.txt"
+PIN = "countries/PTX Estado da Índia.txt"

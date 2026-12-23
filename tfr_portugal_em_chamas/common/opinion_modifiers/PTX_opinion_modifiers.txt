@@ -1,0 +1,31 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+opinion_modifiers = {
+	PTX_mediador = {
+		value = 30
+	}
+	PTX_eixo_iberico = {
+		value = 50
+	}
+	PTX_lusofonia = {
+		value = 40
+	}
+	PTX_camaradas = {
+		value = 50
+	}
+	PTX_coroas = {
+		value = 45
+	}
+	PTX_alianca = {
+		value = 75
+	}
+	PTX_cimeira = {
+		value = 20
+		decay = 1
+	}
+	PTX_desconfianca = {
+		value = -25
+		decay = 1
+	}
+}

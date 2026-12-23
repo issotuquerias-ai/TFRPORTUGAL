@@ -1,0 +1,71 @@
+# Histórico de versões
+
+## 4.5 — Cabo Verde independente e decisões que abrem com os focos
+*23 dez 2026*
+
+- Cabo Verde começa independente, como na realidade desde 1975 (no The Fire Rises e no Redux começava português). A categoria «O Ultramar» só aparece quando uma antiga colónia volta a ser de Portugal.
+- As decisões de «Governar Portugal» e de «Comunicação Política» abrem com os focos: cada uma aparece quando se faz o foco ligado a ela, na árvore de arranque ou na do governo, e a dica do foco diz que decisão abre.
+- Uma música sugerida para cada super evento, na Oficina e num ficheiro à parte (José Afonso, Sérgio Godinho, Dulce Pontes, Madredeus, Carlos Paredes e outros). Não vêm no mod: cada jogador põe as suas.
+
+## 4.4 — Um mês antes do primeiro tiro
+*23 dez 2026*
+
+- Guerra civil com um mês de espera. Quando o Governo cai (ou falha um golpe), as fações aparecem no mapa uma a uma, em menos de quatro semanas, e ninguém dispara. A guerra começa trinta dias depois do foco que a desencadeia: nesse dia vêm o super evento, os primeiros tiros em Santarém e a notícia ao mundo, e quem faz fronteira entra em guerra.
+- Pode-se mudar de lado durante esse mês e no primeiro mês de guerra.
+- Painel de política: o ícone da ideologia de Portugal passa a ter o símbolo do partido (PS, PSD, CDS–PP, IL, Chega, BE, PCP e PCTP/MRPP), com objetos ligados a cada um. Só muda quando governa o líder desse partido; juntas, revoluções e golpes guardam o seu ícone. Os grupos de extrema-direita ficam com os ícones genéricos do The Fire Rises.
+- O Governo da República na guerra civil passa a centro-esquerda (Left-Centrism), para não aparecer com o símbolo do PS.
+
+## 4.3 — O Ultramar e o caminho secreto
+*23 dez 2026*
+
+- Caminho secreto «O Regresso» (28 focos), escondido no fim de «Orgulhosamente Sós». É sátira, no tom das outras árvores do regime, e usa o retrato que o próprio Hearts of Iron IV já traz.
+- As antigas colónias: quando Angola, Moçambique, a Guiné, Cabo Verde, São Tomé e Príncipe, Timor, Macau ou o Estado da Índia voltam a Portugal, há quatro escolhas: província ultramarina (um estado fantoche com a bandeira proposta em 1965 e árvore própria de 16 focos), o mesmo mas jogando com ela, integrar, ou devolver.
+- Duas categorias de decisões novas, «O Ultramar» e «A Província», e o super evento «Do Minho a Timor».
+- Todos os super eventos passam a usar fotografias verdadeiras, tratadas como fotografias de jornal. Ficaram só citações que se podem confirmar.
+
+## 4.2 — Eleições ligadas ao The Fire Rises e golpes por partido
+*23 dez 2026*
+
+- Portugal pintado no mapa de escolha do país do The Fire Redux, com os Açores e a Madeira.
+- As eleições são na data que o The Fire Rises já mostra (janeiro de 2021), as sondagens partem do gráfico de partidos do TFR, e quem ganha toma posse nessa noite.
+- Campanha por fases, com ações que levam dias, contra-campanha e sabotagem, e campanha distrito a distrito, clicando no mapa (27 distritos e as ilhas).
+- Depois de uma derrota, a conspiração prepara-se nas decisões até 80%. Cada partido tem o seu golpe, com pedido de ajuda a outro país, e uma árvore própria depois do golpe (dez árvores de 23 focos).
+- Revisão de todas as decisões.
+
+## 4.1 — Eleições a sério
+*23 dez 2026*
+
+- Escolhe-se o partido com que se vai a votos, não quem ganha. Seis meses de campanha nas decisões e uma sondagem por mês, a partir dos resultados das legislativas de 2025.
+- Se perderes, a árvore «A Derrota»: aceitar, ou reivindicar a vitória e preparar um golpe. Se o golpe falhar, o país parte-se.
+- A guerra civil passa a rebentar aos poucos, uma região de cada vez.
+- Ecrãs de carregamento com fotografias de Portugal, Portugal no ecrã de escolha do país e um menu principal novo.
+
+## 4.0 — Dezoito guerras civis
+*22 dez 2026*
+
+- Cada uma das dezoito fações tem a sua árvore (714 focos ao todo), com a guerra, o pós-guerra de quem ganha e a conquista lá fora. Os extremistas têm tom duro; as fações moderadas, um tom mais leve.
+- Fações novas a partir de grupos e movimentos reais, sem nomes de pessoas. Portugal sai da NATO quando a guerra começa.
+- Notícias da guerra ao estilo do The Fire Rises e um super evento de vitória para cada fação.
+- Ícones novos ao estilo do TFR, bandeiras verdadeiras e os símbolos reais dos partidos nas árvores. Decisões: de 18 para 235.
+
+## 3.0 — O mapa e a guerra civil
+*20 dez 2026*
+
+- Mapa novo: Portugal passa de 4 para 25 regiões e de 37 para 107 províncias.
+- Guerra civil com dezoito fações, cada uma com terra, tropas, bandeira e chefia. Árvore da guerra com 174 focos e pós-guerra para cada vencedor.
+- Cada governo tem medidas do programa do próprio partido. Oito ramos de império e expansão, conforme o regime.
+- Só aparecem pessoas vivas em 2020, à frente de governos eleitos e de cargos constitucionais. As ditaduras são chefiadas por órgãos coletivos ou personagens inventadas.
+
+## 2.0 — Os partidos de hoje
+*19 dez 2026*
+
+- 33 árvores com 713 focos, com finais. Governos dos partidos atuais: PS, AD, Chega, acordo à esquerda, IL, Bloco Central e CDU.
+- 47 super eventos, cada um com fotografia e música própria: peças clássicas de domínio público tocadas em computador e composições originais.
+- A Oficina: uma página que corre no navegador, sem internet, para pôr músicas e retratos no mod.
+
+## 1.0 — Primeira versão
+*19 dez 2026*
+
+- A árvore «Portugal, 2020» e cinco caminhos depois da queda do Governo: Abril Renovado, Portugal Atlântico, Poder Popular, Junta de Salvação e Restauração, cada um com dois ramos.
+- 6 árvores, 154 focos e 40 acontecimentos.
+

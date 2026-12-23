@@ -1,0 +1,32 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_new_term_election = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = POR
+					has_country_flag = ptx_em_campanha
+					has_country_flag = ptx_el_data_fixa
+				}
+				country_event = { id = ptx.980 }
+			}
+		}
+	}
+	on_weekly_POR = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_em_campanha
+				}
+				ptx_el_semana = yes
+			}
+		}
+	}
+	on_monthly_POR = {
+		effect = {
+			ptx_cj_mes = yes
+		}
+	}
+}

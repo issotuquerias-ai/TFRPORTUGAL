@@ -1,0 +1,285 @@
+# The Fire Rises: Portugal em Chamas 4.5
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+music = {
+	name = "ptx_m_gymnopedie"
+	file = "ptx_m_gymnopedie.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_verao_vivaldi"
+	file = "ptx_m_verao_vivaldi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_beethoven7"
+	file = "ptx_m_beethoven7.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_maria_da_fonte"
+	file = "ptx_m_maria_da_fonte.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_ase"
+	file = "ptx_m_ase.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_rosa"
+	file = "ptx_m_rosa.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_alianca_dem"
+	file = "ptx_m_alianca_dem.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_novo_mundo"
+	file = "ptx_m_novo_mundo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_geringonca"
+	file = "ptx_m_geringonca.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_choque"
+	file = "ptx_m_choque.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_danubio"
+	file = "ptx_m_danubio.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_margem_sul"
+	file = "ptx_m_margem_sul.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_madrugada"
+	file = "ptx_m_madrugada.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_montanha"
+	file = "ptx_m_montanha.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_chumbo"
+	file = "ptx_m_chumbo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_quarteis"
+	file = "ptx_m_quarteis.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_rejouissance"
+	file = "ptx_m_rejouissance.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_abril"
+	file = "ptx_m_abril.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_atlantico"
+	file = "ptx_m_atlantico.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_alegria"
+	file = "ptx_m_alegria.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_thaxted"
+	file = "ptx_m_thaxted.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_quarta"
+	file = "ptx_m_quarta.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_marcha_funebre"
+	file = "ptx_m_marcha_funebre.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_alla_marcia"
+	file = "ptx_m_alla_marcia.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_delgado"
+	file = "ptx_m_delgado.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_toccata"
+	file = "ptx_m_toccata.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_internacional"
+	file = "ptx_m_internacional.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_cunhal"
+	file = "ptx_m_cunhal.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_revolucionario"
+	file = "ptx_m_revolucionario.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_educador"
+	file = "ptx_m_educador.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_marselhesa"
+	file = "ptx_m_marselhesa.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_capricho"
+	file = "ptx_m_capricho.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_espanha"
+	file = "ptx_m_espanha.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_lusofonia"
+	file = "ptx_m_lusofonia.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_gnossienne"
+	file = "ptx_m_gnossienne.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_reino"
+	file = "ptx_m_reino.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_miserere"
+	file = "ptx_m_miserere.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_cold_song"
+	file = "ptx_m_cold_song.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_quinto"
+	file = "ptx_m_quinto.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_mundial"
+	file = "ptx_m_mundial.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_cadeira"
+	file = "ptx_m_cadeira.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_portuguesa"
+	file = "ptx_m_portuguesa.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_alegria_final"
+	file = "ptx_m_alegria_final.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_mundo_final"
+	file = "ptx_m_mundo_final.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_iberia_final"
+	file = "ptx_m_iberia_final.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_internacional_final"
+	file = "ptx_m_internacional_final.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_cravos_final"
+	file = "ptx_m_cravos_final.ogg"
+	volume = 0.65
+}
+
