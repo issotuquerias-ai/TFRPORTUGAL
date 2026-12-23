@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.5** (23 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.6** (23 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -29,11 +29,11 @@ O `LEIA-ME.txt` tem tudo: como ver cada parte sem esperar (consola), créditos e
 A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas no mod.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 4.5 — Cabo Verde independente e decisões que abrem com os focos
+## Última versão: 4.6 — Eleições sincronizadas com o painel de política
 
-- Cabo Verde começa independente, como na realidade desde 1975 (no The Fire Rises e no Redux começava português). A categoria «O Ultramar» só aparece quando uma antiga colónia volta a ser de Portugal.
-- As decisões de «Governar Portugal» e de «Comunicação Política» abrem com os focos: cada uma aparece quando se faz o foco ligado a ela, na árvore de arranque ou na do governo, e a dica do foco diz que decisão abre.
-- Uma música sugerida para cada super evento, na Oficina e num ficheiro à parte (José Afonso, Sérgio Godinho, Dulce Pontes, Madredeus, Carlos Paredes e outros). Não vêm no mod: cada jogador põe as suas.
+- As eleições são seis meses depois de escolher o partido. Durante a campanha o jogo não faz eleições por conta própria, a contagem dos dias está nas decisões («O Dia das Eleições») e, no dia, o jogo vota ao mesmo tempo que o mod: o Governo, o gráfico dos partidos e a data das próximas eleições mudam nessa noite.
+- O gráfico de partidos do painel de política acompanha as sondagens semana a semana: quando um partido sobe ou desce, a fatia dele muda.
+- A Sondagem do Mês deixou de mostrar as contas por dentro e diz quantos dias faltam; o mesmo foi corrigido nos outros acontecimentos das eleições e dos golpes.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

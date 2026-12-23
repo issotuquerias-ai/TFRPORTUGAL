@@ -1,0 +1,21 @@
+# The Fire Rises: Portugal em Chamas 4.6
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+PTX_cat_eleicoes = {
+	PTX_dec_el_dia = {
+		icon = PTX_dec_el_sondagem
+		allowed = { original_tag = POR }
+		activation = {
+			has_country_flag = ptx_em_campanha
+			NOT = { has_country_flag = ptx_el_votou }
+		}
+		available = { always = no }
+		days_mission_timeout = 182
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			ptx_el_votar = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

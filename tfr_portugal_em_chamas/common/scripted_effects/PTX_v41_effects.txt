@@ -1,7 +1,153 @@
-# The Fire Rises: Portugal em Chamas 4.5
+# The Fire Rises: Portugal em Chamas 4.6
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # ---------------- 4.2: ELEICOES SINCRONIZADAS COM O THE FIRE RISES
+ptx_el_suspender = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = social_democrat
+			}
+			set_politics = { ruling_party = social_democrat elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = market_liberal
+			}
+			set_politics = { ruling_party = market_liberal elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = social_liberal
+			}
+			set_politics = { ruling_party = social_liberal elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = conservative
+			}
+			set_politics = { ruling_party = conservative elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = authoritarian_democrat
+			}
+			set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = libertarian_socialist
+			}
+			set_politics = { ruling_party = libertarian_socialist elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = communist
+			}
+			set_politics = { ruling_party = communist elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = totalitarian_socialist
+			}
+			set_politics = { ruling_party = totalitarian_socialist elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = nationalist
+			}
+			set_politics = { ruling_party = nationalist elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = fascist
+			}
+			set_politics = { ruling_party = fascist elections_allowed = no }
+		}
+		else_if = {
+			limit = {
+				has_government = national_socialist
+			}
+			set_politics = { ruling_party = national_socialist elections_allowed = no }
+		}
+	}
+}
+
+ptx_el_votar = {
+	custom_effect_tooltip = PTX_el_votar_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = social_democrat
+			}
+			set_politics = { ruling_party = social_democrat elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = market_liberal
+			}
+			set_politics = { ruling_party = market_liberal elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = social_liberal
+			}
+			set_politics = { ruling_party = social_liberal elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = conservative
+			}
+			set_politics = { ruling_party = conservative elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = authoritarian_democrat
+			}
+			set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = libertarian_socialist
+			}
+			set_politics = { ruling_party = libertarian_socialist elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = communist
+			}
+			set_politics = { ruling_party = communist elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = totalitarian_socialist
+			}
+			set_politics = { ruling_party = totalitarian_socialist elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = nationalist
+			}
+			set_politics = { ruling_party = nationalist elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = fascist
+			}
+			set_politics = { ruling_party = fascist elections_allowed = yes }
+		}
+		else_if = {
+			limit = {
+				has_government = national_socialist
+			}
+			set_politics = { ruling_party = national_socialist elections_allowed = yes }
+		}
+		set_country_flag = ptx_el_votou
+		hold_election = ROOT
+		country_event = { id = ptx.985 days = 1 }
+	}
+}
+
 ptx_el_iniciar = {
 	if = {
 		limit = {
@@ -51,15 +197,8 @@ ptx_el_iniciar = {
 		ptx_el_normalizar = yes
 		set_variable = { ptx_el_semanas = 0 }
 		set_variable = { ptx_el_distritos = 0 }
-		if = {
-			limit = {
-				date < 2020.11.1
-			}
-			set_country_flag = ptx_el_data_fixa
-		}
-		else = {
-			country_event = { id = ptx.980 days = 182 }
-		}
+		set_variable = { ptx_el_dias = 182 }
+		ptx_el_suspender = yes
 	}
 	set_country_flag = ptx_em_campanha
 	country_event = { id = ptx.981 days = 30 }
@@ -1676,10 +1815,7 @@ ptx_el_semana = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = ptx_el_fase2 }
-			OR = {
-				date > 2020.9.30
-				check_variable = { ptx_el_semanas > 9 }
-			}
+			check_variable = { ptx_el_semanas > 9 }
 		}
 		set_country_flag = ptx_el_fase2
 		country_event = { id = ptx.1001 }
@@ -1687,28 +1823,20 @@ ptx_el_semana = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = ptx_el_fase3 }
-			OR = {
-				AND = {
-					has_country_flag = ptx_el_data_fixa
-					date > 2020.12.31
-				}
-				AND = {
-					NOT = { has_country_flag = ptx_el_data_fixa }
-					check_variable = { ptx_el_semanas > 21 }
-				}
-			}
+			check_variable = { ptx_el_semanas > 21 }
 		}
 		set_country_flag = ptx_el_fase2
 		set_country_flag = ptx_el_fase3
 		country_event = { id = ptx.1002 }
 	}
+	subtract_from_variable = { ptx_el_dias = 7 }
 	if = {
 		limit = {
-			has_country_flag = ptx_el_data_fixa
-			date > 2021.1.29
+			check_variable = { ptx_el_dias < 0 }
 		}
-		country_event = { id = ptx.980 }
+		set_variable = { ptx_el_dias = 0 }
 	}
+	ptx_el_grafico = yes
 	set_temp_variable = { ptx_el_m = ptx_el_semanas }
 	modulo_temp_variable = { ptx_el_m = 4 }
 	if = {
@@ -2549,119 +2677,42 @@ ptx_el_posse_vitoria = {
 			has_country_flag = ptx_ganhou_gov_ad
 		}
 		ptx_tomar_poder_ad = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = market_liberal
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_ps
 		}
 		ptx_tomar_poder_ps = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_esquerda
 		}
 		ptx_tomar_poder_esquerda = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_il
 		}
 		ptx_tomar_poder_il = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_liberal
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_chega
 		}
 		ptx_tomar_poder_chega = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = authoritarian_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_pcp
 		}
 		ptx_tomar_poder_pcp = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = communist
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_ganhou_gov_bloco
 		}
 		ptx_tomar_poder_bloco = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	ptx_el_grafico = yes
 }
@@ -2673,119 +2724,42 @@ ptx_el_posse_derrota = {
 			has_country_flag = ptx_el_gov_gov_ad
 		}
 		ptx_tomar_poder_ad = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = market_liberal
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_ps
 		}
 		ptx_tomar_poder_ps = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_esquerda
 		}
 		ptx_tomar_poder_esquerda = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_il
 		}
 		ptx_tomar_poder_il = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_liberal
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_chega
 		}
 		ptx_tomar_poder_chega = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = authoritarian_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_pcp
 		}
 		ptx_tomar_poder_pcp = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = communist
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	else_if = {
 		limit = {
 			has_country_flag = ptx_el_gov_gov_bloco
 		}
 		ptx_tomar_poder_bloco = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_data_fixa
-			}
-			set_politics = {
-				ruling_party = social_democrat
-				elections_allowed = yes
-				last_election = "2021.1.24"
-				election_frequency = 48
-			}
-		}
 	}
 	ptx_el_grafico = yes
 }

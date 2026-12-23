@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 4.5
+Versão 4.6
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -30,6 +30,16 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 4.6
+- Eleições sincronizadas com o painel de política. As eleições são seis meses depois de escolheres o partido com que vais a
+  votos. Durante a campanha o jogo não faz eleições por conta própria (o painel deixa de mostrar outra data) e a contagem dos
+  dias está nas decisões da campanha, em «O Dia das Eleições». No dia, o jogo vota ao mesmo tempo que o mod: o Governo, o
+  gráfico dos partidos e a data das próximas eleições mudam nessa noite.
+- O gráfico de partidos do painel de política acompanha as sondagens semana a semana: quando um partido sobe ou desce na
+  campanha, a fatia dele muda.
+- A Sondagem do Mês já não mostra as contas por dentro («One of 3 options will happen...») e diz quantos dias faltam para as
+  eleições. O mesmo foi corrigido nos outros acontecimentos das eleições e dos golpes.
 
 O QUE HÁ DE NOVO NA 4.5
 - Cabo Verde começa independente, como na realidade desde 1975 (no The Fire Rises e no Redux começava português). A categoria
@@ -109,7 +119,7 @@ O QUE HÁ DE NOVO NA 4.2
 - Portugal no mapa de escolha do país. O Redux desenha cada continente como uma imagem coberta por uma grelha de quadrados
   invisíveis; a 4.1 tinha acrescentado Portugal fora do sítio e desalinhado a grelha. Agora Portugal está pintado no mapa da
   Europa (com a esfera armilar), os Açores e a Madeira também, e os quadrados por cima deles escolhem Portugal.
-- As eleições estão ligadas ao The Fire Rises. São na data que o próprio jogo mostra no painel de política (janeiro de 2021) e
+- As eleições estão ligadas ao The Fire Rises. Eram na data que o próprio jogo mostrava no painel de política (janeiro de 2021; desde a 4.6 são seis meses depois de começar a campanha) e
   as sondagens partem do gráfico de partidos do The Fire Rises nesse momento. Na noite das eleições, quem ganha toma posse logo:
   o partido no poder e o gráfico do painel de política passam a mostrar o resultado. (Na 4.1, se ganhasses com a AD, o painel
   continuava a dizer PS até fazeres os focos seguintes.)

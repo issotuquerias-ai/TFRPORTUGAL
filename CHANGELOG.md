@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 4.6 — Eleições sincronizadas com o painel de política
+*23 dez 2026*
+
+- As eleições são seis meses depois de escolher o partido. Durante a campanha o jogo não faz eleições por conta própria, a contagem dos dias está nas decisões («O Dia das Eleições») e, no dia, o jogo vota ao mesmo tempo que o mod: o Governo, o gráfico dos partidos e a data das próximas eleições mudam nessa noite.
+- O gráfico de partidos do painel de política acompanha as sondagens semana a semana: quando um partido sobe ou desce, a fatia dele muda.
+- A Sondagem do Mês deixou de mostrar as contas por dentro e diz quantos dias faltam; o mesmo foi corrigido nos outros acontecimentos das eleições e dos golpes.
+
 ## 4.5 — Cabo Verde independente e decisões que abrem com os focos
 *23 dez 2026*
 

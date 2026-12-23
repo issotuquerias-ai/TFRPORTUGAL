@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.5
+# The Fire Rises: Portugal em Chamas 4.6
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 add_namespace = ptx
@@ -10,25 +10,44 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = {
-			limit = {
-				NOT = { has_global_flag = ptx_guerra_portuguesa }
-				has_country_flag = ptx_em_campanha
-			}
-			ptx_el_contar = yes
+		hidden_effect = {
 			if = {
 				limit = {
-					has_country_flag = ptx_eleicao_ganha
+					NOT = { has_global_flag = ptx_guerra_portuguesa }
+					has_country_flag = ptx_em_campanha
 				}
-				country_event = { id = ptx.982 }
-			}
-			else = {
-				country_event = { id = ptx.983 }
+				ptx_el_contar = yes
+				if = {
+					limit = {
+						has_country_flag = ptx_eleicao_ganha
+					}
+					country_event = { id = ptx.982 }
+				}
+				else = {
+					country_event = { id = ptx.983 }
+				}
 			}
 		}
 	}
 
 	option = {
+		ai_chance = { base = 1 }
+	}
+}
+
+country_event = {
+	id = ptx.985
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		if = {
+			limit = {
+				has_country_flag = ptx_em_campanha
+			}
+			country_event = { id = ptx.980 }
+		}
 		ai_chance = { base = 1 }
 	}
 }
@@ -42,24 +61,26 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_el_ruido_leve = yes
-		set_temp_variable = { ptx_el_esq_t = 0 }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
-		set_variable = { ptx_el_esq = ptx_el_esq_t }
-		set_temp_variable = { ptx_el_dir_t = 0 }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
-		set_variable = { ptx_el_dir = ptx_el_dir_t }
-		if = {
-			limit = {
-				has_country_flag = ptx_em_campanha
+		hidden_effect = {
+			ptx_el_ruido_leve = yes
+			set_temp_variable = { ptx_el_esq_t = 0 }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
+			set_variable = { ptx_el_esq = ptx_el_esq_t }
+			set_temp_variable = { ptx_el_dir_t = 0 }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
+			set_variable = { ptx_el_dir = ptx_el_dir_t }
+			if = {
+				limit = {
+					has_country_flag = ptx_em_campanha
+				}
+				country_event = { id = ptx.981 days = 30 }
 			}
-			country_event = { id = ptx.981 days = 30 }
 		}
 	}
 
@@ -78,18 +99,20 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		set_temp_variable = { ptx_el_esq_t = 0 }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
-		add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
-		set_variable = { ptx_el_esq = ptx_el_esq_t }
-		set_temp_variable = { ptx_el_dir_t = 0 }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
-		add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
-		set_variable = { ptx_el_dir = ptx_el_dir_t }
+		hidden_effect = {
+			set_temp_variable = { ptx_el_esq_t = 0 }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_ps }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_be }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_livre }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_pan }
+			add_to_temp_variable = { ptx_el_esq_t = ptx_v_pcp }
+			set_variable = { ptx_el_esq = ptx_el_esq_t }
+			set_temp_variable = { ptx_el_dir_t = 0 }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_ad }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_il }
+			add_to_temp_variable = { ptx_el_dir_t = ptx_v_chega }
+			set_variable = { ptx_el_dir = ptx_el_dir_t }
+		}
 	}
 
 	option = {
@@ -107,7 +130,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_el_posse_vitoria = yes
+		hidden_effect = {
+			ptx_el_posse_vitoria = yes
+		}
 	}
 
 	option = {
@@ -127,11 +152,13 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = {
-			limit = {
-				is_ai = no
+		hidden_effect = {
+			if = {
+				limit = {
+					is_ai = no
+				}
+				ptx_el_posse_derrota = yes
 			}
-			ptx_el_posse_derrota = yes
 		}
 	}
 
@@ -195,71 +222,73 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_el_lider = yes
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_pcp
+		hidden_effect = {
+			ptx_el_lider = yes
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_pcp
+				}
+				subtract_from_variable = { ptx_v_pcp = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_pcp = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_be
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_be
+				}
+				subtract_from_variable = { ptx_v_be = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_be = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_livre
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_livre
+				}
+				subtract_from_variable = { ptx_v_livre = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_livre = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_pan
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_pan
+				}
+				subtract_from_variable = { ptx_v_pan = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_pan = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_ps
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_ps
+				}
+				subtract_from_variable = { ptx_v_ps = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_ps = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_jpp
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_jpp
+				}
+				subtract_from_variable = { ptx_v_jpp = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_jpp = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_ad
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_ad
+				}
+				subtract_from_variable = { ptx_v_ad = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_ad = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_il
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_il
+				}
+				subtract_from_variable = { ptx_v_il = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_il = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
-		}
-		if = {
-			limit = {
-				has_country_flag = ptx_el_lider_chega
+			if = {
+				limit = {
+					has_country_flag = ptx_el_lider_chega
+				}
+				subtract_from_variable = { ptx_v_chega = 2 }
+				add_to_variable = { ptx_v_outros = 1 }
 			}
-			subtract_from_variable = { ptx_v_chega = 2 }
-			add_to_variable = { ptx_v_outros = 1 }
+			ptx_el_arrumar = yes
 		}
-		ptx_el_arrumar = yes
 	}
 
 	option = {
@@ -315,7 +344,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_el_surpresa = yes
+		hidden_effect = {
+			ptx_el_surpresa = yes
+		}
 	}
 
 	option = {
@@ -341,11 +372,13 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		subtract_from_variable = { ptx_v_chega = 0.6 }
-		subtract_from_variable = { ptx_v_pcp = 0.3 }
-		add_to_variable = { ptx_v_ps = 0.4 }
-		add_to_variable = { ptx_v_ad = 0.5 }
-		ptx_el_arrumar = yes
+		hidden_effect = {
+			subtract_from_variable = { ptx_v_chega = 0.6 }
+			subtract_from_variable = { ptx_v_pcp = 0.3 }
+			add_to_variable = { ptx_v_ps = 0.4 }
+			add_to_variable = { ptx_v_ad = 0.5 }
+			ptx_el_arrumar = yes
+		}
 	}
 
 	option = {
@@ -519,7 +552,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_pcp = yes
+		hidden_effect = {
+			ptx_golpe_tomar_pcp = yes
+		}
 	}
 
 	option = {
@@ -568,7 +603,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_be = yes
+		hidden_effect = {
+			ptx_golpe_tomar_be = yes
+		}
 	}
 
 	option = {
@@ -617,7 +654,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_livre = yes
+		hidden_effect = {
+			ptx_golpe_tomar_livre = yes
+		}
 	}
 
 	option = {
@@ -666,7 +705,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_pan = yes
+		hidden_effect = {
+			ptx_golpe_tomar_pan = yes
+		}
 	}
 
 	option = {
@@ -715,7 +756,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_ps = yes
+		hidden_effect = {
+			ptx_golpe_tomar_ps = yes
+		}
 	}
 
 	option = {
@@ -764,7 +807,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_jpp = yes
+		hidden_effect = {
+			ptx_golpe_tomar_jpp = yes
+		}
 	}
 
 	option = {
@@ -813,7 +858,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_psd = yes
+		hidden_effect = {
+			ptx_golpe_tomar_psd = yes
+		}
 	}
 
 	option = {
@@ -862,7 +909,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_cds = yes
+		hidden_effect = {
+			ptx_golpe_tomar_cds = yes
+		}
 	}
 
 	option = {
@@ -911,7 +960,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_il = yes
+		hidden_effect = {
+			ptx_golpe_tomar_il = yes
+		}
 	}
 
 	option = {
@@ -960,7 +1011,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		ptx_golpe_tomar_chega = yes
+		hidden_effect = {
+			ptx_golpe_tomar_chega = yes
+		}
 	}
 
 	option = {
