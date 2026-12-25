@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 scripted_gui = {
@@ -894,6 +894,20 @@ scripted_gui = {
 		effects = {
 			Super_Event_Close_click = {
 				clr_country_flag = ptx_se_v_bar_aberto
+			}
+		}
+	}
+
+	ptx_se_padroeira_gui = {
+		context_type = player_context
+		window_name = "ptx_se_padroeira_janela"
+		visible = {
+			has_country_flag = ptx_se_padroeira_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = ptx_se_padroeira_aberto
 			}
 		}
 	}

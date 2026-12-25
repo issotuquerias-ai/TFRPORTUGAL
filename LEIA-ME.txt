@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 4.6
+Versão 4.7
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -23,13 +23,30 @@ Se o jogo fechar sozinho, interessa também a pasta mais recente em "Hearts of I
 VER TUDO SEM ESPERAR
 Abre a consola (a tecla à esquerda do 1) e escreve:
    event ptx.901           começa já a guerra civil (uma região de cada vez, ou do lado que escolheres);
-                           há um mês sem tiros: para não esperar, abre ptx.901 outra vez e escolhe «Abrir fogo já»
+                           há um mês sem tiros: para não esperar, abre ptx.901 outra vez e escolhe «Abrir fogo já»;
+                           se fores a República, «A República à beira da derrota» abre já o ramo «A Pátria em Perigo»
    event ptx.902           acaba a guerra e dá-te a vitória
    event ptx.903           abre qualquer árvore de focos, incluindo a de cada fação, e o Ultramar e o caminho secreto
-   event ptx.900           mostra os 68 super eventos, um a um, com a música
+   event ptx.900           mostra os 69 super eventos, um a um, com a música
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 4.7
+- A República tem um ramo novo na guerra civil, «A Pátria em Perigo», que só abre quando a derrota está iminente: quando
+  perde Lisboa ou fica perto de se render. Nessa altura chega um acontecimento a avisar. São sete focos curtos, de uma semana:
+  · A Pátria em Perigo: chamam-se os reservistas e ganha-se o espírito «A Última Linha» (defesa no território nacional).
+  · Audaces Fortuna Juvat: os antigos Comandos voltam a pôr a boina vermelha (duas unidades de comandos).
+  · Que Nunca por Vencidos se Conheçam: os Paraquedistas de Tancos (duas unidades).
+  · Os Comandos Africanos: os netos do batalhão da Guiné, que Portugal deixou para trás em 1974 (duas unidades).
+  · Braço às Armas Feito: os Fuzileiros do Vale de Zebro (duas unidades e experiência naval).
+  · Que os Muitos por Ser Poucos Não Temamos: os Rangers de Lamego atrás das linhas (uma unidade e um golpe na
+    estabilidade e no apoio à guerra de todas as fações inimigas).
+  · Chamar a Padroeira: o super evento «A Rainha de Portugal» e o espírito «Sob o Manto da Padroeira» durante seis meses:
+    +20% de ataque, +15% de rutura, +15% de recuperação das divisões, +15% de apoio à guerra e +10% de estabilidade.
+- O super evento traz uma música nova: a Avé-Maria de Gounod, sobre o Prelúdio em Dó Maior de Bach. Na Oficina há uma
+  sugestão para quem quiser pôr outra («A Treze de Maio»).
+- A IA também usa o ramo quando a República é dela, por isso a República passa a vender cara a derrota.
 
 O QUE HÁ DE NOVO NA 4.6
 - Eleições sincronizadas com o painel de política. As eleições são seis meses depois de escolheres o partido com que vais a
@@ -113,6 +130,7 @@ FOTOGRAFIAS NOVAS DA 4.3 (Wikimedia Commons)
 - Portas da Cidade, Ponta Delgada: Diego Delso, CC BY-SA 4.0.
 - Promontório de Sagres: Vitor Oliveira, CC BY-SA 2.0.
 - Edifício Berlaymont, Bruxelas: Cbliu, CC BY-SA 4.0.
+- Interior da Igreja de Nossa Senhora da Conceição, Vila Viçosa (nova na 4.7, super evento «A Rainha de Portugal»): Lusitana, CC BY-SA 3.0.
 - Bandeiras das províncias: propostas de bandeira de 1965 para cada colónia, desenhadas por Thommy (domínio público).
 
 O QUE HÁ DE NOVO NA 4.2
@@ -166,7 +184,7 @@ O QUE HÁ DE NOVO NA 4.1
   a guarda como fundo do menu.
 
 O QUE HÁ DE NOVO NA 4.0
-- A guerra civil refeita. Cada uma das dezoito fações tem a sua árvore (714 focos ao todo), com a guerra, o pós-guerra de quem
+- A guerra civil refeita. Cada uma das dezoito fações tem a sua árvore (721 focos ao todo), com a guerra, o pós-guerra de quem
   ganha e a conquista lá fora. Nos extremistas, o jogo mostra o que fazem a quem vive lá; as fações moderadas têm um tom mais leve.
 - Fações novas, com base em grupos e movimentos reais: Grupo 1143, Movimento Armilar Lusitano, Reconquista, Exército Popular
   (PCTP/MRPP), Repúblicas de Coimbra, Movimento Civil de Agricultores, Movimento Zero, Consórcio do Guadiana (a rede de tráfico do
@@ -183,9 +201,9 @@ O QUE HÁ DE NOVO NA 4.0
 - Decisões: passam de 18 para 235. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
 
 O QUE TEM AO TODO
-- 70 árvores com 2106 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
+- 70 árvores com 2113 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
   Com todos os ramos opcionais, uma campanha passa de 2040.
-- 68 super eventos, 574 espíritos nacionais, 251 acontecimentos e 103 líderes.
+- 69 super eventos, 576 espíritos nacionais, 251 acontecimentos e 103 líderes.
 
 TUDO ISTO É FICÇÃO. Nos super eventos, as frases assinadas por figuras históricas são citações delas, às vezes traduzidas ou
 encurtadas. As que dizem «a partir de» foram adaptadas. Nenhuma fala foi inventada para pessoas reais.
@@ -261,6 +279,7 @@ MÚSICAS
 - Nove Ilhas, Um País: Portugal Atlântico. Original para este submod.  [ptx_m_atlantico.ogg]
 - A Pérola do Atlântico: O Mundo em Português. Original para este submod.  [ptx_m_mundo_final.ogg]
 - A Serra Não Se Vende: Grieg: Na Gruta do Rei da Montanha. Edvard Grieg, 1875. Edição Mutopia de Coyau, CC0.  [ptx_m_montanha.ogg]
+- A Rainha de Portugal: Gounod: Avé-Maria. Charles Gounod, 1853, sobre o Prelúdio em Dó Maior de J. S. Bach (BWV 846). Edições Mutopia de Shamim Mohamed e Tobias Erbsland, CC0.  [ptx_m_padroeira.ogg]
 - Tierra de Miranda: Strauss: No Belo Danúbio Azul. Johann Strauss II, 1867. Edição Mutopia de Nikos Kouremenos, CC BY-SA 4.0.  [ptx_m_danubio.ogg]
 - O Regresso: Bach: Toccata em Ré Menor. J. S. Bach, BWV 565. Edição Mutopia anónima, CC0.  [ptx_m_toccata.ogg]
 - Do Minho a Timor: Morna do Mundo Português. Original para este submod.  [ptx_m_lusofonia.ogg]

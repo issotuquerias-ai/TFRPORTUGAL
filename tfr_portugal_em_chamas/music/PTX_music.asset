@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 music = {
@@ -280,6 +280,12 @@ music = {
 music = {
 	name = "ptx_m_cravos_final"
 	file = "ptx_m_cravos_final.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ptx_m_padroeira"
+	file = "ptx_m_padroeira.ogg"
 	volume = 0.65
 }
 

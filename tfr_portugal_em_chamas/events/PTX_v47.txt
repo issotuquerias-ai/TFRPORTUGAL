@@ -1,0 +1,18 @@
+# The Fire Rises: Portugal em Chamas 4.7
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+add_namespace = ptx
+
+country_event = {
+	id = ptx.1060
+	title = ptx.1060.t
+	desc = ptx.1060.d
+	picture = GFX_ptx_v47_perigo
+
+	is_triggered_only = yes
+	option = {
+		name = ptx.1060.o1
+		add_war_support = 0.05
+		ai_chance = { base = 1 }
+	}
+}

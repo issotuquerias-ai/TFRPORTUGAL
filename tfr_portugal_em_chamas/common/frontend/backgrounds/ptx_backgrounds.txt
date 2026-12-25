@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 load_ptx_1 = {}

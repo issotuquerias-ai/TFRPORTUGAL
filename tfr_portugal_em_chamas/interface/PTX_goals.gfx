@@ -22440,6 +22440,160 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_perigo"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_perigo.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_perigo_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_perigo.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_perigo.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_comandos"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_comandos.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_comandos_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_comandos.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_comandos.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_paras"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_paras.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_paras_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_paras.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_paras.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_africanos"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_africanos.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_africanos_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_africanos.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_africanos.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_fuzileiros"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_fuzileiros.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_fuzileiros_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_fuzileiros.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_fuzileiros.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_rangers"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_rangers.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_rangers_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_rangers.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_rangers.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_padroeira"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_padroeira.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PTX_g_rep_u_padroeira_shine"
+		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_u_padroeira.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PTX/PTX_g_rep_u_padroeira.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
 		name = "GFX_focus_PTX_g_rep_d_raiz"
 		texturefile = "gfx/interface/goals/PTX/PTX_g_rep_d_raiz.png"
 	}

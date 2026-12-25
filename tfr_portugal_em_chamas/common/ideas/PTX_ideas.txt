@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 ideas = {
@@ -4731,6 +4731,33 @@ ideas = {
 				opinion_gain_monthly_factor = 0.2
 				experience_gain_army_factor = 0.08
 				war_support_factor = 0.04
+			}
+		}
+
+		PTXI_rep_ultima_linha = {
+			picture = PTXI_rep_ultima_linha
+			allowed = { OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				conscription_factor = 0.1
+				war_support_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+
+		PTXI_rep_padroeira = {
+			picture = PTXI_rep_padroeira
+			allowed = { OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.2
+				breakthrough_factor = 0.15
+				army_morale_factor = 0.15
+				war_support_factor = 0.15
+				stability_factor = 0.1
 			}
 		}
 

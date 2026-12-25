@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ptx_v47_perigo"
+		texturefile = "gfx/event_pictures/PTX/v47/perigo.png"
+	}
+}

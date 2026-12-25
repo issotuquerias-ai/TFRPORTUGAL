@@ -384,6 +384,12 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
 	}
 	spriteType = {
+		name = "GFX_ptx_se_padroeira"
+		texturefile = "gfx/super_events/PTX/padroeira.png"
+		legacy_lazy_load = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
 		name = "GFX_ptx_se_v_mir"
 		texturefile = "gfx/super_events/PTX/v_mir.png"
 		legacy_lazy_load = no

@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 4.7 — A Pátria em Perigo: a última linha da República
+*25 dez 2026*
+
+- A República ganha um ramo novo na guerra civil, «A Pátria em Perigo», que só abre quando a derrota está iminente: quando perde Lisboa ou fica perto de se render. São sete focos de uma semana: os antigos Comandos, os Paraquedistas de Tancos, os Comandos Africanos, os Fuzileiros, os Rangers de Lamego e, no fim, «Chamar a Padroeira».
+- «Chamar a Padroeira» abre o super evento «A Rainha de Portugal» e dá seis meses de bónus: +20% de ataque, +15% de rutura, +15% de recuperação das divisões, +15% de apoio à guerra e +10% de estabilidade. Em 1646, D. João IV coroou Nossa Senhora da Conceição de Vila Viçosa como padroeira e rainha de Portugal; desde então nenhum rei português voltou a pôr a coroa.
+- O super evento tem música nova, a Avé-Maria de Gounod sobre o Prelúdio em Dó Maior de Bach, e uma fotografia da igreja de Vila Viçosa. A IA também usa o ramo, por isso a República passa a vender cara a derrota.
+
 ## 4.6 — Eleições sincronizadas com o painel de política
 *23 dez 2026*
 

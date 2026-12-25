@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -16,11 +16,11 @@ focus_tree = {
 	}
 	shortcut = {
 		name = PTX_atalho_depois
-		target = PTX_g_rep_d_raiz
+		target = PTX_g_rep_u_perigo
 	}
 	shortcut = {
 		name = PTX_atalho_mundo
-		target = PTX_g_rep_m_raiz
+		target = PTX_g_rep_d_raiz
 	}
 
 	focus = {
@@ -586,6 +586,213 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 2
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_perigo
+		icon = GFX_focus_PTX_g_rep_u_perigo
+		x = 25
+		y = 0
+		cost = 1
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PTX_f_rep_derrota_tt
+				has_country_flag = ptx_rep_ultima
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			add_manpower = 15000
+			add_command_power = 30
+			add_ideas = PTXI_rep_ultima_linha
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_comandos
+		icon = GFX_focus_PTX_g_rep_u_comandos
+		x = 24
+		y = 1
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_perigo }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 15
+			custom_effect_tooltip = PTX_f_rep_u_comandos_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Antigos Comandos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Antigos Comandos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_paras
+		icon = GFX_focus_PTX_g_rep_u_paras
+		x = 26
+		y = 1
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_perigo }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 10
+			custom_effect_tooltip = PTX_f_rep_u_paras_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Paraquedistas de Tancos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Paraquedistas de Tancos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_africanos
+		icon = GFX_focus_PTX_g_rep_u_africanos
+		x = 24
+		y = 2
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_comandos }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_manpower = 6000
+			add_stability = 0.03
+			custom_effect_tooltip = PTX_f_rep_u_africanos_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Comandos Africanos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Comandos Africanos\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_fuzileiros
+		icon = GFX_focus_PTX_g_rep_u_fuzileiros
+		x = 26
+		y = 2
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_paras }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			navy_experience = 15
+			custom_effect_tooltip = PTX_f_rep_u_fuzileiros_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Fuzileiros do Vale de Zebro\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Fuzileiros do Vale de Zebro\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_rangers
+		icon = GFX_focus_PTX_g_rep_u_rangers
+		x = 25
+		y = 3
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_africanos focus = PTX_g_rep_u_fuzileiros }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = PTX_f_rep_u_rangers_dv00_tt
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					create_unit = {
+						division = "name = \"Rangers de Lamego\" division_template = \"Grupo de Comandos\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+						owner = ROOT
+					}
+				}
+			}
+			custom_effect_tooltip = PTX_f_rep_u_rangers_ini_tt
+			every_other_country = {
+				limit = {
+					has_country_flag = ptx_fac
+					has_war_with = ROOT
+				}
+				add_war_support = -0.04
+				add_stability = -0.04
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = PTX_g_rep_u_padroeira
+		icon = GFX_focus_PTX_g_rep_u_padroeira
+		x = 25
+		y = 4
+		cost = 1
+		prerequisite = { focus = PTX_g_rep_u_rangers }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_timed_idea = { idea = PTXI_rep_padroeira days = 180 }
+			ptx_se_padroeira = yes
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 30
 		}
 	}
 

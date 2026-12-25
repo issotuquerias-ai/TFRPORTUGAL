@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.6** (23 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.7** (25 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -10,11 +10,11 @@ uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso à
 | | |
 |---|---|
 | 70 | árvores de focos |
-| 2106 | focos |
-| 68 | super eventos, com música |
-| 320 | acontecimentos |
-| 254 | decisões |
-| 574 | espíritos nacionais |
+| 2113 | focos |
+| 69 | super eventos, com música |
+| 322 | acontecimentos |
+| 255 | decisões |
+| 576 | espíritos nacionais |
 | 18 | fações na guerra civil |
 | 25 | regiões no mapa (eram 4) |
 
@@ -29,11 +29,11 @@ O `LEIA-ME.txt` tem tudo: como ver cada parte sem esperar (consola), créditos e
 A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas no mod.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 4.6 — Eleições sincronizadas com o painel de política
+## Última versão: 4.7 — A Pátria em Perigo: a última linha da República
 
-- As eleições são seis meses depois de escolher o partido. Durante a campanha o jogo não faz eleições por conta própria, a contagem dos dias está nas decisões («O Dia das Eleições») e, no dia, o jogo vota ao mesmo tempo que o mod: o Governo, o gráfico dos partidos e a data das próximas eleições mudam nessa noite.
-- O gráfico de partidos do painel de política acompanha as sondagens semana a semana: quando um partido sobe ou desce, a fatia dele muda.
-- A Sondagem do Mês deixou de mostrar as contas por dentro e diz quantos dias faltam; o mesmo foi corrigido nos outros acontecimentos das eleições e dos golpes.
+- A República ganha um ramo novo na guerra civil, «A Pátria em Perigo», que só abre quando a derrota está iminente: quando perde Lisboa ou fica perto de se render. São sete focos de uma semana: os antigos Comandos, os Paraquedistas de Tancos, os Comandos Africanos, os Fuzileiros, os Rangers de Lamego e, no fim, «Chamar a Padroeira».
+- «Chamar a Padroeira» abre o super evento «A Rainha de Portugal» e dá seis meses de bónus: +20% de ataque, +15% de rutura, +15% de recuperação das divisões, +15% de apoio à guerra e +10% de estabilidade. Em 1646, D. João IV coroou Nossa Senhora da Conceição de Vila Viçosa como padroeira e rainha de Portugal; desde então nenhum rei português voltou a pôr a coroa.
+- O super evento tem música nova, a Avé-Maria de Gounod sobre o Prelúdio em Dó Maior de Bach, e uma fotografia da igreja de Vila Viçosa. A IA também usa o ramo, por isso a República passa a vender cara a derrota.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

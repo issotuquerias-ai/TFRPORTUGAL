@@ -1588,6 +1588,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/PTX/rep_missao_lusofona.png"
 	}
 	spriteType = {
+		name = "GFX_idea_PTXI_rep_ultima_linha"
+		texturefile = "gfx/interface/ideas/PTX/rep_ultima_linha.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_rep_padroeira"
+		texturefile = "gfx/interface/ideas/PTX/rep_padroeira.png"
+	}
+	spriteType = {
 		name = "GFX_idea_PTXI_rev_soldados_unidos"
 		texturefile = "gfx/interface/ideas/PTX/rev_soldados_unidos.png"
 	}

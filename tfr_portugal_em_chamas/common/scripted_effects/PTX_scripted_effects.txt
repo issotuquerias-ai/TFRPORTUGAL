@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.6
+# The Fire Rises: Portugal em Chamas 4.7
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # Efeitos com script do submod
@@ -886,6 +886,19 @@ ptx_se_v_bar = {
 	}
 }
 
+ptx_se_padroeira = {
+	custom_effect_tooltip = PTX_super_evento_tt
+	hidden_effect = {
+		every_country = {
+			limit = {
+				is_ai = no
+			}
+			set_country_flag = ptx_se_padroeira_aberto
+			scoped_play_song = ptx_m_padroeira
+		}
+	}
+}
+
 ptx_se_v_mir = {
 	custom_effect_tooltip = PTX_super_evento_tt
 	hidden_effect = {
@@ -948,7 +961,7 @@ ptx_ensaio_seguinte = {
 	add_to_variable = { ptx_ensaio = 1 }
 	if = {
 		limit = {
-			check_variable = { ptx_ensaio > 68 }
+			check_variable = { ptx_ensaio > 69 }
 		}
 		set_variable = { ptx_ensaio = 1 }
 	}
@@ -1340,23 +1353,29 @@ ptx_ensaio_seguinte = {
 		limit = {
 			check_variable = { ptx_ensaio = 65 }
 		}
-		ptx_se_v_mir = yes
+		ptx_se_padroeira = yes
 	}
 	else_if = {
 		limit = {
 			check_variable = { ptx_ensaio = 66 }
 		}
-		ptx_se_regresso = yes
+		ptx_se_v_mir = yes
 	}
 	else_if = {
 		limit = {
 			check_variable = { ptx_ensaio = 67 }
 		}
-		ptx_se_imperio = yes
+		ptx_se_regresso = yes
 	}
 	else_if = {
 		limit = {
 			check_variable = { ptx_ensaio = 68 }
+		}
+		ptx_se_imperio = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = { ptx_ensaio = 69 }
 		}
 		ptx_se_fim_regresso = yes
 	}
@@ -8719,6 +8738,16 @@ ptx_fechar_pol = {
 			add_to_variable = { ptx_of_opinion_gain_monthly_factor = 0.1 }
 			add_to_variable = { ptx_of_experience_gain_army_factor = 0.04 }
 			add_to_variable = { ptx_of_war_support_factor = 0.02 }
+		}
+		if = {
+			limit = {
+				has_idea = PTXI_rep_ultima_linha
+			}
+			remove_ideas = PTXI_rep_ultima_linha
+			add_to_variable = { ptx_of_army_core_defence_factor = 0.075 }
+			add_to_variable = { ptx_of_conscription_factor = 0.05 }
+			add_to_variable = { ptx_of_war_support_factor = 0.05 }
+			add_to_variable = { ptx_of_stability_factor = -0.025 }
 		}
 		if = {
 			limit = {
