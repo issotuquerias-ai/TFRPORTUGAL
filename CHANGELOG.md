@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 4.8 — Escudos novos no painel de política
+*26 dez 2026*
+
+- Os ícones dos partidos foram refeitos de raiz, ao jeito do The Fire Rises: escudo de metal escuro, campo na cor do partido, um só símbolo em relevo e uma coroa de louros. Os símbolos vêm dos logótipos: o punho e a rosa do PS, as setas do PSD, o círculo e as setas do CDS–PP, o «i» da Iniciativa Liberal, o Chega, o Bloco, o PCP e o PCTP/MRPP.
+- As 28 ideologias próprias do mod ganharam escudos no mesmo estilo (o abrilismo e o gonçalvismo levam agora um cravo a sério), e cada fação da guerra civil tem o seu escudo no painel de política, com a sua bandeira. As fações extremistas e os bandos não levam louros.
+- Os dez focos da escolha do partido, no Hemiciclo, passam a usar o escudo do partido, incluindo o Livre, o PAN e o JPP.
+
 ## 4.7 — A Pátria em Perigo: a última linha da República
 *25 dez 2026*
 

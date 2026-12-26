@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.7** (25 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.8** (26 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -29,11 +29,11 @@ O `LEIA-ME.txt` tem tudo: como ver cada parte sem esperar (consola), créditos e
 A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas no mod.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 4.7 — A Pátria em Perigo: a última linha da República
+## Última versão: 4.8 — Escudos novos no painel de política
 
-- A República ganha um ramo novo na guerra civil, «A Pátria em Perigo», que só abre quando a derrota está iminente: quando perde Lisboa ou fica perto de se render. São sete focos de uma semana: os antigos Comandos, os Paraquedistas de Tancos, os Comandos Africanos, os Fuzileiros, os Rangers de Lamego e, no fim, «Chamar a Padroeira».
-- «Chamar a Padroeira» abre o super evento «A Rainha de Portugal» e dá seis meses de bónus: +20% de ataque, +15% de rutura, +15% de recuperação das divisões, +15% de apoio à guerra e +10% de estabilidade. Em 1646, D. João IV coroou Nossa Senhora da Conceição de Vila Viçosa como padroeira e rainha de Portugal; desde então nenhum rei português voltou a pôr a coroa.
-- O super evento tem música nova, a Avé-Maria de Gounod sobre o Prelúdio em Dó Maior de Bach, e uma fotografia da igreja de Vila Viçosa. A IA também usa o ramo, por isso a República passa a vender cara a derrota.
+- Os ícones dos partidos foram refeitos de raiz, ao jeito do The Fire Rises: escudo de metal escuro, campo na cor do partido, um só símbolo em relevo e uma coroa de louros. Os símbolos vêm dos logótipos: o punho e a rosa do PS, as setas do PSD, o círculo e as setas do CDS–PP, o «i» da Iniciativa Liberal, o Chega, o Bloco, o PCP e o PCTP/MRPP.
+- As 28 ideologias próprias do mod ganharam escudos no mesmo estilo (o abrilismo e o gonçalvismo levam agora um cravo a sério), e cada fação da guerra civil tem o seu escudo no painel de política, com a sua bandeira. As fações extremistas e os bandos não levam louros.
+- Os dez focos da escolha do partido, no Hemiciclo, passam a usar o escudo do partido, incluindo o Livre, o PAN e o JPP.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

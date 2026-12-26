@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 4.7
+Versão 4.8
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -31,6 +31,18 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 4.8
+- Ícones dos partidos no painel de política refeitos de raiz, ao jeito do The Fire Rises: escudo de metal escuro, campo na cor
+  do partido, um só símbolo em relevo e uma coroa de louros por trás. Os símbolos vêm dos logótipos de cada partido: o punho e
+  a rosa do PS, as setas do PSD, o círculo e as setas do CDS–PP, o «i» da Iniciativa Liberal, o Chega, o Bloco, o martelo e a
+  foice do PCP (a ouro sobre vermelho) e os do PCTP/MRPP (a vermelho sobre branco).
+- As 28 ideologias próprias do mod também ganharam escudos novos, no mesmo estilo. O abrilismo e o gonçalvismo levam agora um
+  cravo a sério (antes parecia um oito).
+- Cada fação da guerra civil passa a ter o seu ícone no painel de política: um escudo com a sua bandeira, que se mantém quando
+  muda a chefia. As fações extremistas e os bandos não levam louros.
+- Os dez focos da escolha do partido, no Hemiciclo, passam a usar o escudo do partido, incluindo o Livre, o PAN e o JPP.
+  Acabaram-se a moeda alemã da Iniciativa Liberal e as rosas castanhas do Livre.
 
 O QUE HÁ DE NOVO NA 4.7
 - A República tem um ramo novo na guerra civil, «A Pátria em Perigo», que só abre quando a derrota está iminente: quando
@@ -306,7 +318,7 @@ Domínio público e CC0:
 
 OUTROS CRÉDITOS
 - Objetos dos ícones: carimbos do Tux Paint, Bill Kendrick e colaboradores, GPL 2.
-- Símbolos antigos: game-icons.net (Lorc, Delapouite e colaboradores), CC BY 3.0.
+- Símbolos dos escudos (desde a 4.8) e símbolos antigos: game-icons.net (Lorc, Delapouite e colaboradores), CC BY 3.0.
 - Bandeiras e símbolos do Wikimedia Commons: FP-25 (MrPenguin20, CC BY-SA 4.0), FLA (Xophe84, CC BY-SA 4.0), propostas de
   bandeira de 1911 de Guerra Junqueiro e de Duarte Gomes Leal (RickMorais, CC BY-SA 4.0), Brigadas Revolucionárias (Mosurlow,
   CC BY-SA 4.0), Iniciativa Liberal (atribuição: Iniciativa Liberal). Domínio público ou CC0: FLAMA, Terra de Miranda, bandeira

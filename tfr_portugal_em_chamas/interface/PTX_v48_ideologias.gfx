@@ -1,0 +1,178 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_PTR_social_democracy"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTR.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTV_ptx_cunhalismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTV.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTV_ptx_goncalvismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTV.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTV_ptx_poder_popular"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTV.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTJ_clerical_fascism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTJ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTJ_constitutionalist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTJ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTJ_military_junta"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTJ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTJ_ptx_spinolismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTJ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTC_absolute_monarchist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTC.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTC_ptx_couceirismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTC.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTC_ptx_integralismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTC.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTC_ptx_monarquia_constitucional"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTC.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTK_ultranationalism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTK.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTL_accelerationist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTL.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTL_neonazism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTL.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTT_identitarianism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTT.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTT_ultra_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTT.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTZ_anti_revisionist_communism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTZ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTZ_maoism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTZ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTZ_marxism_leninism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTZ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTS_labour_syndicalism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTS.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTS_ptx_mrppismo"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTS.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTE_left_anarchist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTE.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTE_progressivism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTE.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTE_ptx_poder_popular"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTE.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTQ_conservative_socialism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTQ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTQ_national_conservativism_auth"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTQ.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTB_patriotic_socialism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTB.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTB_right_wing_accelerationist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTB.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTB_social_patriotism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTB.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTG_mafia_state"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTG.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTG_mafia_state_2"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTG.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTI_christian_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTI.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTA_civic_nationalism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTA.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTA_classical_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTA.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTA_social_democracy"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTA.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTM_civic_nationalism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTM.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTM_classical_liberalism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTM.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTM_right_centrist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTM.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTN_eco_socialism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTN.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTN_left_centrist"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTN.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTW_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTW.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTW_classical_conservatism"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTW.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_PTW_social_democracy"
+		texturefile = "gfx/interface/ideologies/PTX/fac/PTW.png"
+	}
+}
