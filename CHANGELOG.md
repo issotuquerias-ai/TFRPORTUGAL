@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 4.9 — Ícones planos e modernos
+*26 dez 2026*
+
+- Os ícones mudam de estilo por completo: em vez dos escudos de metal da 4.8, um quadrado de cantos redondos na cor do partido, com o símbolo chapado, sem relevo nem moldura, e a sigla em letra moderna, como nos boletins de voto e nas redes sociais.
+- O mesmo estilo chega às 28 ideologias do mod, às 18 fações da guerra civil (a bandeira de cada uma no mesmo quadrado) e aos dez focos do Hemiciclo.
+
 ## 4.8 — Escudos novos no painel de política
 *26 dez 2026*
 

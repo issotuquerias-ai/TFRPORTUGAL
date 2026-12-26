@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.8** (26 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **4.9** (26 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -29,11 +29,10 @@ O `LEIA-ME.txt` tem tudo: como ver cada parte sem esperar (consola), créditos e
 A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas no mod.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 4.8 — Escudos novos no painel de política
+## Última versão: 4.9 — Ícones planos e modernos
 
-- Os ícones dos partidos foram refeitos de raiz, ao jeito do The Fire Rises: escudo de metal escuro, campo na cor do partido, um só símbolo em relevo e uma coroa de louros. Os símbolos vêm dos logótipos: o punho e a rosa do PS, as setas do PSD, o círculo e as setas do CDS–PP, o «i» da Iniciativa Liberal, o Chega, o Bloco, o PCP e o PCTP/MRPP.
-- As 28 ideologias próprias do mod ganharam escudos no mesmo estilo (o abrilismo e o gonçalvismo levam agora um cravo a sério), e cada fação da guerra civil tem o seu escudo no painel de política, com a sua bandeira. As fações extremistas e os bandos não levam louros.
-- Os dez focos da escolha do partido, no Hemiciclo, passam a usar o escudo do partido, incluindo o Livre, o PAN e o JPP.
+- Os ícones mudam de estilo por completo: em vez dos escudos de metal da 4.8, um quadrado de cantos redondos na cor do partido, com o símbolo chapado, sem relevo nem moldura, e a sigla em letra moderna, como nos boletins de voto e nas redes sociais.
+- O mesmo estilo chega às 28 ideologias do mod, às 18 fações da guerra civil (a bandeira de cada uma no mesmo quadrado) e aos dez focos do Hemiciclo.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

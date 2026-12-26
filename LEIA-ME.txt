@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 4.8
+Versão 4.9
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -31,6 +31,13 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 4.9
+- Ícones totalmente novos, planos e modernos, como os símbolos dos partidos nos boletins de voto e nas redes sociais: um
+  quadrado de cantos redondos na cor do partido, o símbolo chapado (sem relevo, sem moldura, sem louros) e a sigla em letra
+  moderna. Substituem os escudos da 4.8 em todo o lado: no painel de política (PS, PSD, CDS, IL, Bloco, PCP, PCTP/MRPP e
+  Chega), nas 28 ideologias do mod, nas 18 fações da guerra civil (a bandeira de cada uma no mesmo quadrado) e nos dez focos
+  do Hemiciclo (com o Livre, o PAN e o JPP).
 
 O QUE HÁ DE NOVO NA 4.8
 - Ícones dos partidos no painel de política refeitos de raiz, ao jeito do The Fire Rises: escudo de metal escuro, campo na cor
@@ -325,7 +332,7 @@ OUTROS CRÉDITOS
   federalista ibérica de 1854, PCTP/MRPP, Chega, PSD, AD, PCP, Bloco de Esquerda e Livre. As outras bandeiras dos movimentos
   foram desenhadas para o mod. Bandeiras nacionais: flag-icons, MIT.
 - Recortes dos ícones: muitos vêm dos ícones do The Fire Rises e do The Fire Redux, recortados com MobileSAM (Apache 2.0).
-  Letras: Bebas Neue, Saira Stencil One, Black Ops One, Alfa Slab One, Staatliches, Big Shoulders Stencil e Anton (SIL OFL 1.1).
+  Letras: Inter, Bebas Neue, Saira Stencil One, Black Ops One, Alfa Slab One, Staatliches, Big Shoulders Stencil e Anton (SIL OFL 1.1).
 - Mapas de apoio: Natural Earth, domínio público. Retrato d'O Encoberto: MakeHuman, CC0.
 - Oficina: MediaPipe (Google, Apache 2.0), wasm-media-encoders (Arseny Smirnov, MIT), Pixelify Sans (SIL OFL 1.1).
 

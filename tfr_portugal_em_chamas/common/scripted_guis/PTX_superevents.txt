@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.8
+# The Fire Rises: Portugal em Chamas 4.9
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 scripted_gui = {
