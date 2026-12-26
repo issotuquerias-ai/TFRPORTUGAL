@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.9
+# The Fire Rises: Portugal em Chamas 5.0
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 PTX_cat_lados = {
@@ -650,13 +650,24 @@ PTX_cat_campanha = {
 		}
 		available = {
 			has_stability < 0.6
+			NOT = { has_country_flag = ptx_em_campanha }
 		}
 		cost = 60
 		days_remove = 15
 		days_re_enable = 365
 		fire_only_once = no
 		remove_effect = {
-			add_stability = 0.06
+			if = {
+				limit = {
+					ptx_ar_ativa = yes
+					is_ai = no
+					has_country_flag = ptx_ar_eleito_jogo
+				}
+				ptx_ar_confianca = yes
+			}
+			else = {
+				add_stability = 0.06
+			}
 		}
 		ai_will_do = {
 			factor = 2
@@ -6086,6 +6097,771 @@ PTX_cat_provincia = {
 		}
 		ai_will_do = {
 			factor = 2
+		}
+	}
+}
+
+PTX_cat_ar = {
+	PTX_dec_ar_oe = {
+		icon = PTX_dec_ar_oe
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 50
+		days_remove = 30
+		days_re_enable = 335
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_oe
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_justica = {
+		icon = PTX_dec_ar_justica
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_justica }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 60
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_justica
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_clima = {
+		icon = PTX_dec_ar_clima
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_clima }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 50
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_clima
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_irs = {
+		icon = PTX_dec_ar_irs
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 60
+		days_remove = 30
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_irs
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_pensoes = {
+		icon = PTX_dec_ar_pensoes
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 50
+		days_remove = 30
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_pensoes
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_professores = {
+		icon = PTX_dec_ar_professores
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_professores }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 60
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_professores
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_licenca = {
+		icon = PTX_dec_ar_licenca
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_licenca }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 40
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_licenca
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_imig_abrir = {
+		icon = PTX_dec_ar_imig_abrir
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+			NOT = { has_country_flag = ptx_ar_imig_cd }
+		}
+		cost = 50
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_imig_abrir
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_imig_apertar = {
+		icon = PTX_dec_ar_imig_apertar
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+			NOT = { has_country_flag = ptx_ar_imig_cd }
+		}
+		cost = 50
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_imig_apertar
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_regionalizacao = {
+		icon = PTX_dec_ar_regionalizacao
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_regionalizacao }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 80
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_regionalizacao
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_eleitoral = {
+		icon = PTX_dec_ar_eleitoral
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_eleitoral }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 60
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_eleitoral
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_transparencia = {
+		icon = PTX_dec_ar_transparencia
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			NOT = { has_country_flag = ptx_ar_feito_transparencia }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 40
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = ptx_ar_em_debate
+			set_country_flag = ptx_ar_lei_transparencia
+		}
+		remove_effect = {
+			ptx_ar_votacao = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_acordo_esq = {
+		icon = PTX_dec_ar_acordo_esq
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			has_country_flag = ptx_ar_lado_esq
+			check_variable = { ptx_ar_gov < 116 }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_acordo_esq }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 90
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -2 }
+			add_income = yes
+			set_country_flag = { flag = ptx_ar_acordo_esq days = 365 value = 1 }
+			ptx_ar_governo = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_acordo_dir = {
+		icon = PTX_dec_ar_acordo_dir
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			has_country_flag = ptx_ar_lado_dir
+			check_variable = { ptx_ar_gov < 116 }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_acordo_dir }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 90
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -2 }
+			add_income = yes
+			set_country_flag = { flag = ptx_ar_acordo_dir days = 365 value = 1 }
+			ptx_ar_governo = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_acordo_maior = {
+		icon = PTX_dec_ar_acordo_maior
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			check_variable = { ptx_ar_gov < 116 }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_acordo_maior }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 120
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			add_stability = 0.02
+			set_country_flag = { flag = ptx_ar_acordo_maior days = 365 value = 1 }
+			ptx_ar_governo = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_acordo_jpp = {
+		icon = PTX_dec_ar_acordo_jpp
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			check_variable = { ptx_ar_gov < 116 }
+			check_variable = { ptx_ar_jpp > 0 }
+		}
+		available = {
+			NOT = { has_country_flag = ptx_ar_acordo_jpp }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		cost = 40
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -1 }
+			add_income = yes
+			set_country_flag = { flag = ptx_ar_acordo_jpp days = 365 value = 1 }
+			ptx_ar_governo = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ar_dissolver = {
+		icon = PTX_dec_ar_dissolver
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+			has_country_flag = ptx_ar_eleito_jogo
+		}
+		available = {
+			NOT = { has_country_flag = ptx_em_campanha }
+			NOT = { has_country_flag = ptx_ar_recem }
+			NOT = { has_country_flag = ptx_ar_em_debate }
+		}
+		cost = 100
+		days_re_enable = 365
+		fire_only_once = no
+		complete_effect = {
+			ptx_ar_antecipadas = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+PTX_cat_im = {
+	PTX_dec_im_entrevista = {
+		icon = PTX_dec_im_entrevista
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 25
+		days_remove = 7
+		days_re_enable = 90
+		fire_only_once = no
+		remove_effect = {
+			random_list = {
+				60 = {
+					custom_effect_tooltip = PTX_im_m12_tt
+					hidden_effect = {
+						add_to_variable = { ptx_im_imagem = 12 }
+						ptx_im_limites = yes
+					}
+					add_stability = 0.01
+				}
+				40 = {
+					custom_effect_tooltip = PTX_im_n8_tt
+					hidden_effect = {
+						add_to_variable = { ptx_im_imagem = -8 }
+						ptx_im_limites = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_im_briefing = {
+		icon = PTX_dec_im_briefing
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 10
+		days_remove = 3
+		days_re_enable = 30
+		fire_only_once = no
+		remove_effect = {
+			custom_effect_tooltip = PTX_im_m3_tt
+			hidden_effect = {
+				add_to_variable = { ptx_im_imagem = 3 }
+				ptx_im_limites = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_im_regional = {
+		icon = PTX_dec_im_regional
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 40
+		fire_only_once = yes
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -1 }
+			add_income = yes
+			set_temp_variable = { society_development_var_temp = 0.01 }
+			add_society_development = yes
+			custom_effect_tooltip = PTX_im_m5_tt
+			hidden_effect = {
+				add_to_variable = { ptx_im_imagem = 5 }
+				ptx_im_limites = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_im_rtp = {
+		icon = PTX_dec_im_rtp
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 40
+		fire_only_once = yes
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -1 }
+			add_income = yes
+			set_temp_variable = { academic_development_var_temp = 0.01 }
+			add_academic_development = yes
+			custom_effect_tooltip = PTX_im_m4_tt
+			hidden_effect = {
+				add_to_variable = { ptx_im_imagem = 4 }
+				ptx_im_limites = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_im_literacia = {
+		icon = PTX_dec_im_literacia
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 35
+		days_remove = 60
+		fire_only_once = yes
+		remove_effect = {
+			set_temp_variable = { academic_development_var_temp = 0.01 }
+			add_academic_development = yes
+			set_country_flag = ptx_im_literacia
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+PTX_cat_ec = {
+	PTX_dec_ec_contas = {
+		icon = PTX_dec_ec_contas
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_idea = PTXI_ec_contas }
+			NOT = { has_country_flag = ptx_ec_politica_cd }
+		}
+		cost = 50
+		days_re_enable = 30
+		fire_only_once = no
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = PTXI_ec_investimento
+				}
+				remove_ideas = PTXI_ec_investimento
+			}
+			add_ideas = PTXI_ec_contas
+			set_country_flag = { flag = ptx_ec_politica_cd days = 365 value = 1 }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_investimento = {
+		icon = PTX_dec_ec_investimento
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			NOT = { has_idea = PTXI_ec_investimento }
+			NOT = { has_country_flag = ptx_ec_politica_cd }
+		}
+		cost = 50
+		days_re_enable = 30
+		fire_only_once = no
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = PTXI_ec_contas
+				}
+				remove_ideas = PTXI_ec_contas
+			}
+			add_ideas = PTXI_ec_investimento
+			set_country_flag = { flag = ptx_ec_politica_cd days = 365 value = 1 }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_exportar = {
+		icon = PTX_dec_ec_exportar
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 30
+		days_remove = 30
+		days_re_enable = 180
+		fire_only_once = no
+		remove_effect = {
+			set_temp_variable = { income_var_temp = 2 }
+			add_income = yes
+			random_list = {
+				30 = {
+					custom_effect_tooltip = PTX_ec_contrato_tt
+					hidden_effect = {
+						set_temp_variable = { income_var_temp = 3 }
+						add_income = yes
+					}
+				}
+				70 = { }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_fomento = {
+		icon = PTX_dec_ec_fomento
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 60
+		days_remove = 60
+		fire_only_once = yes
+		remove_effect = {
+			set_temp_variable = { industrial_development_var_temp = 0.03 }
+			add_industrial_development = yes
+			set_temp_variable = { debt_var_temp = 2 }
+			add_debt = yes
+			ptx_fabrica_civil = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_investidor = {
+		icon = PTX_dec_ec_investidor
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 50
+		days_remove = 90
+		days_re_enable = 365
+		fire_only_once = no
+		remove_effect = {
+			random_list = {
+				60 = {
+					custom_effect_tooltip = PTX_ec_fabrica_ok_tt
+					hidden_effect = {
+						ptx_fabrica_civil = yes
+						set_temp_variable = { income_var_temp = 1 }
+						add_income = yes
+					}
+
+					custom_effect_tooltip = PTX_im_m4_tt
+					hidden_effect = {
+						add_to_variable = { ptx_im_imagem = 4 }
+						ptx_im_limites = yes
+					}
+				}
+				40 = {
+					custom_effect_tooltip = PTX_ec_fabrica_nao_tt
+					custom_effect_tooltip = PTX_im_n2_tt
+					hidden_effect = {
+						add_to_variable = { ptx_im_imagem = -2 }
+						ptx_im_limites = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_emitir = {
+		icon = PTX_dec_ec_emitir
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		cost = 15
+		days_re_enable = 120
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { income_var_temp = 5 }
+			add_income = yes
+			set_temp_variable = { debt_var_temp = 5 }
+			add_debt = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_ec_amortizar = {
+		icon = PTX_dec_ec_amortizar
+		visible = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		available = {
+			check_variable = { income_var > 5 }
+		}
+		cost = 15
+		days_re_enable = 120
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { income_var_temp = -5 }
+			add_income = yes
+			set_temp_variable = { debt_var_temp = -5 }
+			add_debt = yes
+		}
+		ai_will_do = {
+			factor = 0
 		}
 	}
 }

@@ -1,0 +1,394 @@
+# The Fire Rises: Portugal em Chamas 5.0
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+defined_text = {
+	name = PTX_ArGoverno
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_ps
+		}
+		localization_key = PTX_ar_gn_ps
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_ad
+		}
+		localization_key = PTX_ar_gn_ad
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_il
+		}
+		localization_key = PTX_ar_gn_il
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_chega
+		}
+		localization_key = PTX_ar_gn_chega
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_esquerda
+		}
+		localization_key = PTX_ar_gn_esquerda
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_pcp
+		}
+		localization_key = PTX_ar_gn_pcp
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_g_bloco
+		}
+		localization_key = PTX_ar_gn_bloco
+	}
+	text = {
+		localization_key = PTX_ar_gn_ps
+	}
+}
+
+defined_text = {
+	name = PTX_ArMaioria
+	text = {
+		trigger = {
+			check_variable = { ptx_ar_gov > 115 }
+		}
+		localization_key = PTX_ar_maioria_sim
+	}
+	text = {
+		localization_key = PTX_ar_maioria_nao
+	}
+}
+
+defined_text = {
+	name = PTX_ArLei
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_oe
+		}
+		localization_key = PTX_ar_lei_n_oe
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_justica
+		}
+		localization_key = PTX_ar_lei_n_justica
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_clima
+		}
+		localization_key = PTX_ar_lei_n_clima
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_irs
+		}
+		localization_key = PTX_ar_lei_n_irs
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_pensoes
+		}
+		localization_key = PTX_ar_lei_n_pensoes
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_professores
+		}
+		localization_key = PTX_ar_lei_n_professores
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_licenca
+		}
+		localization_key = PTX_ar_lei_n_licenca
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_imig_abrir
+		}
+		localization_key = PTX_ar_lei_n_imig_abrir
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_imig_apertar
+		}
+		localization_key = PTX_ar_lei_n_imig_apertar
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_regionalizacao
+		}
+		localization_key = PTX_ar_lei_n_regionalizacao
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_eleitoral
+		}
+		localization_key = PTX_ar_lei_n_eleitoral
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_lei_transparencia
+		}
+		localization_key = PTX_ar_lei_n_transparencia
+	}
+	text = {
+		localization_key = PTX_ar_lei_n_justica
+	}
+}
+
+defined_text = {
+	name = PTX_ArMaior
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_ad
+		}
+		localization_key = PTX_ar_pn_ad
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_ps
+		}
+		localization_key = PTX_ar_pn_ps
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_chega
+		}
+		localization_key = PTX_ar_pn_chega
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_il
+		}
+		localization_key = PTX_ar_pn_il
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_be
+		}
+		localization_key = PTX_ar_pn_be
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_pcp
+		}
+		localization_key = PTX_ar_pn_pcp
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_livre
+		}
+		localization_key = PTX_ar_pn_livre
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_pan
+		}
+		localization_key = PTX_ar_pn_pan
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_maior_jpp
+		}
+		localization_key = PTX_ar_pn_jpp
+	}
+	text = {
+		localization_key = PTX_ar_pn_ad
+	}
+}
+
+defined_text = {
+	name = PTX_ArAcordos
+	text = {
+		trigger = {
+			OR = {
+				has_country_flag = ptx_ar_acordo_esq
+				has_country_flag = ptx_ar_acordo_dir
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_acordo_jpp
+			}
+		}
+		localization_key = PTX_ar_ac_lista
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_ArAcEsq
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		localization_key = PTX_ar_ac_esq
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_ArAcDir
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		localization_key = PTX_ar_ac_dir
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_ArAcMaior
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_acordo_maior
+		}
+		localization_key = PTX_ar_ac_maior
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_ArAcJpp
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_acordo_jpp
+		}
+		localization_key = PTX_ar_ac_jpp
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_ArDissolvida
+	text = {
+		trigger = {
+			has_country_flag = ptx_ar_antecipadas
+		}
+		localization_key = PTX_ar_dissolvida
+	}
+	text = {
+		localization_key = PTX_vazio
+	}
+}
+
+defined_text = {
+	name = PTX_EcRating
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 3 }
+		}
+		localization_key = PTX_ec_nota_3
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 4 }
+		}
+		localization_key = PTX_ec_nota_4
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 5 }
+		}
+		localization_key = PTX_ec_nota_5
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 6 }
+		}
+		localization_key = PTX_ec_nota_6
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 7 }
+		}
+		localization_key = PTX_ec_nota_7
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 8 }
+		}
+		localization_key = PTX_ec_nota_8
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 9 }
+		}
+		localization_key = PTX_ec_nota_9
+	}
+	text = {
+		trigger = {
+			check_variable = { ptx_ec_rating = 10 }
+		}
+		localization_key = PTX_ec_nota_10
+	}
+	text = {
+		localization_key = PTX_ec_nota_6
+	}
+}
+
+defined_text = {
+	name = PTX_EcPerspetiva
+	text = {
+		trigger = {
+			has_country_flag = ptx_ec_persp_pos
+		}
+		localization_key = PTX_ec_persp_pos
+	}
+	text = {
+		trigger = {
+			has_country_flag = ptx_ec_persp_neg
+		}
+		localization_key = PTX_ec_persp_neg
+	}
+	text = {
+		localization_key = PTX_ec_persp_est
+	}
+}
+
+defined_text = {
+	name = PTX_EcPolitica
+	text = {
+		trigger = {
+			has_idea = PTXI_ec_contas
+		}
+		localization_key = PTX_ec_pol_contas
+	}
+	text = {
+		trigger = {
+			has_idea = PTXI_ec_investimento
+		}
+		localization_key = PTX_ec_pol_inv
+	}
+	text = {
+		localization_key = PTX_ec_pol_nada
+	}
+}
+
+defined_text = {
+	name = PTX_EcMudanca
+	text = {
+		trigger = {
+			has_country_flag = ptx_ec_subiu
+		}
+		localization_key = PTX_ec_mud_sobe
+	}
+	text = {
+		localization_key = PTX_ec_mud_desce
+	}
+}
+

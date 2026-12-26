@@ -124,6 +124,18 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/PTX/PTX_cat_provincia.png"
 	}
 	spriteType = {
+		name = "GFX_decision_category_PTX_cat_ar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_ar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_im"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_im.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PTX_cat_ec"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_ec.png"
+	}
+	spriteType = {
 		name = "GFX_decision_PTX_dec_voluntarios"
 		texturefile = "gfx/interface/decisions/PTX/PTX_dec_voluntarios.png"
 	}
@@ -1062,6 +1074,122 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_decision_PTX_dec_ul_eleicoes"
 		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ul_eleicoes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_oe"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_oe.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_justica"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_justica.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_clima"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_clima.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_irs"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_irs.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_pensoes"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_pensoes.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_professores"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_professores.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_licenca"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_licenca.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_imig_abrir"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_imig_abrir.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_imig_apertar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_imig_apertar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_regionalizacao"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_regionalizacao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_eleitoral"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_eleitoral.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_transparencia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_transparencia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_acordo_esq"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_acordo_esq.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_acordo_dir"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_acordo_dir.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_acordo_maior"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_acordo_maior.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_acordo_jpp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_acordo_jpp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ar_dissolver"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ar_dissolver.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_im_entrevista"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_im_entrevista.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_im_briefing"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_im_briefing.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_im_regional"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_im_regional.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_im_rtp"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_im_rtp.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_im_literacia"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_im_literacia.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_contas"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_contas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_investimento"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_investimento.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_exportar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_exportar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_fomento"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_fomento.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_investidor"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_investidor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_emitir"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_emitir.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_ec_amortizar"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_amortizar.png"
 	}
 	spriteType = {
 		name = "GFX_decision_PTX_dec_lado_rep"

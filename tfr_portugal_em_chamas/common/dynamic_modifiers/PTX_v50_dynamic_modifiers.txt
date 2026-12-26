@@ -1,0 +1,17 @@
+# The Fire Rises: Portugal em Chamas 5.0
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_im_dinamico = {
+	enable = { ptx_ar_ativa = yes }
+	icon = GFX_idea_PTXI_im_imagem
+	stability_factor = ptx_im_st
+	political_power_factor = ptx_im_pp
+}
+
+ptx_ec_dinamico = {
+	enable = { ptx_ar_ativa = yes }
+	icon = GFX_idea_PTXI_ec_notacao
+	business_value_factor = ptx_ec_bv
+	income_growth_factor = ptx_ec_ig
+}
+

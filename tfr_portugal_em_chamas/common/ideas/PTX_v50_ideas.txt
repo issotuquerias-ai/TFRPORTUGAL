@@ -1,0 +1,123 @@
+# The Fire Rises: Portugal em Chamas 5.0
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ideas = {
+	country = {
+		PTXI_ar_orcamento = {
+			picture = PTXI_ar_orcamento
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.03
+			}
+		}
+
+		PTXI_ar_duodecimos = {
+			picture = PTXI_ar_duodecimos
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.04
+				income_growth_factor = -0.03
+			}
+		}
+
+		PTXI_ar_justica = {
+			picture = PTXI_ar_justica
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = 0.05
+				stability_factor = 0.02
+			}
+		}
+
+		PTXI_ar_clima = {
+			picture = PTXI_ar_clima
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				business_value_factor = -0.02
+				farming_development_monthly = 0.002
+			}
+		}
+
+		PTXI_ar_licenca = {
+			picture = PTXI_ar_licenca
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.05
+			}
+		}
+
+		PTXI_ar_regioes = {
+			picture = PTXI_ar_regioes
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				society_development_monthly = 0.003
+				stability_factor = 0.02
+				political_power_factor = -0.05
+			}
+		}
+
+		PTXI_ec_contas = {
+			picture = PTXI_ec_contas
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				income_growth_factor = 0.05
+				stability_factor = -0.02
+				personal_value_factor = -0.03
+			}
+		}
+
+		PTXI_ec_investimento = {
+			picture = PTXI_ec_investimento
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				stability_factor = 0.02
+				income_growth_factor = -0.03
+			}
+		}
+
+		PTXI_ec_memorando = {
+			picture = PTXI_ec_memorando
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.06
+				personal_value_factor = -0.05
+				business_value_factor = 0.05
+				political_power_factor = -0.1
+			}
+		}
+
+		PTXI_ec_juros = {
+			picture = PTXI_ec_juros
+			allowed = { original_tag = POR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				income_growth_factor = -0.08
+				stability_factor = -0.03
+			}
+		}
+
+	}
+}

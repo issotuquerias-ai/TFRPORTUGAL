@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.9
+# The Fire Rises: Portugal em Chamas 5.0
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 PTX_cat_eleicoes = {
@@ -8,6 +8,7 @@ PTX_cat_eleicoes = {
 		activation = {
 			has_country_flag = ptx_em_campanha
 			NOT = { has_country_flag = ptx_el_votou }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
 		}
 		available = { always = no }
 		days_mission_timeout = 182

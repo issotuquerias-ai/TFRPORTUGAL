@@ -1,0 +1,15 @@
+# The Fire Rises: Portugal em Chamas 5.0
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_ar_ativa = {
+	original_tag = POR
+	has_country_flag = ptx_ar_eleito
+	NOT = { has_global_flag = ptx_guerra_portuguesa }
+	NOT = { has_country_flag = ptx_golpe_dado }
+	NOT = { has_country_flag = ptx_depois_da_guerra }
+	NOT = { has_country_flag = ptx_fac }
+	OR = {
+		has_elections = yes
+		has_country_flag = ptx_em_campanha
+	}
+}

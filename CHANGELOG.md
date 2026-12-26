@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 5.0 — A Assembleia, a imprensa e a economia
+*26 dez 2026*
+
+- Nova categoria «Assembleia da República», com os 230 deputados. Começa com a Assembleia eleita em 2019 e muda a cada eleição: os lugares são distribuídos pelos votos com uma conta parecida com o método de D'Hondt. A maioria são 116.
+- Doze propostas de lei, do Orçamento do Estado à Regionalização (com referendo) e ao Círculo Nacional de Compensação. Cada uma é discutida 30 dias e vai a votos: os deputados do Governo votam a favor e os outros partidos conforme as suas posições, que vêm escritas na proposta. Se faltarem votos, negoceia-se com a esquerda, com a direita ou com o maior partido da oposição.
+- Sem Orçamento, governa-se em duodécimos. Há acordos de incidência parlamentar, moções de censura, a moção de confiança passa a ir a votos e o Governo pode pedir a dissolução. Se cair, há eleições antecipadas, com uma campanha curta de 70 dias.
+- «Imprensa e Televisão»: a Imagem do Governo, de -100 a +100, dá ou tira estabilidade e poder político e vale votos nas eleições antecipadas. Há casos nos jornais, sempre inventados e sem nomes, cada um com escolhas, e decisões de comunicação.
+- «Economia Portuguesa»: a notação da dívida começa em BBB e é revista de seis em seis meses. Contas Certas ou Investimento Público, emitir ou amortizar dívida, o Banco de Fomento, fábricas estrangeiras, o resgate quando os juros disparam e a greve geral.
+- As três categorias novas têm ícones planos, no estilo da 4.9, e os acontecimentos novos têm imagens desenhadas no mesmo estilo, sem fotografias.
+
 ## 4.9 — Ícones planos e modernos
 *26 dez 2026*
 

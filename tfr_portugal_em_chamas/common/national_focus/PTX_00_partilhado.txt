@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.9
+# The Fire Rises: Portugal em Chamas 5.0
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # Arvores partilhadas: economia e Forcas Armadas

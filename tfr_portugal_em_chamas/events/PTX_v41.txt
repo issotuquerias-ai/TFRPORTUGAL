@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 4.9
+# The Fire Rises: Portugal em Chamas 5.0
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 add_namespace = ptx
@@ -17,14 +17,32 @@ country_event = {
 					has_country_flag = ptx_em_campanha
 				}
 				ptx_el_contar = yes
+				ptx_ar_eleger = yes
 				if = {
 					limit = {
-						has_country_flag = ptx_eleicao_ganha
+						has_country_flag = ptx_ar_antecipadas
 					}
-					country_event = { id = ptx.982 }
+					clr_country_flag = ptx_ar_antecipadas
+					if = {
+						limit = {
+							has_country_flag = ptx_eleicao_ganha
+						}
+						country_event = { id = ptx.1072 }
+					}
+					else = {
+						country_event = { id = ptx.983 }
+					}
 				}
 				else = {
-					country_event = { id = ptx.983 }
+					if = {
+						limit = {
+							has_country_flag = ptx_eleicao_ganha
+						}
+						country_event = { id = ptx.982 }
+					}
+					else = {
+						country_event = { id = ptx.983 }
+					}
 				}
 			}
 		}

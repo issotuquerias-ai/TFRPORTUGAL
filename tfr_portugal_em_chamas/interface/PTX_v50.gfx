@@ -1,0 +1,90 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_orcamento"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_orcamento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_duodecimos"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_duodecimos.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_justica"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_justica.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_clima"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_clima.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_licenca"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_licenca.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ar_regioes"
+		texturefile = "gfx/interface/ideas/PTX/v50/ar_regioes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ec_contas"
+		texturefile = "gfx/interface/ideas/PTX/v50/ec_contas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ec_investimento"
+		texturefile = "gfx/interface/ideas/PTX/v50/ec_investimento.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ec_memorando"
+		texturefile = "gfx/interface/ideas/PTX/v50/ec_memorando.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ec_juros"
+		texturefile = "gfx/interface/ideas/PTX/v50/ec_juros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_im_imagem"
+		texturefile = "gfx/interface/ideas/PTX/v50/im_imagem.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTXI_ec_notacao"
+		texturefile = "gfx/interface/ideas/PTX/v50/ec_notacao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_hemiciclo"
+		texturefile = "gfx/event_pictures/PTX/v50/hemiciclo.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_votacao"
+		texturefile = "gfx/event_pictures/PTX/v50/votacao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_jornal"
+		texturefile = "gfx/event_pictures/PTX/v50/jornal.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_televisao"
+		texturefile = "gfx/event_pictures/PTX/v50/televisao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_telemovel"
+		texturefile = "gfx/event_pictures/PTX/v50/telemovel.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_notacao"
+		texturefile = "gfx/event_pictures/PTX/v50/notacao.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_greve"
+		texturefile = "gfx/event_pictures/PTX/v50/greve.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_resgate"
+		texturefile = "gfx/event_pictures/PTX/v50/resgate.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_urna"
+		texturefile = "gfx/event_pictures/PTX/v50/urna.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_v50_boas"
+		texturefile = "gfx/event_pictures/PTX/v50/boas.png"
+	}
+}

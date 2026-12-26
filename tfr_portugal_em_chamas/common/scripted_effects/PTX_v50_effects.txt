@@ -1,0 +1,4888 @@
+# The Fire Rises: Portugal em Chamas 5.0
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# ---------------- 5.0: A ASSEMBLEIA DA REPUBLICA, A IMPRENSA E A ECONOMIA
+ptx_v50_iniciar = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_v50_iniciado }
+		}
+		set_country_flag = ptx_v50_iniciado
+		set_country_flag = ptx_ar_eleito
+		set_variable = { ptx_ar_ad = 84 }
+		set_variable = { ptx_ar_ps = 108 }
+		set_variable = { ptx_ar_chega = 1 }
+		set_variable = { ptx_ar_il = 1 }
+		set_variable = { ptx_ar_be = 19 }
+		set_variable = { ptx_ar_pcp = 12 }
+		set_variable = { ptx_ar_livre = 1 }
+		set_variable = { ptx_ar_pan = 4 }
+		set_variable = { ptx_ar_jpp = 0 }
+		set_variable = { ptx_im_imagem = 0 }
+		set_variable = { ptx_ec_rating = 6 }
+		set_variable = { ptx_ec_div_ant = debt_gdp_var }
+		add_dynamic_modifier = { modifier = ptx_im_dinamico }
+		add_dynamic_modifier = { modifier = ptx_ec_dinamico }
+		ptx_im_atualizar = yes
+		ptx_ec_atualizar = yes
+		ptx_ar_governo = yes
+		country_event = { id = ptx.1085 days = 150 }
+		if = {
+			limit = {
+				is_ai = no
+			}
+			country_event = { id = ptx.1073 days = 10 }
+		}
+	}
+}
+
+ptx_ar_governo = {
+	clr_country_flag = ptx_ar_g_ps
+	clr_country_flag = ptx_ar_g_ad
+	clr_country_flag = ptx_ar_g_il
+	clr_country_flag = ptx_ar_g_chega
+	clr_country_flag = ptx_ar_g_esquerda
+	clr_country_flag = ptx_ar_g_pcp
+	clr_country_flag = ptx_ar_g_bloco
+	clr_country_flag = ptx_ar_m_ad
+	clr_country_flag = ptx_ar_maior_ad
+	clr_country_flag = ptx_ar_m_ps
+	clr_country_flag = ptx_ar_maior_ps
+	clr_country_flag = ptx_ar_m_chega
+	clr_country_flag = ptx_ar_maior_chega
+	clr_country_flag = ptx_ar_m_il
+	clr_country_flag = ptx_ar_maior_il
+	clr_country_flag = ptx_ar_m_be
+	clr_country_flag = ptx_ar_maior_be
+	clr_country_flag = ptx_ar_m_pcp
+	clr_country_flag = ptx_ar_maior_pcp
+	clr_country_flag = ptx_ar_m_livre
+	clr_country_flag = ptx_ar_maior_livre
+	clr_country_flag = ptx_ar_m_pan
+	clr_country_flag = ptx_ar_maior_pan
+	clr_country_flag = ptx_ar_m_jpp
+	clr_country_flag = ptx_ar_maior_jpp
+	clr_country_flag = ptx_ar_lado_esq
+	clr_country_flag = ptx_ar_lado_dir
+	clr_country_flag = ptx_ar_lado_cen
+	if = {
+		limit = {
+			has_government = social_democrat
+			has_country_flag = ptx_no_poder_bloco
+		}
+		set_country_flag = ptx_ar_g_bloco
+	}
+	else_if = {
+		limit = {
+			has_government = social_democrat
+			has_country_flag = ptx_no_poder_esquerda
+		}
+		set_country_flag = ptx_ar_g_esquerda
+	}
+	else_if = {
+		limit = {
+			has_government = communist
+		}
+		set_country_flag = ptx_ar_g_pcp
+	}
+	else_if = {
+		limit = {
+			has_government = social_liberal
+		}
+		set_country_flag = ptx_ar_g_il
+	}
+	else_if = {
+		limit = {
+			has_government = authoritarian_democrat
+		}
+		set_country_flag = ptx_ar_g_chega
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_government = market_liberal
+				has_government = conservative
+			}
+		}
+		set_country_flag = ptx_ar_g_ad
+	}
+	else_if = {
+		limit = {
+			has_government = libertarian_socialist
+		}
+		set_country_flag = ptx_ar_g_esquerda
+	}
+	else = {
+		set_country_flag = ptx_ar_g_ps
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_ps
+		}
+		set_country_flag = ptx_ar_m_ps
+		set_country_flag = ptx_ar_lado_esq
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_ad
+		}
+		set_country_flag = ptx_ar_m_ad
+		set_country_flag = ptx_ar_lado_dir
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_il
+		}
+		set_country_flag = ptx_ar_m_il
+		set_country_flag = ptx_ar_m_ad
+		set_country_flag = ptx_ar_lado_dir
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_chega
+		}
+		set_country_flag = ptx_ar_m_chega
+		set_country_flag = ptx_ar_lado_dir
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_esquerda
+		}
+		set_country_flag = ptx_ar_m_ps
+		set_country_flag = ptx_ar_m_be
+		set_country_flag = ptx_ar_m_livre
+		set_country_flag = ptx_ar_m_pan
+		set_country_flag = ptx_ar_m_pcp
+		set_country_flag = ptx_ar_lado_esq
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_pcp
+		}
+		set_country_flag = ptx_ar_m_pcp
+		set_country_flag = ptx_ar_m_be
+		set_country_flag = ptx_ar_m_livre
+		set_country_flag = ptx_ar_m_pan
+		set_country_flag = ptx_ar_lado_esq
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_g_bloco
+		}
+		set_country_flag = ptx_ar_m_ps
+		set_country_flag = ptx_ar_m_ad
+		set_country_flag = ptx_ar_lado_cen
+	}
+	set_variable = { ptx_ar_gov = 0 }
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_gov = ptx_ar_jpp }
+	}
+	set_variable = { ptx_ar_apoio = ptx_ar_gov }
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_ad }
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_chega }
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_il }
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_be }
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_pcp }
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_livre }
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_pan }
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_jpp }
+			has_country_flag = ptx_ar_acordo_jpp
+		}
+		add_to_variable = { ptx_ar_apoio = ptx_ar_jpp }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_ad }
+			check_variable = { ptx_ar_ad > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_ad > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_ad > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_ad > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_ad > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_ad > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_ad > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_ad > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_ad > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_ad
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_ps }
+			check_variable = { ptx_ar_ps > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_ps > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_ps > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_ps > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_ps > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_ps > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_ps > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_ps > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_ps > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_ps
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_chega }
+			check_variable = { ptx_ar_chega > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_chega > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_chega > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_chega > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_chega > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_chega > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_chega > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_chega > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_chega > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_chega
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_il }
+			check_variable = { ptx_ar_il > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_il > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_il > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_il > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_il > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_il > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_il > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_il > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_il > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_il
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_be }
+			check_variable = { ptx_ar_be > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_be > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_be > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_be > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_be > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_be > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_be > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_be > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_be > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_be
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_pcp }
+			check_variable = { ptx_ar_pcp > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_pcp > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_pcp > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_pcp > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_pcp > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_pcp > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_pcp > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_pcp > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_pcp > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_pcp
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_livre }
+			check_variable = { ptx_ar_livre > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_livre > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_livre > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_livre > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_livre > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_livre > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_livre > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_livre > ptx_ar_pan }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_livre > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_livre
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_pan }
+			check_variable = { ptx_ar_pan > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_pan > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_pan > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_pan > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_pan > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_pan > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_pan > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_pan > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				check_variable = { ptx_ar_pan > ptx_ar_jpp }
+			}
+		}
+		set_country_flag = ptx_ar_maior_pan
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = ptx_ar_m_jpp }
+			check_variable = { ptx_ar_jpp > 0 }
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				check_variable = { ptx_ar_jpp > ptx_ar_ad }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				check_variable = { ptx_ar_jpp > ptx_ar_ps }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				check_variable = { ptx_ar_jpp > ptx_ar_chega }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				check_variable = { ptx_ar_jpp > ptx_ar_il }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				check_variable = { ptx_ar_jpp > ptx_ar_be }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				check_variable = { ptx_ar_jpp > ptx_ar_pcp }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				check_variable = { ptx_ar_jpp > ptx_ar_livre }
+			}
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				check_variable = { ptx_ar_jpp > ptx_ar_pan }
+			}
+		}
+		set_country_flag = ptx_ar_maior_jpp
+	}
+}
+
+ptx_ar_eleger = {
+	custom_effect_tooltip = PTX_ar_eleger_tt
+	hidden_effect = {
+		set_temp_variable = { ptx_ar_W = 0 }
+		set_temp_variable = { ptx_ar_w = ptx_v_ad }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_ad }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_ad = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_ps }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_ps }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_ps = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_chega }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_chega }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_chega = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_il }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_il }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_il = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_be }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_be }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_be = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_pcp }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_pcp }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_pcp = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_livre }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_livre }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_livre = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_pan }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_pan }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_pan = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		set_temp_variable = { ptx_ar_w = ptx_v_jpp }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_compensacao
+			}
+			subtract_from_temp_variable = { ptx_ar_w = 0.2 }
+		}
+		else = {
+			subtract_from_temp_variable = { ptx_ar_w = 0.5 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_w < 0 }
+			}
+			set_temp_variable = { ptx_ar_w = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_ar_compensacao }
+			}
+			set_temp_variable = { ptx_ar_f = ptx_v_jpp }
+			multiply_temp_variable = { ptx_ar_f = 0.022 }
+			add_to_temp_variable = { ptx_ar_f = 1 }
+			multiply_temp_variable = { ptx_ar_w = ptx_ar_f }
+		}
+		set_temp_variable = { ptx_ar_w_jpp = ptx_ar_w }
+		add_to_temp_variable = { ptx_ar_W = ptx_ar_w }
+		if = {
+			limit = {
+				check_variable = { ptx_ar_W > 0 }
+			}
+			set_variable = { ptx_ar_ad = ptx_ar_w_ad }
+			multiply_variable = { ptx_ar_ad = 230 }
+			divide_variable = { ptx_ar_ad = ptx_ar_W }
+			round_variable = ptx_ar_ad
+			set_variable = { ptx_ar_ps = ptx_ar_w_ps }
+			multiply_variable = { ptx_ar_ps = 230 }
+			divide_variable = { ptx_ar_ps = ptx_ar_W }
+			round_variable = ptx_ar_ps
+			set_variable = { ptx_ar_chega = ptx_ar_w_chega }
+			multiply_variable = { ptx_ar_chega = 230 }
+			divide_variable = { ptx_ar_chega = ptx_ar_W }
+			round_variable = ptx_ar_chega
+			set_variable = { ptx_ar_il = ptx_ar_w_il }
+			multiply_variable = { ptx_ar_il = 230 }
+			divide_variable = { ptx_ar_il = ptx_ar_W }
+			round_variable = ptx_ar_il
+			set_variable = { ptx_ar_be = ptx_ar_w_be }
+			multiply_variable = { ptx_ar_be = 230 }
+			divide_variable = { ptx_ar_be = ptx_ar_W }
+			round_variable = ptx_ar_be
+			set_variable = { ptx_ar_pcp = ptx_ar_w_pcp }
+			multiply_variable = { ptx_ar_pcp = 230 }
+			divide_variable = { ptx_ar_pcp = ptx_ar_W }
+			round_variable = ptx_ar_pcp
+			set_variable = { ptx_ar_livre = ptx_ar_w_livre }
+			multiply_variable = { ptx_ar_livre = 230 }
+			divide_variable = { ptx_ar_livre = ptx_ar_W }
+			round_variable = ptx_ar_livre
+			set_variable = { ptx_ar_pan = ptx_ar_w_pan }
+			multiply_variable = { ptx_ar_pan = 230 }
+			divide_variable = { ptx_ar_pan = ptx_ar_W }
+			round_variable = ptx_ar_pan
+			set_variable = { ptx_ar_jpp = ptx_ar_w_jpp }
+			multiply_variable = { ptx_ar_jpp = 230 }
+			divide_variable = { ptx_ar_jpp = ptx_ar_W }
+			round_variable = ptx_ar_jpp
+			if = {
+				limit = {
+					check_variable = { ptx_ar_jpp < 1 }
+					check_variable = { ptx_v_jpp > 0.25 }
+				}
+				set_variable = { ptx_ar_jpp = 1 }
+			}
+			set_temp_variable = { ptx_ar_t = 0 }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_ad }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_ps }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_chega }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_il }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_be }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_pcp }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_livre }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_pan }
+			add_to_temp_variable = { ptx_ar_t = ptx_ar_jpp }
+			set_temp_variable = { ptx_ar_d = 230 }
+			subtract_from_temp_variable = { ptx_ar_d = ptx_ar_t }
+			if = {
+				limit = {
+					check_variable = { ptx_v_ad > ptx_v_ps }
+					check_variable = { ptx_v_ad > ptx_v_chega }
+					check_variable = { ptx_v_ad > ptx_v_il }
+					check_variable = { ptx_v_ad > ptx_v_be }
+					check_variable = { ptx_v_ad > ptx_v_pcp }
+					check_variable = { ptx_v_ad > ptx_v_livre }
+					check_variable = { ptx_v_ad > ptx_v_pan }
+					check_variable = { ptx_v_ad > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_ad = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_ps > ptx_v_ad }
+					check_variable = { ptx_v_ps > ptx_v_chega }
+					check_variable = { ptx_v_ps > ptx_v_il }
+					check_variable = { ptx_v_ps > ptx_v_be }
+					check_variable = { ptx_v_ps > ptx_v_pcp }
+					check_variable = { ptx_v_ps > ptx_v_livre }
+					check_variable = { ptx_v_ps > ptx_v_pan }
+					check_variable = { ptx_v_ps > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_ps = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_chega > ptx_v_ad }
+					check_variable = { ptx_v_chega > ptx_v_ps }
+					check_variable = { ptx_v_chega > ptx_v_il }
+					check_variable = { ptx_v_chega > ptx_v_be }
+					check_variable = { ptx_v_chega > ptx_v_pcp }
+					check_variable = { ptx_v_chega > ptx_v_livre }
+					check_variable = { ptx_v_chega > ptx_v_pan }
+					check_variable = { ptx_v_chega > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_chega = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_il > ptx_v_ad }
+					check_variable = { ptx_v_il > ptx_v_ps }
+					check_variable = { ptx_v_il > ptx_v_chega }
+					check_variable = { ptx_v_il > ptx_v_be }
+					check_variable = { ptx_v_il > ptx_v_pcp }
+					check_variable = { ptx_v_il > ptx_v_livre }
+					check_variable = { ptx_v_il > ptx_v_pan }
+					check_variable = { ptx_v_il > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_il = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_be > ptx_v_ad }
+					check_variable = { ptx_v_be > ptx_v_ps }
+					check_variable = { ptx_v_be > ptx_v_chega }
+					check_variable = { ptx_v_be > ptx_v_il }
+					check_variable = { ptx_v_be > ptx_v_pcp }
+					check_variable = { ptx_v_be > ptx_v_livre }
+					check_variable = { ptx_v_be > ptx_v_pan }
+					check_variable = { ptx_v_be > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_be = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_pcp > ptx_v_ad }
+					check_variable = { ptx_v_pcp > ptx_v_ps }
+					check_variable = { ptx_v_pcp > ptx_v_chega }
+					check_variable = { ptx_v_pcp > ptx_v_il }
+					check_variable = { ptx_v_pcp > ptx_v_be }
+					check_variable = { ptx_v_pcp > ptx_v_livre }
+					check_variable = { ptx_v_pcp > ptx_v_pan }
+					check_variable = { ptx_v_pcp > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_pcp = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_livre > ptx_v_ad }
+					check_variable = { ptx_v_livre > ptx_v_ps }
+					check_variable = { ptx_v_livre > ptx_v_chega }
+					check_variable = { ptx_v_livre > ptx_v_il }
+					check_variable = { ptx_v_livre > ptx_v_be }
+					check_variable = { ptx_v_livre > ptx_v_pcp }
+					check_variable = { ptx_v_livre > ptx_v_pan }
+					check_variable = { ptx_v_livre > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_livre = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_pan > ptx_v_ad }
+					check_variable = { ptx_v_pan > ptx_v_ps }
+					check_variable = { ptx_v_pan > ptx_v_chega }
+					check_variable = { ptx_v_pan > ptx_v_il }
+					check_variable = { ptx_v_pan > ptx_v_be }
+					check_variable = { ptx_v_pan > ptx_v_pcp }
+					check_variable = { ptx_v_pan > ptx_v_livre }
+					check_variable = { ptx_v_pan > ptx_v_jpp }
+				}
+				add_to_variable = { ptx_ar_pan = ptx_ar_d }
+			}
+			else_if = {
+				limit = {
+					check_variable = { ptx_v_jpp > ptx_v_ad }
+					check_variable = { ptx_v_jpp > ptx_v_ps }
+					check_variable = { ptx_v_jpp > ptx_v_chega }
+					check_variable = { ptx_v_jpp > ptx_v_il }
+					check_variable = { ptx_v_jpp > ptx_v_be }
+					check_variable = { ptx_v_jpp > ptx_v_pcp }
+					check_variable = { ptx_v_jpp > ptx_v_livre }
+					check_variable = { ptx_v_jpp > ptx_v_pan }
+				}
+				add_to_variable = { ptx_ar_jpp = ptx_ar_d }
+			}
+			else = {
+				add_to_variable = { ptx_ar_ad = ptx_ar_d }
+			}
+		}
+		set_country_flag = ptx_ar_eleito
+		set_country_flag = ptx_ar_eleito_jogo
+		set_country_flag = { flag = ptx_ar_recem days = 182 value = 1 }
+		clr_country_flag = ptx_ar_acordo_esq
+		clr_country_flag = ptx_ar_acordo_dir
+		clr_country_flag = ptx_ar_acordo_maior
+		clr_country_flag = ptx_ar_acordo_jpp
+		ptx_ar_governo = yes
+		if = {
+			limit = {
+				is_ai = no
+			}
+			country_event = { id = ptx.1061 days = 2 }
+		}
+	}
+}
+
+ptx_ar_eleicao_tfr = {
+	hidden_effect = {
+		set_variable = { ptx_v_pcp = party_popularity_100@communist }
+		set_variable = { ptx_v_be = party_popularity_100@libertarian_socialist }
+		set_variable = { ptx_v_ps = party_popularity_100@social_democrat }
+		set_variable = { ptx_v_ad = party_popularity_100@market_liberal }
+		add_to_variable = { ptx_v_ad = party_popularity_100@conservative }
+		set_variable = { ptx_v_il = party_popularity_100@social_liberal }
+		set_variable = { ptx_v_chega = party_popularity_100@authoritarian_democrat }
+		set_variable = { ptx_v_outros = party_popularity_100@totalitarian_socialist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@nationalist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@fascist }
+		add_to_variable = { ptx_v_outros = party_popularity_100@national_socialist }
+		if = {
+			limit = {
+				check_variable = { ptx_v_livre < 0.1 }
+			}
+			set_variable = { ptx_v_livre = 2 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_v_pan < 0.1 }
+			}
+			set_variable = { ptx_v_pan = 2 }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_v_jpp < 0.1 }
+			}
+			set_variable = { ptx_v_jpp = 0.3 }
+		}
+		ptx_el_normalizar = yes
+		ptx_ar_eleger = yes
+	}
+}
+
+ptx_ar_limpar = {
+	clr_country_flag = ptx_ar_em_debate
+	clr_country_flag = ptx_ar_lei_oe
+	clr_country_flag = ptx_ar_lei_justica
+	clr_country_flag = ptx_ar_lei_clima
+	clr_country_flag = ptx_ar_lei_irs
+	clr_country_flag = ptx_ar_lei_pensoes
+	clr_country_flag = ptx_ar_lei_professores
+	clr_country_flag = ptx_ar_lei_licenca
+	clr_country_flag = ptx_ar_lei_imig_abrir
+	clr_country_flag = ptx_ar_lei_imig_apertar
+	clr_country_flag = ptx_ar_lei_regionalizacao
+	clr_country_flag = ptx_ar_lei_eleitoral
+	clr_country_flag = ptx_ar_lei_transparencia
+	clr_country_flag = ptx_ar_neg_esq
+	clr_country_flag = ptx_ar_neg_dir
+	clr_country_flag = ptx_ar_neg_maior
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	clr_country_flag = ptx_ar_duro_ad
+	clr_country_flag = ptx_ar_duro_ps
+	clr_country_flag = ptx_ar_duro_chega
+	clr_country_flag = ptx_ar_duro_il
+	clr_country_flag = ptx_ar_duro_be
+	clr_country_flag = ptx_ar_duro_pcp
+	clr_country_flag = ptx_ar_duro_livre
+	clr_country_flag = ptx_ar_duro_pan
+	clr_country_flag = ptx_ar_duro_jpp
+}
+
+ptx_ar_contar_oe = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_esq
+				AND = {
+					has_country_flag = ptx_ar_duro_ad
+					OR = {
+						has_country_flag = ptx_ar_lado_dir
+						has_country_flag = ptx_ar_lado_cen
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ad
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_ad
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ad
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				OR = {
+					has_country_flag = ptx_ar_lado_esq
+					has_country_flag = ptx_ar_lado_dir
+				}
+				AND = {
+					has_country_flag = ptx_ar_duro_ps
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ps
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_ps
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ps
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_chega
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_chega
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_chega
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				OR = {
+					has_country_flag = ptx_ar_lado_esq
+					has_country_flag = ptx_ar_lado_cen
+				}
+				AND = {
+					has_country_flag = ptx_ar_duro_il
+					has_country_flag = ptx_ar_lado_dir
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_il
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_il
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_il
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_be
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_be
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_be }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_be
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+				AND = {
+					has_country_flag = ptx_ar_duro_pcp
+					has_country_flag = ptx_ar_lado_esq
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_pcp
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_pcp
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_pcp
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+				AND = {
+					has_country_flag = ptx_ar_duro_livre
+					has_country_flag = ptx_ar_lado_esq
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_livre
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_livre
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_livre
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+				AND = {
+					has_country_flag = ptx_ar_duro_pan
+					has_country_flag = ptx_ar_lado_esq
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_pan
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_pan
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_pan
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_duro_jpp
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_jpp
+					}
+					AND = {
+						has_country_flag = ptx_ar_acordo_maior
+						has_country_flag = ptx_ar_maior_jpp
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_jpp }
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_jpp
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_justica = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_clima = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_chega
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_chega
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_irs = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_be
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_be }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_be
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_pcp
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_pcp
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_livre
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_livre
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_esq
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_pensoes = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_il
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_il
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_professores = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_il
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_il
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_licenca = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_imig_abrir = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ad
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ad
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_chega
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_chega
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_imig_apertar = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ps
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ps
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_be
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_be }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_be
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_pcp
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_pcp
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_livre
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_livre
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_pan
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_pan
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_regionalizacao = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_dir
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_chega
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_chega
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_il
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_il
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_eleitoral = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_dir
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ad
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+		set_country_flag = ptx_ar_contra_dir
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ad
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_country_flag = ptx_ar_neg_esq
+					AND = {
+						has_country_flag = ptx_ar_neg_maior
+						has_country_flag = ptx_ar_maior_ps
+					}
+				}
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+		set_country_flag = ptx_ar_contra_esq
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_maior_ps
+			}
+			set_country_flag = ptx_ar_contra_maior
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar_transparencia = {
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	clr_country_flag = ptx_ar_contra_esq
+	clr_country_flag = ptx_ar_contra_dir
+	clr_country_flag = ptx_ar_contra_maior
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ad
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_ps
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_chega
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_il
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_be
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pcp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_livre
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_pan
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_m_jpp
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = yes
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+}
+
+ptx_ar_contar = {
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_oe
+		}
+		ptx_ar_contar_oe = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_justica
+		}
+		ptx_ar_contar_justica = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_clima
+		}
+		ptx_ar_contar_clima = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_irs
+		}
+		ptx_ar_contar_irs = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_pensoes
+		}
+		ptx_ar_contar_pensoes = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_professores
+		}
+		ptx_ar_contar_professores = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_licenca
+		}
+		ptx_ar_contar_licenca = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_imig_abrir
+		}
+		ptx_ar_contar_imig_abrir = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_imig_apertar
+		}
+		ptx_ar_contar_imig_apertar = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_regionalizacao
+		}
+		ptx_ar_contar_regionalizacao = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_eleitoral
+		}
+		ptx_ar_contar_eleitoral = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_transparencia
+		}
+		ptx_ar_contar_transparencia = yes
+	}
+}
+
+ptx_ar_votacao = {
+	custom_effect_tooltip = PTX_ar_votacao_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				ptx_ar_ativa = yes
+				has_country_flag = ptx_ar_em_debate
+				NOT = { has_country_flag = ptx_ar_antecipadas }
+			}
+			ptx_ar_governo = yes
+			if = {
+				limit = {
+					has_country_flag = ptx_ar_lei_oe
+				}
+				clr_country_flag = ptx_ar_duro_ad
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_ad
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_ps
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_ps
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_il
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_il
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_pcp
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_pcp
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_livre
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_livre
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_pan
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_pan
+					}
+					75 = { }
+				}
+				clr_country_flag = ptx_ar_duro_jpp
+				random_list = {
+					25 = {
+						set_country_flag = ptx_ar_duro_jpp
+					}
+					75 = { }
+				}
+			}
+			ptx_ar_contar = yes
+			if = {
+				limit = {
+					check_variable = { ptx_ar_sim > ptx_ar_nao }
+				}
+				country_event = { id = ptx.1062 }
+			}
+			else = {
+				country_event = { id = ptx.1063 }
+			}
+		}
+		else = {
+			ptx_ar_limpar = yes
+		}
+	}
+}
+
+ptx_ar_recontar = {
+	ptx_ar_contar = yes
+	if = {
+		limit = {
+			check_variable = { ptx_ar_sim > ptx_ar_nao }
+		}
+		country_event = { id = ptx.1062 }
+	}
+	else = {
+		country_event = { id = ptx.1064 }
+	}
+}
+
+ptx_ar_aplicar = {
+	if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_oe
+		}
+		if = {
+			limit = {
+				has_idea = PTXI_ar_duodecimos
+			}
+			remove_ideas = PTXI_ar_duodecimos
+		}
+		if = {
+			limit = {
+				has_idea = PTXI_ar_orcamento
+			}
+			remove_ideas = PTXI_ar_orcamento
+		}
+		add_timed_idea = { idea = PTXI_ar_orcamento days = 365 }
+		add_stability = 0.02
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_justica
+		}
+		add_timed_idea = { idea = PTXI_ar_justica days = 730 }
+		set_country_flag = ptx_ar_feito_justica
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_clima
+		}
+		set_temp_variable = { farming_development_var_temp = 0.02 }
+		add_farming_development = yes
+		add_timed_idea = { idea = PTXI_ar_clima days = 730 }
+		set_country_flag = ptx_ar_feito_clima
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_irs
+		}
+		decrease_taxes = yes
+		add_stability = 0.02
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_pensoes
+		}
+		add_stability = 0.03
+		set_temp_variable = { poverty_development_var_temp = 0.02 }
+		add_poverty_development = yes
+		set_temp_variable = { income_var_temp = -3 }
+		add_income = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_professores
+		}
+		increase_education = yes
+		set_temp_variable = { academic_development_var_temp = 0.02 }
+		add_academic_development = yes
+		set_temp_variable = { income_var_temp = -2 }
+		add_income = yes
+		set_country_flag = ptx_ar_feito_professores
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_licenca
+		}
+		add_timed_idea = { idea = PTXI_ar_licenca days = 1095 }
+		set_temp_variable = { income_var_temp = -1 }
+		add_income = yes
+		set_country_flag = ptx_ar_feito_licenca
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_imig_abrir
+		}
+		increase_immigration = yes
+		set_country_flag = { flag = ptx_ar_imig_cd days = 730 value = 1 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_imig_apertar
+		}
+		decrease_immigration = yes
+		set_country_flag = { flag = ptx_ar_imig_cd days = 730 value = 1 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_regionalizacao
+		}
+		country_event = { id = ptx.1065 days = 30 }
+		set_country_flag = ptx_ar_feito_regionalizacao
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_eleitoral
+		}
+		set_country_flag = ptx_ar_compensacao
+		set_country_flag = ptx_ar_feito_eleitoral
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lei_transparencia
+		}
+		set_country_flag = ptx_im_transparencia
+		custom_effect_tooltip = PTX_im_m10_tt
+		hidden_effect = {
+			add_to_variable = { ptx_im_imagem = 10 }
+			ptx_im_limites = yes
+		}
+		set_country_flag = ptx_ar_feito_transparencia
+	}
+}
+
+ptx_ar_confianca = {
+	custom_effect_tooltip = PTX_ar_confianca_tt
+	hidden_effect = {
+		ptx_ar_governo = yes
+		set_variable = { ptx_ar_sim = 0 }
+		set_variable = { ptx_ar_nao = 0 }
+		set_variable = { ptx_ar_abs = 0 }
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_ad
+					has_country_flag = ptx_ar_acordo_dir
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_ad
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_esq
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_dir
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_ps
+					always = no
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_ps
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_esq
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_chega
+					has_country_flag = ptx_ar_acordo_dir
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_chega
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_esq
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_dir
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_il
+					has_country_flag = ptx_ar_acordo_dir
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_il }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_il
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_il }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_esq
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_dir
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_il }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_il }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_il }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_be
+					has_country_flag = ptx_ar_acordo_esq
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_be }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_be
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_be }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_be }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_esq
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_be }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_be }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_be }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_pcp
+					has_country_flag = ptx_ar_acordo_esq
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_pcp
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_esq
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_livre
+					has_country_flag = ptx_ar_acordo_esq
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_livre
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_esq
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_pan
+					has_country_flag = ptx_ar_acordo_esq
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_pan
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_lado_dir
+					has_country_flag = ptx_ar_lado_cen
+				}
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_lado_esq
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ptx_ar_m_jpp
+					has_country_flag = ptx_ar_acordo_jpp
+				}
+			}
+			add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_ar_acordo_maior
+				has_country_flag = ptx_ar_maior_jpp
+			}
+			add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+		}
+		else_if = {
+			limit = {
+				always = no
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_jpp }
+		}
+		else_if = {
+			limit = {
+				always = no
+			}
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_nao = ptx_ar_jpp }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+				}
+			}
+		}
+		else = {
+			add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+		}
+		if = {
+			limit = {
+				check_variable = { ptx_ar_sim > ptx_ar_nao }
+			}
+			country_event = { id = ptx.1070 }
+		}
+		else = {
+			country_event = { id = ptx.1068 }
+		}
+	}
+}
+
+ptx_ar_censura_contar = {
+	ptx_ar_governo = yes
+	set_variable = { ptx_ar_sim = 0 }
+	set_variable = { ptx_ar_nao = 0 }
+	set_variable = { ptx_ar_abs = 0 }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_ad
+				has_country_flag = ptx_ar_acordo_dir
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_ad
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_esq
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_dir
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_ad }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_ad }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ad }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_ps
+				always = no
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_ps
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_dir
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_esq
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_ps }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_ps }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_ps }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_chega
+				has_country_flag = ptx_ar_acordo_dir
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_chega
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_esq
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_dir
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_chega }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_chega }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_chega }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_il
+				has_country_flag = ptx_ar_acordo_dir
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_il
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_esq
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_il }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_dir
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_il }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_il }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_il }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_il }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_be
+				has_country_flag = ptx_ar_acordo_esq
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_be
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_dir
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_be }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_esq
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_be }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_be }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_be }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_be }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_pcp
+				has_country_flag = ptx_ar_acordo_esq
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_pcp
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_dir
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_esq
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_pcp }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_pcp }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pcp }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_livre
+				has_country_flag = ptx_ar_acordo_esq
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_livre
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_dir
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_esq
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_livre }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_livre }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_livre }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_pan
+				has_country_flag = ptx_ar_acordo_esq
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_pan
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_lado_dir
+				has_country_flag = ptx_ar_lado_cen
+			}
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_lado_esq
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_pan }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_pan }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_pan }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = ptx_ar_m_jpp
+				has_country_flag = ptx_ar_acordo_jpp
+			}
+		}
+		add_to_variable = { ptx_ar_nao = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = ptx_ar_acordo_maior
+			has_country_flag = ptx_ar_maior_jpp
+		}
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = no
+		}
+		add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+	}
+	else_if = {
+		limit = {
+			always = no
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_cens_neg
+			}
+			add_to_variable = { ptx_ar_nao = ptx_ar_jpp }
+		}
+		else = {
+			random_list = {
+				30 = {
+					add_to_variable = { ptx_ar_sim = ptx_ar_jpp }
+				}
+				70 = {
+					add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+				}
+			}
+		}
+	}
+	else = {
+		add_to_variable = { ptx_ar_abs = ptx_ar_jpp }
+	}
+	clr_country_flag = ptx_ar_cens_neg
+	if = {
+		limit = {
+			check_variable = { ptx_ar_sim > 115 }
+		}
+		country_event = { id = ptx.1068 }
+	}
+	else = {
+		country_event = { id = ptx.1069 }
+	}
+}
+
+ptx_ar_antecipadas = {
+	custom_effect_tooltip = PTX_ar_antecipadas_tt
+	hidden_effect = {
+		ptx_ar_governo = yes
+		ptx_ar_limpar = yes
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_country_flag = ptx_candk_pcp
+						has_country_flag = ptx_candk_be
+						has_country_flag = ptx_candk_livre
+						has_country_flag = ptx_candk_pan
+						has_country_flag = ptx_candk_ps
+						has_country_flag = ptx_candk_jpp
+						has_country_flag = ptx_candk_ad
+						has_country_flag = ptx_candk_il
+						has_country_flag = ptx_candk_chega
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = ptx_ar_g_ad
+				}
+				ptx_el_cand_psd = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = ptx_ar_g_il
+				}
+				ptx_el_cand_il = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = ptx_ar_g_chega
+				}
+				ptx_el_cand_chega = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = ptx_ar_g_pcp
+				}
+				ptx_el_cand_pcp = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = ptx_ar_g_esquerda
+				}
+				ptx_el_cand_be = yes
+			}
+			else = {
+				ptx_el_cand_ps = yes
+			}
+		}
+		else = {
+			ptx_el_iniciar = yes
+		}
+		set_country_flag = ptx_ar_antecipadas
+		clr_country_flag = ptx_el_votou
+		clr_country_flag = ptx_el_fase2
+		clr_country_flag = ptx_el_fase3
+		set_variable = { ptx_el_dias = 70 }
+		set_variable = { ptx_el_semanas = 13 }
+		set_variable = { ptx_el_distritos = 0 }
+		every_state = {
+			limit = {
+				has_state_flag = ptx_el_visitado
+			}
+			clr_state_flag = ptx_el_visitado
+		}
+		ptx_el_suspender = yes
+		set_temp_variable = { ptx_el_ganho = ptx_im_imagem }
+		divide_temp_variable = { ptx_el_ganho = 10 }
+		ptx_el_subir = yes
+		if = {
+			limit = {
+				is_ai = no
+			}
+			country_event = { id = ptx.1071 }
+		}
+	}
+}
+
+ptx_im_limites = {
+	if = {
+		limit = {
+			check_variable = { ptx_im_imagem > 100 }
+		}
+		set_variable = { ptx_im_imagem = 100 }
+	}
+	if = {
+		limit = {
+			check_variable = { ptx_im_imagem < -100 }
+		}
+		set_variable = { ptx_im_imagem = -100 }
+	}
+	ptx_im_atualizar = yes
+}
+
+ptx_im_atualizar = {
+	set_variable = { ptx_im_st = ptx_im_imagem }
+	multiply_variable = { ptx_im_st = 0.0005 }
+	set_variable = { ptx_im_pp = ptx_im_imagem }
+	multiply_variable = { ptx_im_pp = 0.001 }
+}
+
+ptx_ec_atualizar = {
+	set_variable = { ptx_ec_bv = ptx_ec_rating }
+	subtract_from_variable = { ptx_ec_bv = 6 }
+	set_variable = { ptx_ec_ig = ptx_ec_bv }
+	multiply_variable = { ptx_ec_bv = 0.02 }
+	multiply_variable = { ptx_ec_ig = 0.01 }
+}
+
+ptx_ec_rever = {
+	set_temp_variable = { ptx_ec_s = 0 }
+	if = {
+		limit = {
+			has_idea = PTXI_ar_orcamento
+		}
+		add_to_temp_variable = { ptx_ec_s = 1 }
+	}
+	if = {
+		limit = {
+			has_idea = PTXI_ar_duodecimos
+		}
+		add_to_temp_variable = { ptx_ec_s = -2 }
+	}
+	if = {
+		limit = {
+			has_idea = PTXI_ec_contas
+		}
+		add_to_temp_variable = { ptx_ec_s = 1 }
+	}
+	if = {
+		limit = {
+			has_idea = PTXI_ec_investimento
+		}
+		add_to_temp_variable = { ptx_ec_s = -1 }
+	}
+	if = {
+		limit = {
+			has_idea = PTXI_ec_memorando
+		}
+		add_to_temp_variable = { ptx_ec_s = 1 }
+	}
+	if = {
+		limit = {
+			has_stability > 0.65
+		}
+		add_to_temp_variable = { ptx_ec_s = 1 }
+	}
+	else_if = {
+		limit = {
+			has_stability < 0.4
+		}
+		add_to_temp_variable = { ptx_ec_s = -1 }
+	}
+	set_temp_variable = { ptx_ec_d = debt_gdp_var }
+	subtract_from_temp_variable = { ptx_ec_d = ptx_ec_div_ant }
+	if = {
+		limit = {
+			check_variable = { ptx_ec_d > 0.03 }
+		}
+		add_to_temp_variable = { ptx_ec_s = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { ptx_ec_d < -0.01 }
+		}
+		add_to_temp_variable = { ptx_ec_s = 1 }
+	}
+	set_variable = { ptx_ec_div_ant = debt_gdp_var }
+	if = {
+		limit = {
+			check_variable = { inflation_var > 0.06 }
+		}
+		add_to_temp_variable = { ptx_ec_s = -1 }
+	}
+	clr_country_flag = ptx_ec_subiu
+	clr_country_flag = ptx_ec_desceu
+	clr_country_flag = ptx_ec_persp_pos
+	clr_country_flag = ptx_ec_persp_neg
+	if = {
+		limit = {
+			check_variable = { ptx_ec_s > 1 }
+			check_variable = { ptx_ec_rating < 10 }
+		}
+		add_to_variable = { ptx_ec_rating = 1 }
+		set_country_flag = ptx_ec_subiu
+	}
+	else_if = {
+		limit = {
+			check_variable = { ptx_ec_s < -1 }
+			check_variable = { ptx_ec_rating > 3 }
+		}
+		add_to_variable = { ptx_ec_rating = -1 }
+		set_country_flag = ptx_ec_desceu
+	}
+	else_if = {
+		limit = {
+			check_variable = { ptx_ec_s > 0 }
+		}
+		set_country_flag = ptx_ec_persp_pos
+	}
+	else_if = {
+		limit = {
+			check_variable = { ptx_ec_s < 0 }
+		}
+		set_country_flag = ptx_ec_persp_neg
+	}
+	ptx_ec_atualizar = yes
+	if = {
+		limit = {
+			is_ai = no
+			OR = {
+				has_country_flag = ptx_ec_subiu
+				has_country_flag = ptx_ec_desceu
+			}
+		}
+		country_event = { id = ptx.1084 }
+	}
+	if = {
+		limit = {
+			is_ai = no
+			check_variable = { ptx_ec_rating < 5 }
+			NOT = { has_country_flag = ptx_ec_resgate_cd }
+		}
+		country_event = { id = ptx.1086 days = 3 }
+	}
+}
+
+ptx_v50_semana = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = ptx_v50_iniciado }
+		}
+		ptx_v50_iniciar = yes
+	}
+	if = {
+		limit = {
+			ptx_ar_ativa = yes
+			is_ai = no
+		}
+		ptx_ar_governo = yes
+		if = {
+			limit = {
+				has_country_flag = ptx_ar_eleito_jogo
+				NOT = { has_country_flag = ptx_em_campanha }
+				NOT = { has_country_flag = ptx_ar_censura_cd }
+				NOT = { has_country_flag = ptx_ar_recem }
+				check_variable = { ptx_ar_apoio < 116 }
+			}
+			random_list = {
+				2 = {
+					modifier = {
+						factor = 2
+						has_stability < 0.45
+					}
+					modifier = {
+						factor = 2
+						has_idea = PTXI_ar_duodecimos
+					}
+					modifier = {
+						factor = 2
+						check_variable = { ptx_im_imagem < -30 }
+					}
+					set_country_flag = { flag = ptx_ar_censura_cd days = 240 value = 1 }
+					country_event = { id = ptx.1066 }
+				}
+				98 = { }
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_em_campanha }
+				NOT = { has_country_flag = ptx_im_cd }
+			}
+			random_list = {
+				4 = {
+					set_country_flag = { flag = ptx_im_cd days = 70 value = 1 }
+					random_list = {
+						14 = {
+							modifier = {
+								factor = 0.5
+								has_country_flag = ptx_im_transparencia
+							}
+							country_event = { id = ptx.1074 }
+						}
+						12 = {
+							modifier = {
+								factor = 0.5
+								has_country_flag = ptx_im_transparencia
+							}
+							country_event = { id = ptx.1075 }
+						}
+						12 = {
+							country_event = { id = ptx.1076 }
+						}
+						12 = {
+							country_event = { id = ptx.1077 }
+						}
+						8 = {
+							country_event = { id = ptx.1078 }
+						}
+						10 = {
+							modifier = {
+								factor = 0.5
+								has_country_flag = ptx_im_transparencia
+							}
+							country_event = { id = ptx.1079 }
+						}
+						10 = {
+							modifier = {
+								factor = 0.5
+								has_country_flag = ptx_im_transparencia
+							}
+							country_event = { id = ptx.1080 }
+						}
+						12 = {
+							country_event = { id = ptx.1081 }
+						}
+						10 = {
+							country_event = { id = ptx.1082 }
+						}
+					}
+				}
+				96 = { }
+			}
+		}
+	}
+}
+
+ptx_v50_mes = {
+	if = {
+		limit = {
+			has_country_flag = ptx_v50_iniciado
+		}
+		multiply_variable = { ptx_im_imagem = 0.9 }
+		ptx_im_atualizar = yes
+		if = {
+			limit = {
+				ptx_ar_ativa = yes
+				is_ai = no
+				NOT = { has_country_flag = ptx_ec_greve_cd }
+				has_stability < 0.5
+				OR = {
+					has_idea = PTXI_ec_memorando
+					has_idea = PTXI_ec_contas
+					has_idea = PTXI_ar_duodecimos
+				}
+			}
+			random_list = {
+				10 = {
+					set_country_flag = { flag = ptx_ec_greve_cd days = 240 value = 1 }
+					country_event = { id = ptx.1087 }
+				}
+				90 = { }
+			}
+		}
+	}
+}
+

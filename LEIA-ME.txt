@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 4.9
+Versão 5.0
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -28,9 +28,42 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    event ptx.902           acaba a guerra e dá-te a vitória
    event ptx.903           abre qualquer árvore de focos, incluindo a de cada fação, e o Ultramar e o caminho secreto
    event ptx.900           mostra os 69 super eventos, um a um, com a música
+   event ptx.1066          uma moção de censura na Assembleia (se passar, há eleições antecipadas)
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+
+O QUE HÁ DE NOVO NA 5.0
+- A Assembleia da República. Há uma categoria nova nas decisões, com os 230 deputados. Começa com a Assembleia eleita em
+  outubro de 2019 (PS 108, AD 84, BE 19, CDU 12, PAN 4, e Chega, IL e Livre com um cada) e muda a cada eleição: os lugares
+  são distribuídos pelos votos com uma conta parecida com o método de D'Hondt, em que os partidos grandes ganham um pouco
+  mais do que a percentagem que tiveram. A maioria são 116 deputados.
+- Doze propostas de lei: Orçamento do Estado (todos os anos), Reforma da Justiça, Lei de Bases do Clima, Descida do IRS,
+  Aumento Extraordinário das Pensões, Carreira dos Professores, Licença Parental Alargada, Facilitar a Imigração Legal ou
+  Apertar as Regras da Imigração, Regionalização (com referendo), Círculo Nacional de Compensação (os partidos pequenos
+  passam a ter mais deputados nas eleições seguintes) e Lei da Transparência. Cada proposta é discutida durante 30 dias e vai
+  a votos. Os deputados do Governo votam a favor; os outros partidos votam conforme a posição de cada um, que vem escrita na
+  proposta. Passa com mais votos a favor do que contra (as abstenções não contam). Se faltarem votos, negoceia-se: com a
+  esquerda, com a direita, ou pedindo a abstenção do maior partido da oposição.
+- Sem Orçamento, governa-se em duodécimos (menos poder político e menos estabilidade) ou pedem-se eleições antecipadas.
+- Acordos de incidência parlamentar (à esquerda, à direita, de regime e com o JPP), moções de censura da oposição e o pedido
+  de dissolução da Assembleia. A «Moção de Confiança» que já existia passa a ir mesmo a votos depois das primeiras eleições.
+  Se o Governo cair, há eleições antecipadas: uma campanha curta, de 70 dias, com as decisões da campanha e o dia das
+  eleições numa missão própria. O resultado muda a Assembleia como nas eleições normais.
+- Imprensa e Televisão: a «Imagem do Governo», de -100 a +100, dá ou tira estabilidade e poder político (aparece nos
+  espíritos nacionais), pesa nas moções de censura e vale votos nas eleições antecipadas. De vez em quando há um caso nos
+  jornais ou na televisão (uma manchete, uma fuga de informação, uma notícia falsa, um microfone aberto, uma comissão de
+  inquérito, boas notícias...), sempre inventado e sem nomes de pessoas, cada um com escolhas. Há também decisões de
+  comunicação: a grande entrevista, os briefings, a imprensa regional, a RTP e a literacia mediática nas escolas.
+- Economia Portuguesa: a notação da dívida, que começa em BBB e é revista de seis em seis meses pelo Orçamento, pela
+  política orçamental, pela estabilidade, pela dívida e pela inflação. Uma nota alta faz crescer a economia e valoriza as
+  empresas; abaixo de BB os juros disparam e pode ser preciso pedir assistência financeira (com um memorando de austeridade).
+  Escolhe entre «Contas Certas» e «Investimento Público», emite ou amortiza dívida, faz missões empresariais, capitaliza o
+  Banco de Fomento e tenta atrair fábricas estrangeiras. Com austeridade e pouca estabilidade, pode haver greve geral.
+- As três categorias novas têm ícones planos, no estilo da 4.9, e os acontecimentos novos têm imagens desenhadas no mesmo
+  estilo (um hemiciclo, um painel de votação, um jornal, uma televisão...), sem fotografias.
+- Tudo isto é só para quem joga com Portugal e fica parado durante a guerra civil, depois de um golpe ou com um regime sem
+  eleições.
 
 O QUE HÁ DE NOVO NA 4.9
 - Ícones totalmente novos, planos e modernos, como os símbolos dos partidos nos boletins de voto e nas redes sociais: um
@@ -217,7 +250,7 @@ O QUE HÁ DE NOVO NA 4.0
 - Bandeiras verdadeiras: FP-25, FLA, FLAMA, Terra de Miranda, PCTP/MRPP, Brigadas Revolucionárias, a União Ibérica (bandeira
   federalista de 1854), a Quarta República (proposta de Guerra Junqueiro, 1911) e a República Nova (proposta de Duarte Gomes Leal,
   1911). As árvores dos partidos levam os símbolos verdadeiros do PS, PSD, Chega, IL, Bloco, PCP e Livre.
-- Decisões: passam de 18 para 235. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
+- Decisões: passam de 18 para 264. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
 
 O QUE TEM AO TODO
 - 70 árvores com 2113 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
