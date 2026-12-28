@@ -9,6 +9,7 @@
 - «Imprensa e Televisão»: a Imagem do Governo, de -100 a +100, dá ou tira estabilidade e poder político e vale votos nas eleições antecipadas. Há casos nos jornais, sempre inventados e sem nomes, cada um com escolhas, e decisões de comunicação.
 - «Economia Portuguesa»: a notação da dívida começa em BBB e é revista de seis em seis meses. Contas Certas ou Investimento Público, emitir ou amortizar dívida, o Banco de Fomento, fábricas estrangeiras, o resgate quando os juros disparam e a greve geral.
 - As três categorias novas têm ícones planos, no estilo da 4.9, e os acontecimentos novos têm imagens desenhadas no mesmo estilo, sem fotografias.
+- Para testar: duas salas de ensaio novas (event ptx.914 para a Assembleia e event ptx.915 para a imprensa e a economia) e o ficheiro «Comandos de teste.txt», com um comando de consola para cada acontecimento do mod e os novos de cada versão no topo.
 
 ## 4.9 — Ícones planos e modernos
 *26 dez 2026*

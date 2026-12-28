@@ -6571,7 +6571,7 @@ country_event = {
 	}
 }
 
-# Salas de ensaio: escrever na consola  event ptx.901 (guerra), 902 (acabar a guerra), 903 (arvores)
+# Salas de ensaio: escrever na consola  event ptx.901 (guerra), 902 (acabar a guerra), 903 (arvores), 914 (Assembleia), 915 (imprensa e economia)
 country_event = {
 	id = ptx.901
 	title = ptx.901.t
@@ -6760,6 +6760,224 @@ country_event = {
 }
 
 country_event = {
+	id = ptx.914
+	title = ptx.914.t
+	desc = ptx.914.d
+	picture = GFX_ptx_evento_constituinte
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.914.o1
+		trigger = {
+			ptx_ar_ativa = yes
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		set_country_flag = ptx_ar_em_debate
+		set_country_flag = ptx_ar_lei_oe
+		ptx_ar_votacao = yes
+	}
+
+	option = {
+		name = ptx.914.o2
+		trigger = {
+			ptx_ar_ativa = yes
+			NOT = { has_country_flag = ptx_ar_em_debate }
+			NOT = { has_country_flag = ptx_ar_antecipadas }
+		}
+		random_list = {
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_justica
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_clima
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_irs
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_pensoes
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_professores
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_licenca
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_imig_abrir
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_imig_apertar
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_regionalizacao
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_eleitoral
+				ptx_ar_votacao = yes
+			}
+			10 = {
+				set_country_flag = ptx_ar_em_debate
+				set_country_flag = ptx_ar_lei_transparencia
+				ptx_ar_votacao = yes
+			}
+		}
+	}
+
+	option = {
+		name = ptx.914.o3
+		trigger = {
+			NOT = { has_country_flag = ptx_ar_eleito_jogo }
+		}
+		set_country_flag = ptx_ar_eleito_jogo
+		clr_country_flag = ptx_ar_recem
+	}
+
+	option = {
+		name = ptx.914.o4
+		trigger = {
+			ptx_ar_ativa = yes
+		}
+		country_event = { id = ptx.1066 }
+	}
+
+	option = {
+		name = ptx.914.o5
+		trigger = {
+			ptx_ar_ativa = yes
+			NOT = { has_country_flag = ptx_em_campanha }
+		}
+		ptx_ar_antecipadas = yes
+	}
+
+	option = {
+		name = ptx.914.o6
+		trigger = {
+			has_country_flag = ptx_em_campanha
+		}
+		country_event = { id = ptx.980 }
+	}
+
+	option = {
+		name = ptx.914.o7
+		country_event = { id = ptx.1065 }
+	}
+
+	option = {
+		name = ptx.914.o8
+		country_event = { id = ptx.915 }
+	}
+
+	option = {
+		name = ptx.914.o9
+		country_event = { id = ptx.903 }
+	}
+}
+
+country_event = {
+	id = ptx.915
+	title = ptx.915.t
+	desc = ptx.915.d
+	picture = GFX_ptx_evento_constituinte
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.915.o1
+		random_list = {
+			10 = {
+				country_event = { id = ptx.1074 }
+			}
+			10 = {
+				country_event = { id = ptx.1075 }
+			}
+			10 = {
+				country_event = { id = ptx.1076 }
+			}
+			10 = {
+				country_event = { id = ptx.1077 }
+			}
+			10 = {
+				country_event = { id = ptx.1078 }
+			}
+			10 = {
+				country_event = { id = ptx.1079 }
+			}
+			10 = {
+				country_event = { id = ptx.1080 }
+			}
+			10 = {
+				country_event = { id = ptx.1081 }
+			}
+			10 = {
+				country_event = { id = ptx.1082 }
+			}
+		}
+	}
+
+	option = {
+		name = ptx.915.o2
+		set_variable = { ptx_im_imagem = 60 }
+		ptx_im_atualizar = yes
+	}
+
+	option = {
+		name = ptx.915.o3
+		set_variable = { ptx_im_imagem = -60 }
+		ptx_im_atualizar = yes
+	}
+
+	option = {
+		name = ptx.915.o4
+		ptx_ec_rever = yes
+	}
+
+	option = {
+		name = ptx.915.o5
+		set_variable = { ptx_ec_rating = 4 }
+		clr_country_flag = ptx_ec_resgate_cd
+		ptx_ec_atualizar = yes
+		country_event = { id = ptx.1086 }
+	}
+
+	option = {
+		name = ptx.915.o6
+		country_event = { id = ptx.1087 }
+	}
+
+	option = {
+		name = ptx.915.o7
+		country_event = { id = ptx.914 }
+	}
+
+	option = {
+		name = ptx.915.o8
+		country_event = { id = ptx.903 }
+	}
+}
+
+country_event = {
 	id = ptx.903
 	title = ptx.903.t
 	desc = ptx.903.d
@@ -6819,6 +7037,11 @@ country_event = {
 
 	option = {
 		name = ptx.903.o11
+		country_event = { id = ptx.914 }
+	}
+
+	option = {
+		name = ptx.903.o12
 	}
 }
 

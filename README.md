@@ -27,6 +27,7 @@ uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso à
 
 O `LEIA-ME.txt` tem tudo: como ver cada parte sem esperar (consola), créditos e licenças.
 A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas no mod.
+O `Comandos de teste.txt` tem um comando de consola para cada acontecimento do mod, com os novos de cada versão no topo.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
 ## Última versão: 5.0 — A Assembleia, a imprensa e a economia
@@ -37,6 +38,7 @@ O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 - «Imprensa e Televisão»: a Imagem do Governo, de -100 a +100, dá ou tira estabilidade e poder político e vale votos nas eleições antecipadas. Há casos nos jornais, sempre inventados e sem nomes, cada um com escolhas, e decisões de comunicação.
 - «Economia Portuguesa»: a notação da dívida começa em BBB e é revista de seis em seis meses. Contas Certas ou Investimento Público, emitir ou amortizar dívida, o Banco de Fomento, fábricas estrangeiras, o resgate quando os juros disparam e a greve geral.
 - As três categorias novas têm ícones planos, no estilo da 4.9, e os acontecimentos novos têm imagens desenhadas no mesmo estilo, sem fotografias.
+- Para testar: duas salas de ensaio novas (event ptx.914 para a Assembleia e event ptx.915 para a imprensa e a economia) e o ficheiro «Comandos de teste.txt», com um comando de consola para cada acontecimento do mod e os novos de cada versão no topo.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

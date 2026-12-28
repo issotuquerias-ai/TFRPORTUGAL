@@ -1,0 +1,441 @@
+﻿PORTUGAL EM CHAMAS 5.0 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
+==================================================================
+
+Abre a consola (a tecla à esquerda do 1) e escreve um comando de cada vez, por exemplo:  event ptx.914
+Faz isto num jogo à parte: muitos acontecimentos mudam o país a sério.
+Os marcados como «escondido» não abrem janela: fazem contas e passam a outro.
+Os que dizem [árvore: ...] costumam vir de um foco dessa árvore.
+
+SALAS DE ENSAIO (atalhos com escolhas)
+   event ptx.900     os super eventos, um a um, com a música
+   event ptx.901     começar a guerra civil (escolhes como)
+   event ptx.902     acabar a guerra e ficar com o país
+   event ptx.903     abrir qualquer árvore de focos, e daqui as outras salas
+   event ptx.912     eleições e golpe: contar os votos, reta final, conspiração
+   event ptx.913     o Ultramar e o caminho secreto
+   event ptx.914     a Assembleia: votar já, censura, eleições antecipadas, referendo
+   event ptx.915     a imprensa e a economia: casos, imagem, notação, resgate, greve
+
+NOVOS NA 5.0 (em relação à 4.9)
+   event ptx.914     Sala de Ensaio: a Assembleia
+   event ptx.915     Sala de Ensaio: a Imprensa e a Economia
+   event ptx.1061    A Nova Assembleia
+   event ptx.1062    Aprovada na Assembleia
+   event ptx.1063    Faltam Votos
+   event ptx.1064    Chumbada na Assembleia
+   event ptx.1065    (escondido) sorteia o resultado do referendo da Regionalização
+   event ptx.1066    Moção de Censura
+   event ptx.1067    (escondido) conta os votos da moção de censura
+   event ptx.1068    O Governo Caiu
+   event ptx.1069    A Moção Foi Rejeitada
+   event ptx.1070    A Assembleia Renovou a Confiança
+   event ptx.1071    Eleições Antecipadas
+   event ptx.1072    O País Renovou a Confiança
+   event ptx.1073    A Assembleia da República
+   event ptx.1074    A Manchete de Sábado
+   event ptx.1075    A Fuga de Informação
+   event ptx.1076    O Comentário de Domingo
+   event ptx.1077    A Notícia Falsa
+   event ptx.1078    Greve na Televisão Pública
+   event ptx.1079    A Comissão de Inquérito
+   event ptx.1080    O Microfone Aberto
+   event ptx.1081    Boas Notícias
+   event ptx.1082    O Jornal Que Fecha
+   event ptx.1084    As Agências de Notação
+   event ptx.1085    (escondido) revê a notação da dívida (a janela só aparece se a nota mudar)
+   event ptx.1086    Os Juros Disparam
+   event ptx.1087    Greve Geral
+   event ptx.1088    O País Disse Sim
+   event ptx.1089    O País Disse Não
+
+MUDADOS NA 5.0
+   event ptx.903     Sala de Ensaio: as Árvores
+   event ptx.980     (escondido) conta os votos da campanha (só durante uma campanha)
+
+TODOS OS ACONTECIMENTOS (352)
+
+-- O início e a crise --
+   event ptx.1       À Beira-Mar Plantado
+   event ptx.2       Um Verão em Chamas  [árvore: A Terceira República]
+   event ptx.3       A Porta Giratória  [árvore: A Terceira República]
+   event ptx.4       A Rua Treme  [árvore: A Terceira República]
+   event ptx.5       Uma Carta de Bruxelas  [árvore: A Terceira República]
+   event ptx.6       A Moção Passa  [árvore: A Terceira República]
+   event ptx.7       O Manifesto dos Capitães  [árvore: A Terceira República]
+   event ptx.8       O Barroso Diz Não
+   event ptx.10      E Agora, Portugal?
+
+-- Árvores de focos: regimes e caminhos --
+   event ptx.20      Regionalização: o Referendo  [árvore: Abril Renovado]
+   event ptx.22      Os que Voltaram
+   event ptx.23      Três Minutos nos Jerónimos
+   event ptx.24      Lisboa Propõe uma Federação  [árvore: A Questão Ibérica]
+   event ptx.25      Madrid Disse que Sim
+   event ptx.26      Madrid Disse que Não
+   event ptx.30      Uma Carta de 1373  [árvore: Portugal Atlântico, Monarquia Constitucional]
+   event ptx.31      Londres Encontrou o Pergaminho
+   event ptx.32      Lisboa a Negrito  [árvore: Portugal Atlântico]
+   event ptx.33      A Frota Sai a Barra  [árvore: Portugal Atlântico]
+   event ptx.34      Londres Não Encontra o Pergaminho
+   event ptx.40      O Contragolpe de Novembro  [árvore: Processo Revolucionário em Curso]
+   event ptx.41      Mocas de Rio Maior  [árvore: Processo Revolucionário em Curso]
+   event ptx.42      O Carro Estacionado  [árvore: Processo Revolucionário em Curso]
+   event ptx.43      O Nome Deles  [árvore: Processo Revolucionário em Curso]
+   event ptx.44      Um Precedente Embaraçoso  [árvore: Junta de Salvação Nacional]
+   event ptx.45      Às Escuras  [árvore: Junta de Salvação Nacional]
+   event ptx.46      Dificuldades na Linha  [árvore: Junta de Salvação Nacional]
+   event ptx.50      Lisboa Não Dorme  [árvore: Junta de Salvação Nacional]
+   event ptx.61      Nevoeiro na Ericeira  [árvore: Integralismo Lusitano]
+   event ptx.62      O Homem sem Idade
+   event ptx.63      Romeiro, Quem És Tu?
+   event ptx.65      Uma Nau de Lisboa  [árvore: O Quinto Império]
+   event ptx.70      Lisboa Reclama Olivença  [árvore: Portugal e o Futuro]
+   event ptx.71      Olivença Volta a Casa
+   event ptx.72      'Mañana'
+
+-- O dia a dia (acontecimentos ao acaso) --
+   event ptx.80      O Dérbi
+   event ptx.81      Santos Populares
+   event ptx.82      Doze Pontos
+   event ptx.83      Quatro Vírgula Sete
+   event ptx.84      A Crise do Bacalhau
+   event ptx.85      Diplomacia de Pastelaria
+   event ptx.86      O Dia em que Faltou a Luz
+   event ptx.87      Unicórnios em Saldo
+   event ptx.88      O Comboio das Sete e Dez
+   event ptx.89      A Última Escola
+   event ptx.90      Ventos de Cento e Cinquenta
+   event ptx.91      Uma Baleia no Tejo
+   event ptx.92      Alguém Encontrou o Livro
+   event ptx.93      O Peixe Mais Caro do Mundo
+   event ptx.94      Greve dos Guionistas
+   event ptx.95      Doutor Honoris Causa
+   event ptx.96      O Senhor do Café
+   event ptx.97      O Comboio das Onze para o Porto  [árvore: A Quarta República]
+
+-- O Mundial 2030 --
+   event ptx.100     Mundial 2030
+   event ptx.101     Campeões do Mundo
+   event ptx.102     À Trave
+
+-- Árvores de focos: governos, regimes e caminhos --
+   event ptx.103     Quem Chega  [árvore: A Terceira República]
+   event ptx.104     Viver em Duodécimos  [árvore: A Terceira República]
+   event ptx.105     Meia-Noite Menos Cinco
+   event ptx.106     Duas Manifestações e um Elétrico  [árvore: Governo do Chega]
+   event ptx.107     A Caixa  [árvore: Governo Liberal]
+   event ptx.108     Seis Portos Parados  [árvore: Governo Liberal]
+   event ptx.109     Os Outros  [árvore: Bloco Central]
+   event ptx.111     A Noite do Largo do Rato
+   event ptx.112     A Sigla de 1979
+   event ptx.113     Primeira Página em Todas as Línguas
+   event ptx.114     Quatro Canetas
+   event ptx.115     Onze Minutos
+   event ptx.116     Um Aperto de Mão Comprido
+   event ptx.117     Contra Todas as Sondagens
+   event ptx.118     O Que Fazer com a Vitória
+   event ptx.119     Sete Cadeiras
+   event ptx.120     Lisboa, com Chuva
+   event ptx.121     A Segunda Vez que se Abre a Porta
+   event ptx.122     O Mapa ao Contrário
+   event ptx.123     Na Cabine do Comboio
+   event ptx.124     Nove Cadeiras
+   event ptx.125     A Cadeira da Cabeceira  [árvore: O Mundo Português]
+   event ptx.126     Quanto Custa uma Fronteira?
+   event ptx.127     O Observador de Barcelona  [árvore: A Questão Ibérica]
+   event ptx.128     A Carta que Não Pede Nada
+   event ptx.129     Artigo Décimo Terceiro  [árvore: A Suíça do Atlântico]
+   event ptx.130     Os Cisnes do Teto  [árvore: A Suíça do Atlântico]
+   event ptx.131     Duas Perguntas
+   event ptx.132     O Telefonema  [árvore: A Quarta República]
+   event ptx.133     A Ata N.º 1
+   event ptx.134     Médicos e Conselhos  [árvore: República Popular Portuguesa]
+   event ptx.135     A Frase Sublinhada  [árvore: República Popular Portuguesa]
+   event ptx.136     Ninguém Atende em São Bento
+   event ptx.137     O Merceeiro  [árvore: Poder Popular]
+   event ptx.138     As Paredes Já Estavam Pintadas
+   event ptx.139     O Catálogo  [árvore: O Grande Educador]
+   event ptx.140     O Capítulo que Faltava
+   event ptx.141     A Resposta de Luanda  [árvore: Portugal e o Futuro]
+   event ptx.142     Sabe Muito Bem o que Quer
+   event ptx.143     Trás-os-Montes, de Noite  [árvore: O Estado Novíssimo]
+   event ptx.144     Os Assaltantes do Quartel  [árvore: O Estado Novíssimo]
+   event ptx.145     O Primeiro Discurso Aborrecido
+   event ptx.146     O Homem do Guarda-Chuva  [árvore: Monarquia Constitucional]
+   event ptx.147     Um Poeta de Monforte
+   event ptx.148     Se É Verdadeira a Fama  [árvore: Integralismo Lusitano]
+   event ptx.150     A Lista de Coisas Pequenas
+   event ptx.151     Vende-se Palácio, Boa Exposição Solar
+   event ptx.152     Uma Médica de Tartu  [árvore: Lisboa, Capital da Europa]
+   event ptx.153     A Fotografia de Família
+   event ptx.154     Rabo de Peixe Vota  [árvore: Uma Só Língua, Nove Bandeiras]
+   event ptx.155     Bodas de Papel
+   event ptx.156     Uma Carta ao Resto do Mundo
+   event ptx.157     Assembleia em Badajoz  [árvore: A Revolução Mundial]
+   event ptx.158     Seis da Manhã, Praia do Sul
+   event ptx.159     Só de Férias  [árvore: O Quinto Império]
+   event ptx.160     O Último Voo
+   event ptx.161     Almoço de Borrego  [árvore: Orgulhosamente Sós]
+   event ptx.162     O Barulho de uma Cadeira  [árvore: Orgulhosamente Sós]
+   event ptx.170     Irmãos de Armas
+   event ptx.171     Dois Irmãos
+   event ptx.174     A Mesa da Cova da Iria  [árvore: Santuário de Fátima]
+   event ptx.175     A Ponte de Santarém
+   event ptx.177     Consoada
+
+-- A guerra civil, o fim da guerra e o pós-guerra --
+   event ptx.301     Dezoito Bandeiras
+   event ptx.302     Do Outro Lado
+   event ptx.303     As Ilhas Ficaram Longe
+   event ptx.310     São Bento às Escuras
+   event ptx.311     A Grua Parou
+   event ptx.312     Sete Oficiais numa Sala
+   event ptx.313     O Rei Não Chegou a Vir
+   event ptx.314     A Pasta das Moradas
+   event ptx.315     Nenhuma Bandeira Branca
+   event ptx.316     A Sessão Fotográfica Acabou
+   event ptx.317     Comunicado Número Último
+   event ptx.318     O Forno Arrefeceu
+   event ptx.319     A Cabra Calou-se
+   event ptx.320     Os Tratores Voltam para Casa
+   event ptx.321     Entregar o Turno
+   event ptx.322     A Contabilidade
+   event ptx.323     O Recinto Vazio
+   event ptx.324     A Bandeira no Forro
+   event ptx.325     A Poncha da Paz
+   event ptx.326     O Lume Aceso
+   event ptx.327     La Fin de la Guerra
+   event ptx.330     O Taxista de Coimbra-B
+   event ptx.331     Cessar-Fogo para o Dérbi
+   event ptx.332     Vendeu a Mesma Ponte Três Vezes
+   event ptx.333     A Aldeia que Não Foi Avisada
+   event ptx.334     Os Passadores
+   event ptx.335     Quarenta Minutos de Antena
+   event ptx.336     A Batalha de Aljubarrota, Segunda Mão
+   event ptx.337     O Cofre do Banco de Portugal
+   event ptx.338     Natal em Vila Real
+   event ptx.339     O General Pede Boleia
+   event ptx.340     A Última Carta de Monsanto
+   event ptx.341     O Burro Atravessa a Linha
+   event ptx.350     Um Envelope de Lisboa
+   event ptx.351     Disseram que Sim
+   event ptx.352     Disseram que Não
+   event ptx.353     Uma Carta do Palácio
+   event ptx.354     Nove Países e uma Mesa
+   event ptx.356     Nova Iorque Condena
+   event ptx.357     O Mar Levava Tudo
+   event ptx.360     Cumprimentos de Lisboa
+   event ptx.361     Duas Bandeiras na Torre
+   event ptx.362     «Mañana»
+   event ptx.364     A Assinatura
+   event ptx.370     A Guerra Acabou
+   event ptx.371     Às Vinte e Cinco para as Oito
+   event ptx.372     Parte Final
+   event ptx.373     Um Rei em Lisboa
+   event ptx.374     Janelas com Bandeira
+   event ptx.375     Não Há Quem Fale
+   event ptx.376     A Cerimónia
+   event ptx.377     Sem Passa-Montanhas
+   event ptx.378     O Retrato Sobe
+   event ptx.379     Quem Ganhou?
+   event ptx.380     Uma Parada de Tratores
+   event ptx.381     Ocorrência Encerrada
+   event ptx.382     Uma Aquisição
+   event ptx.383     Desarmados
+   event ptx.384     Uma Hora a Menos
+   event ptx.385     O Último Túnel
+   event ptx.386     Trinta e Duas Casas
+   event ptx.387     La Guerra Acabou-se
+
+-- Notícias: a guerra civil e a expansão --
+   event ptx.400     Guerra Civil em Portugal  (notícia)
+   event ptx.401     Cai o Governo de Lisboa  (notícia)
+   event ptx.402     Cala-se a Cintura Industrial  (notícia)
+   event ptx.403     Generais Presos no Porto  (notícia)
+   event ptx.404     Termina a Segunda Monarquia do Norte  (notícia)
+   event ptx.405     Desmantelado o Grupo 1143  (notícia)
+   event ptx.406     Última Célula Armilar Cai na Serra da Estrela  (notícia)
+   event ptx.407     Reconquista Expulsa do Convento de Cristo  (notícia)
+   event ptx.408     FP-25 Anunciam Fim da Luta Armada, Outra Vez  (notícia)
+   event ptx.409     Rende-se a Comuna da Marinha Grande  (notícia)
+   event ptx.410     Coimbra Depõe as Armas  (notícia)
+   event ptx.411     Agricultores Levantam o Bloqueio  (notícia)
+   event ptx.412     Polícias Regressam aos Quartéis  (notícia)
+   event ptx.413     Cai o Consórcio do Guadiana  (notícia)
+   event ptx.414     Tropas Entram em Fátima  (notícia)
+   event ptx.415     Açores sob Controlo do Continente  (notícia)
+   event ptx.416     Madeira Aceita Negociar  (notícia)
+   event ptx.417     Aldeias do Barroso Cedem  (notícia)
+   event ptx.418     Miranda do Douro Volta a Ser Portuguesa  (notícia)
+   event ptx.420     República Portuguesa Vence a Guerra Civil  (notícia)
+   event ptx.421     Revolução Triunfa em Portugal  (notícia)
+   event ptx.422     Militares Tomam o Poder em Portugal  (notícia)
+   event ptx.423     Portugal Volta a Ser um Reino  (notícia)
+   event ptx.424     Extremistas Assumem o Controlo de Portugal  (notícia)
+   event ptx.425     Portugal Sem Governo  (notícia)
+   event ptx.426     Movimento Identitário Toma Lisboa  (notícia)
+   event ptx.427     Antigo Grupo Terrorista Governa Portugal  (notícia)
+   event ptx.428     Maoistas Proclamam República Popular em Portugal  (notícia)
+   event ptx.429     Portugal: Vencedores Recusam Formar Governo  (notícia)
+   event ptx.430     Agricultores Chegam ao Poder em Lisboa  (notícia)
+   event ptx.431     Polícias Assumem Governo Interino em Portugal  (notícia)
+   event ptx.432     Portugal nas Mãos do Narcotráfico  (notícia)
+   event ptx.433     Trégua Geral em Portugal  (notícia)
+   event ptx.434     Açorianos Desembarcam em Lisboa  (notícia)
+   event ptx.435     Madeira Vence a Guerra Civil Portuguesa  (notícia)
+   event ptx.436     Aldeões do Barroso Governam Portugal  (notícia)
+   event ptx.437     República de Miranda Vence em Portugal  (notícia)
+   event ptx.440     Batalha de Lisboa  (notícia)
+   event ptx.441     Cai o Porto  (notícia)
+   event ptx.442     Combates na Alta de Coimbra  (notícia)
+   event ptx.443     Guimarães Muda de Bandeira  (notícia)
+   event ptx.444     Estaleiros da Margem Sul Tomados  (notícia)
+   event ptx.445     Turistas Retidos Entre Dois Fogos no Algarve  (notícia)
+   event ptx.446     Évora Tomada Casa a Casa  (notícia)
+   event ptx.447     Arde a Refinaria de Sines  (notícia)
+   event ptx.448     Batalha por Santa Margarida  (notícia)
+   event ptx.449     Santarém Volta a Mudar de Mãos  (notícia)
+   event ptx.450     Fronteira de Vilar Formoso Cortada  (notícia)
+   event ptx.451     Desembarque nos Açores  (notícia)
+   event ptx.460     Portugal Reclama Território Espanhol  (notícia)  [árvore: Repúblicas de Coimbra, Junta Governativa do Reino]
+   event ptx.461     Navios Portugueses ao Largo de Tânger  (notícia)  [árvore: Repúblicas de Coimbra, Junta Governativa do Reino]
+   event ptx.462     Lisboa Prepara Intervenção na Guiné-Bissau  (notícia)  [árvore: República Portuguesa, Portugal Revolucionário]
+   event ptx.463     Tropas Portuguesas Rumo a Angola  (notícia)  [árvore: Junta de Salvação Nacional]
+   event ptx.464     Moçambique Acusa Lisboa de Agressão  (notícia)  [árvore: Junta de Salvação Nacional]
+   event ptx.465     Frota Portuguesa Cerca Cabo Verde  (notícia)  [árvore: Junta de Salvação Nacional, Consórcio do Guadiana]
+   event ptx.466     Portugal Exige Mudança de Regime em Malabo  (notícia)  [árvore: República Portuguesa]
+
+-- Salas de ensaio --
+   event ptx.900     Sala de Ensaio
+   event ptx.901     Sala de Ensaio: a Guerra Civil
+   event ptx.902     Sala de Ensaio: Acabar a Guerra
+   event ptx.903     Sala de Ensaio: as Árvores
+   event ptx.904     Sala de Ensaio: Os Partidos
+   event ptx.905     Sala de Ensaio: A Revolução
+   event ptx.906     Sala de Ensaio: A Junta e a Coroa
+   event ptx.907     Sala de Ensaio: Os Grandes Caminhos
+   event ptx.908     Sala de Ensaio: Os Finais
+   event ptx.909     Sala de Ensaio: as Fações
+   event ptx.910     Sala de Ensaio: as Fações
+   event ptx.911     Sala de Ensaio: Os Golpes
+   event ptx.912     Sala de Ensaio: Eleições e Golpe
+   event ptx.913     Sala de Ensaio: o Ultramar e o Segredo
+   event ptx.914     Sala de Ensaio: a Assembleia
+   event ptx.915     Sala de Ensaio: a Imprensa e a Economia
+
+-- A guerra civil: as fações levantam-se --
+   event ptx.950     (escondido) CUIDADO: dá o passo seguinte da guerra civil
+   event ptx.951     Trinta Dias
+   event ptx.952     (escondido) CUIDADO: abre fogo e começa a guerra civil
+   event ptx.953     Trinta Dias
+   event ptx.959     O País Partido
+   event ptx.960     Portugal Revolucionário Levanta-se
+   event ptx.961     Junta de Salvação Nacional Levanta-se
+   event ptx.962     Junta Governativa do Reino Levanta-se
+   event ptx.963     Grupo 1143 Levanta-se
+   event ptx.964     Forças Populares 25 de Abril Levanta-se
+   event ptx.965     Exército Popular (MRPP) Levanta-se
+   event ptx.966     Repúblicas de Coimbra Levanta-se
+   event ptx.967     Movimento Civil de Agricultores Levanta-se
+   event ptx.968     Movimento Zero Levanta-se
+   event ptx.969     Movimento Armilar Lusitano Levanta-se
+   event ptx.970     Reconquista Levanta-se
+   event ptx.971     Consórcio do Guadiana Levanta-se
+   event ptx.972     Defesa do Barroso Levanta-se
+   event ptx.973     Tierra de Miranda Levanta-se
+   event ptx.974     Açores Levanta-se
+   event ptx.975     Madeira Levanta-se
+   event ptx.976     Santuário de Fátima Levanta-se
+
+-- Eleições e campanha --
+   event ptx.980     (escondido) conta os votos da campanha (só durante uma campanha)
+   event ptx.981     Sondagem do Mês  (volta a abrir-se sozinho: à mão, fica a repetir-se em dobro)
+   event ptx.982     Noite de Vitória
+   event ptx.983     A Noite da Derrota
+   event ptx.984     A Sondagem Encomendada
+   event ptx.985     (escondido) segunda tentativa de contar os votos (só durante uma campanha)
+   event ptx.986     O Golpe Falhou
+   event ptx.1001    A Campanha Aquece
+   event ptx.1002    A Reta Final
+   event ptx.1003    Um Escândalo Rebenta
+   event ptx.1004    Um Vídeo Antigo
+   event ptx.1005    A Surpresa das Sondagens
+   event ptx.1006    O Presidente Fala ao País
+   event ptx.1007    O Debate a Dez
+   event ptx.1008    Apanhados!
+
+-- Golpes de Estado --
+   event ptx.1020    (escondido) CUIDADO: tenta o golpe de Estado (80% de sucesso)
+   event ptx.1021    A Polícia Bate à Porta
+   event ptx.1040    O Comunicado da Soeiro Pereira Gomes
+   event ptx.1041    Todo o Poder às Assembleias
+   event ptx.1042    Uma Democracia Suspensa para Ser Salva
+   event ptx.1043    A Emergência Climática
+   event ptx.1044    O Governo de Salvação Nacional
+   event ptx.1045    O Governo Sai de Lisboa
+   event ptx.1046    A Junta de Salvação Nacional
+   event ptx.1047    O Conselho de Regência
+   event ptx.1048    O Conselho de Administração
+   event ptx.1049    A Comissão Nacional de Salvação
+   event ptx.1050    Lisboa Pede Ajuda
+   event ptx.1051    Um Amigo Lá Fora
+   event ptx.1052    Um Telefone que Não Atende
+
+-- A Pátria em Perigo --
+   event ptx.1060    A Pátria em Perigo
+
+-- A Assembleia, a imprensa e a economia --
+   event ptx.1061    A Nova Assembleia
+   event ptx.1062    Aprovada na Assembleia
+   event ptx.1063    Faltam Votos
+   event ptx.1064    Chumbada na Assembleia
+   event ptx.1065    (escondido) sorteia o resultado do referendo da Regionalização
+   event ptx.1066    Moção de Censura
+   event ptx.1067    (escondido) conta os votos da moção de censura
+   event ptx.1068    O Governo Caiu
+   event ptx.1069    A Moção Foi Rejeitada
+   event ptx.1070    A Assembleia Renovou a Confiança
+   event ptx.1071    Eleições Antecipadas
+   event ptx.1072    O País Renovou a Confiança
+   event ptx.1073    A Assembleia da República
+   event ptx.1074    A Manchete de Sábado
+   event ptx.1075    A Fuga de Informação
+   event ptx.1076    O Comentário de Domingo
+   event ptx.1077    A Notícia Falsa
+   event ptx.1078    Greve na Televisão Pública
+   event ptx.1079    A Comissão de Inquérito
+   event ptx.1080    O Microfone Aberto
+   event ptx.1081    Boas Notícias
+   event ptx.1082    O Jornal Que Fecha
+   event ptx.1084    As Agências de Notação
+   event ptx.1085    (escondido) revê a notação da dívida (a janela só aparece se a nota mudar)
+   event ptx.1086    Os Juros Disparam
+   event ptx.1087    Greve Geral
+   event ptx.1088    O País Disse Sim
+   event ptx.1089    O País Disse Não
+
+-- O Ultramar e o caminho secreto --
+   event ptx.1100    Angola Volta à Bandeira
+   event ptx.1101    Moçambique Volta à Bandeira
+   event ptx.1102    Guiné Volta à Bandeira
+   event ptx.1103    Cabo Verde Volta à Bandeira
+   event ptx.1104    São Tomé e Príncipe Volta à Bandeira
+   event ptx.1105    Timor Volta à Bandeira
+   event ptx.1106    Macau Volta à Bandeira
+   event ptx.1107    Estado da Índia Volta à Bandeira
+   event ptx.1110    Do Minho a Timor  (notícia)
+   event ptx.1111    Uma Bandeira Arriada sem Tiros  [árvore: Província de Angola, Província de Moçambique]
+   event ptx.1112    Uma Província Passa a Distrito  [árvore: Província de Macau, Província de Angola]
+   event ptx.1113    Uma Região Autónoma  [árvore: Província de Macau, Estado da Índia]
+   event ptx.1120    Ressuscitou?
+   event ptx.1121    A Cadeira, Outra Vez  [árvore: O Regresso]
+   event ptx.1122    A Carta de Lisboa  [árvore: O Regresso]
+   event ptx.1123    Macau por Acordo
+   event ptx.1124    Pequim Diz Que Não
+   event ptx.1125    O Fim do Caminho Secreto  [árvore: O Regresso]
+
+OUTROS COMANDOS ÚTEIS
+   event ptx.900     os 69 super eventos, com a música (não mexe no país)
+   focus.autocomplete      os focos acabam num dia
+   pp 1000                 poder político
+   tag POR                 voltar a jogar com Portugal depois de passar para uma fação

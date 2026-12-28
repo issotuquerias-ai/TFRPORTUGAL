@@ -28,10 +28,13 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    event ptx.902           acaba a guerra e dá-te a vitória
    event ptx.903           abre qualquer árvore de focos, incluindo a de cada fação, e o Ultramar e o caminho secreto
    event ptx.900           mostra os 69 super eventos, um a um, com a música
-   event ptx.1066          uma moção de censura na Assembleia (se passar, há eleições antecipadas)
+   event ptx.914           a Assembleia: votar o Orçamento ou uma lei já, moção de censura, eleições antecipadas
+   event ptx.915           a imprensa e a economia: um caso nos jornais, a imagem, a notação, o resgate, a greve
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
+O ficheiro «Comandos de teste.txt», ao lado deste, tem um comando para cada acontecimento do mod, por temas, com os
+novos e os mudados desta versão no topo.
 
 O QUE HÁ DE NOVO NA 5.0
 - A Assembleia da República. Há uma categoria nova nas decisões, com os 230 deputados. Começa com a Assembleia eleita em
@@ -64,6 +67,9 @@ O QUE HÁ DE NOVO NA 5.0
   estilo (um hemiciclo, um painel de votação, um jornal, uma televisão...), sem fotografias.
 - Tudo isto é só para quem joga com Portugal e fica parado durante a guerra civil, depois de um golpe ou com um regime sem
   eleições.
+- Para testar: duas salas de ensaio novas (event ptx.914 e event ptx.915) e o ficheiro «Comandos de teste.txt», com um
+  comando de consola para cada um dos acontecimentos. A Regionalização da Assembleia usa o mesmo espírito «Regiões» da
+  árvore de Abril, para não haver dois.
 
 O QUE HÁ DE NOVO NA 4.9
 - Ícones totalmente novos, planos e modernos, como os símbolos dos partidos nos boletins de voto e nas redes sociais: um
@@ -255,7 +261,7 @@ O QUE HÁ DE NOVO NA 4.0
 O QUE TEM AO TODO
 - 70 árvores com 2113 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
   Com todos os ramos opcionais, uma campanha passa de 2040.
-- 69 super eventos, 576 espíritos nacionais, 251 acontecimentos e 103 líderes.
+- 69 super eventos, 576 espíritos nacionais, 253 acontecimentos e 103 líderes.
 
 TUDO ISTO É FICÇÃO. Nos super eventos, as frases assinadas por figuras históricas são citações delas, às vezes traduzidas ou
 encurtadas. As que dizem «a partir de» foram adaptadas. Nenhuma fala foi inventada para pessoas reais.

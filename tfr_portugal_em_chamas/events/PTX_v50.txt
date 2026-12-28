@@ -218,7 +218,12 @@ country_event = {
 
 	option = {
 		name = ptx.1088.o1
-		add_ideas = PTXI_ar_regioes
+		if = {
+			limit = {
+				NOT = { has_idea = PTXI_regioes }
+			}
+			add_ideas = PTXI_regioes
+		}
 		add_stability = 0.02
 		ai_chance = { base = 1 }
 	}
@@ -692,14 +697,7 @@ country_event = {
 	is_triggered_only = yes
 
 	option = {
-		if = {
-			limit = {
-				ptx_ar_ativa = yes
-				is_ai = no
-			}
-			ptx_ec_rever = yes
-		}
-		country_event = { id = ptx.1085 days = 182 }
+		ptx_ec_rever = yes
 		ai_chance = { base = 1 }
 	}
 }

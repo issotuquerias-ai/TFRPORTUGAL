@@ -6352,6 +6352,7 @@ PTX_cat_ar = {
 		available = {
 			NOT = { has_country_flag = ptx_ar_em_debate }
 			NOT = { has_country_flag = ptx_ar_antecipadas }
+			NOT = { has_idea = PTXI_regioes }
 		}
 		cost = 80
 		days_remove = 30

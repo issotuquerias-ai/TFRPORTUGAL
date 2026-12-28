@@ -26,7 +26,7 @@ ptx_v50_iniciar = {
 		ptx_im_atualizar = yes
 		ptx_ec_atualizar = yes
 		ptx_ar_governo = yes
-		country_event = { id = ptx.1085 days = 150 }
+		set_variable = { ptx_ec_meses = 1 }
 		if = {
 			limit = {
 				is_ai = no
@@ -4863,6 +4863,20 @@ ptx_v50_mes = {
 		}
 		multiply_variable = { ptx_im_imagem = 0.9 }
 		ptx_im_atualizar = yes
+		add_to_variable = { ptx_ec_meses = 1 }
+		if = {
+			limit = {
+				check_variable = { ptx_ec_meses > 5 }
+			}
+			set_variable = { ptx_ec_meses = 0 }
+			if = {
+				limit = {
+					ptx_ar_ativa = yes
+					is_ai = no
+				}
+				ptx_ec_rever = yes
+			}
+		}
 		if = {
 			limit = {
 				ptx_ar_ativa = yes
