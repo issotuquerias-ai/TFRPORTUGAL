@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.0
+# The Fire Rises: Portugal em Chamas 5.1
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 ideas = {

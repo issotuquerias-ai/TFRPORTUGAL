@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.0
+# The Fire Rises: Portugal em Chamas 5.1
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 add_namespace = ptx
@@ -6968,11 +6968,65 @@ country_event = {
 
 	option = {
 		name = ptx.915.o7
-		country_event = { id = ptx.914 }
+		random_list = {
+			10 = {
+				news_event = { id = ptx.1090 }
+			}
+			10 = {
+				news_event = { id = ptx.1091 }
+			}
+			10 = {
+				news_event = { id = ptx.1092 }
+			}
+			10 = {
+				news_event = { id = ptx.1093 }
+			}
+			10 = {
+				news_event = { id = ptx.1094 }
+			}
+			10 = {
+				news_event = { id = ptx.1095 }
+			}
+			10 = {
+				news_event = { id = ptx.1096 }
+			}
+			10 = {
+				news_event = { id = ptx.1097 }
+			}
+			10 = {
+				news_event = { id = ptx.1098 }
+			}
+			10 = {
+				news_event = { id = ptx.1099 }
+			}
+			10 = {
+				news_event = { id = ptx.1083 }
+			}
+			10 = {
+				news_event = { id = ptx.1009 }
+			}
+			10 = {
+				news_event = { id = ptx.1010 }
+			}
+			10 = {
+				news_event = { id = ptx.1011 }
+			}
+			10 = {
+				news_event = { id = ptx.1012 }
+			}
+			10 = {
+				news_event = { id = ptx.1013 }
+			}
+		}
 	}
 
 	option = {
 		name = ptx.915.o8
+		country_event = { id = ptx.914 }
+	}
+
+	option = {
+		name = ptx.915.o9
 		country_event = { id = ptx.903 }
 	}
 }

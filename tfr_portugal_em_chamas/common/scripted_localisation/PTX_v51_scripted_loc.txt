@@ -1,0 +1,125 @@
+# The Fire Rises: Portugal em Chamas 5.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+defined_text = {
+	name = PTX_NotVencedor
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_ad }
+		}
+		localization_key = PTX_NotVencedor_ad
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_ps }
+		}
+		localization_key = PTX_NotVencedor_ps
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_chega }
+		}
+		localization_key = PTX_NotVencedor_chega
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_il }
+		}
+		localization_key = PTX_NotVencedor_il
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_be }
+		}
+		localization_key = PTX_NotVencedor_be
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_pcp }
+		}
+		localization_key = PTX_NotVencedor_pcp
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_livre }
+		}
+		localization_key = PTX_NotVencedor_livre
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_pan }
+		}
+		localization_key = PTX_NotVencedor_pan
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_jpp }
+		}
+		localization_key = PTX_NotVencedor_jpp
+	}
+	text = {
+		localization_key = PTX_NotVencedor_ps
+	}
+}
+
+defined_text = {
+	name = PTX_NotVencedorT
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_ad }
+		}
+		localization_key = PTX_NotVencedorT_ad
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_ps }
+		}
+		localization_key = PTX_NotVencedorT_ps
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_chega }
+		}
+		localization_key = PTX_NotVencedorT_chega
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_il }
+		}
+		localization_key = PTX_NotVencedorT_il
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_be }
+		}
+		localization_key = PTX_NotVencedorT_be
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_pcp }
+		}
+		localization_key = PTX_NotVencedorT_pcp
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_livre }
+		}
+		localization_key = PTX_NotVencedorT_livre
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_pan }
+		}
+		localization_key = PTX_NotVencedorT_pan
+	}
+	text = {
+		trigger = {
+			POR = { has_country_flag = ptx_ar_1_jpp }
+		}
+		localization_key = PTX_NotVencedorT_jpp
+	}
+	text = {
+		localization_key = PTX_NotVencedorT_ps
+	}
+}
+

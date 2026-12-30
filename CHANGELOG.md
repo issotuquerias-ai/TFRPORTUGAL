@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 5.1 — O ecrã de escolha e as notícias
+*30 dez 2026*
+
+- O ecrã de escolha de Portugal passa a ser como o da Rússia: seis bandeiras de países que se podem jogar com árvores de focos (Portugal e cinco das dezoito fações da guerra civil), três temas do mod («Vota!», «Arde» e o Quinto Império) e uma «Brief History» nova.
+- Notícias de Portugal no jornal, para o mundo inteiro: as eleições com os deputados de cada partido, a queda do Governo, o Orçamento chumbado, o resgate, a greve geral, o referendo e a dívida no «lixo».
+- De vez em quando, notícias do dia a dia: os incêndios no verão, a Web Summit em novembro, uma final europeia em maio, o turismo, as casas em Lisboa, a seca, um prémio literário e mais um estudo para o novo aeroporto. Cada uma no máximo uma vez por ano.
+- Para testar: event ptx.915 tem uma notícia de Portugal ao acaso, e o «Comandos de teste.txt» lista os 368 acontecimentos.
+
 ## 5.0 — A Assembleia, a imprensa e a economia
 *26 dez 2026*
 

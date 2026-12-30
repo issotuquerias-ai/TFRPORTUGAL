@@ -1,0 +1,30 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_PTX_path_por"
+		texturefile = "gfx/menu_setup_image/PTX/por.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTX_path_rev"
+		texturefile = "gfx/menu_setup_image/PTX/rev.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTX_path_jun"
+		texturefile = "gfx/menu_setup_image/PTX/jun.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTX_path_cor"
+		texturefile = "gfx/menu_setup_image/PTX/cor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTX_path_aco"
+		texturefile = "gfx/menu_setup_image/PTX/aco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PTX_path_bar"
+		texturefile = "gfx/menu_setup_image/PTX/bar.png"
+	}
+	spriteType = {
+		name = "GFX_ptx_noticia_incendio"
+		texturefile = "gfx/event_pictures/PTX/v51/incendio.png"
+	}
+}

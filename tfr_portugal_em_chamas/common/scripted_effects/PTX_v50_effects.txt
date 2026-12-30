@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.0
+# The Fire Rises: Portugal em Chamas 5.1
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # ---------------- 5.0: A ASSEMBLEIA DA REPUBLICA, A IMPRENSA E A ECONOMIA
@@ -944,6 +944,15 @@ ptx_ar_eleger = {
 			add_to_temp_variable = { ptx_ar_t = ptx_ar_jpp }
 			set_temp_variable = { ptx_ar_d = 230 }
 			subtract_from_temp_variable = { ptx_ar_d = ptx_ar_t }
+			clr_country_flag = ptx_ar_1_ad
+			clr_country_flag = ptx_ar_1_ps
+			clr_country_flag = ptx_ar_1_chega
+			clr_country_flag = ptx_ar_1_il
+			clr_country_flag = ptx_ar_1_be
+			clr_country_flag = ptx_ar_1_pcp
+			clr_country_flag = ptx_ar_1_livre
+			clr_country_flag = ptx_ar_1_pan
+			clr_country_flag = ptx_ar_1_jpp
 			if = {
 				limit = {
 					check_variable = { ptx_v_ad > ptx_v_ps }
@@ -956,6 +965,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_ad > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_ad = ptx_ar_d }
+				set_country_flag = ptx_ar_1_ad
 			}
 			else_if = {
 				limit = {
@@ -969,6 +979,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_ps > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_ps = ptx_ar_d }
+				set_country_flag = ptx_ar_1_ps
 			}
 			else_if = {
 				limit = {
@@ -982,6 +993,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_chega > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_chega = ptx_ar_d }
+				set_country_flag = ptx_ar_1_chega
 			}
 			else_if = {
 				limit = {
@@ -995,6 +1007,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_il > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_il = ptx_ar_d }
+				set_country_flag = ptx_ar_1_il
 			}
 			else_if = {
 				limit = {
@@ -1008,6 +1021,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_be > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_be = ptx_ar_d }
+				set_country_flag = ptx_ar_1_be
 			}
 			else_if = {
 				limit = {
@@ -1021,6 +1035,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_pcp > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_pcp = ptx_ar_d }
+				set_country_flag = ptx_ar_1_pcp
 			}
 			else_if = {
 				limit = {
@@ -1034,6 +1049,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_livre > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_livre = ptx_ar_d }
+				set_country_flag = ptx_ar_1_livre
 			}
 			else_if = {
 				limit = {
@@ -1047,6 +1063,7 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_pan > ptx_v_jpp }
 				}
 				add_to_variable = { ptx_ar_pan = ptx_ar_d }
+				set_country_flag = ptx_ar_1_pan
 			}
 			else_if = {
 				limit = {
@@ -1060,9 +1077,11 @@ ptx_ar_eleger = {
 					check_variable = { ptx_v_jpp > ptx_v_pan }
 				}
 				add_to_variable = { ptx_ar_jpp = ptx_ar_d }
+				set_country_flag = ptx_ar_1_jpp
 			}
 			else = {
 				add_to_variable = { ptx_ar_ad = ptx_ar_d }
+				set_country_flag = ptx_ar_1_ad
 			}
 		}
 		set_country_flag = ptx_ar_eleito
@@ -1078,6 +1097,12 @@ ptx_ar_eleger = {
 				is_ai = no
 			}
 			country_event = { id = ptx.1061 days = 2 }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = ptx_guerra_portuguesa }
+			}
+			news_event = { id = ptx.1090 hours = 54 }
 		}
 	}
 }
@@ -4721,6 +4746,12 @@ ptx_ec_rever = {
 		}
 		add_to_variable = { ptx_ec_rating = -1 }
 		set_country_flag = ptx_ec_desceu
+		if = {
+			limit = {
+				check_variable = { ptx_ec_rating = 5 }
+			}
+			news_event = { id = ptx.1097 hours = 12 }
+		}
 	}
 	else_if = {
 		limit = {

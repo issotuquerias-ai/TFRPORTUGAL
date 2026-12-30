@@ -1,0 +1,109 @@
+# The Fire Rises: Portugal em Chamas 5.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+# ---------------- 5.1: noticias de Portugal no jornal
+ptx_v51_mes = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = ptx_guerra_portuguesa }
+			NOT = { has_country_flag = ptx_fac }
+		}
+		if = {
+			limit = {
+				ptx_not_verao = yes
+				NOT = { has_country_flag = ptx_not_fogo }
+			}
+			random_list = {
+				35 = {
+					set_country_flag = { flag = ptx_not_fogo days = 200 value = 1 }
+					news_event = { id = ptx.1098 hours = 6 }
+				}
+				65 = { }
+			}
+		}
+		if = {
+			limit = {
+				ptx_not_novembro = yes
+				NOT = { has_country_flag = ptx_not_websummit }
+			}
+			random_list = {
+				60 = {
+					set_country_flag = { flag = ptx_not_websummit days = 200 value = 1 }
+					news_event = { id = ptx.1083 hours = 6 }
+				}
+				40 = { }
+			}
+		}
+		if = {
+			limit = {
+				ptx_not_maio = yes
+				NOT = { has_country_flag = ptx_not_futebol }
+			}
+			random_list = {
+				20 = {
+					set_country_flag = { flag = ptx_not_futebol days = 200 value = 1 }
+					news_event = { id = ptx.1013 hours = 6 }
+				}
+				80 = { }
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ptx_not_cd }
+			}
+			random_list = {
+				6 = {
+					set_country_flag = { flag = ptx_not_cd days = 120 value = 1 }
+					random_list = {
+						10 = {
+							modifier = {
+								factor = 0
+								has_country_flag = ptx_not_turismo
+							}
+							set_country_flag = { flag = ptx_not_turismo days = 365 value = 1 }
+							news_event = { id = ptx.1099 hours = 6 }
+						}
+						10 = {
+							modifier = {
+								factor = 0
+								has_country_flag = ptx_not_casas
+							}
+							set_country_flag = { flag = ptx_not_casas days = 365 value = 1 }
+							news_event = { id = ptx.1009 hours = 6 }
+						}
+						6 = {
+							modifier = {
+								factor = 0
+								has_country_flag = ptx_not_seca
+							}
+							modifier = {
+								factor = 0
+								NOT = { ptx_not_seca_meses = yes }
+							}
+							set_country_flag = { flag = ptx_not_seca days = 365 value = 1 }
+							news_event = { id = ptx.1010 hours = 6 }
+						}
+						4 = {
+							modifier = {
+								factor = 0
+								has_country_flag = ptx_not_premio
+							}
+							set_country_flag = { flag = ptx_not_premio days = 365 value = 1 }
+							news_event = { id = ptx.1011 hours = 6 }
+						}
+						8 = {
+							modifier = {
+								factor = 0
+								has_country_flag = ptx_not_aeroporto
+							}
+							set_country_flag = { flag = ptx_not_aeroporto days = 365 value = 1 }
+							news_event = { id = ptx.1012 hours = 6 }
+						}
+					}
+				}
+				94 = { }
+			}
+		}
+	}
+}
+

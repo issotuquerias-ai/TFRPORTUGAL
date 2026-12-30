@@ -1,4 +1,4 @@
-﻿PORTUGAL EM CHAMAS 5.0 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
+﻿PORTUGAL EM CHAMAS 5.1 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
 ==================================================================
 
 Abre a consola (a tecla à esquerda do 1) e escreve um comando de cada vez, por exemplo:  event ptx.914
@@ -14,45 +14,36 @@ SALAS DE ENSAIO (atalhos com escolhas)
    event ptx.912     eleições e golpe: contar os votos, reta final, conspiração
    event ptx.913     o Ultramar e o caminho secreto
    event ptx.914     a Assembleia: votar já, censura, eleições antecipadas, referendo
-   event ptx.915     a imprensa e a economia: casos, imagem, notação, resgate, greve
+   event ptx.915     a imprensa e a economia: casos, imagem, notação, resgate, greve, uma notícia no jornal
 
-NOVOS NA 5.0 (em relação à 4.9)
-   event ptx.914     Sala de Ensaio: a Assembleia
+NOVOS NA 5.1 (em relação à 5.0)
+   event ptx.1009    Casas em Lisboa Mais Caras do que Nunca  (notícia)
+   event ptx.1010    Seca no Alentejo  (notícia)
+   event ptx.1011    Escritora Portuguesa Vence Prémio Internacional  (notícia)
+   event ptx.1012    Novo Aeroporto de Lisboa: Mais um Estudo  (notícia)
+   event ptx.1013    Clube Português na Final Europeia  (notícia)
+   event ptx.1083    A Web Summit Volta a Lisboa  (notícia)
+   event ptx.1090    Portugal Vota: … à Frente  (notícia)
+   event ptx.1091    Cai o Governo em Lisboa  (notícia)
+   event ptx.1092    Portugal Sem Orçamento  (notícia)
+   event ptx.1093    Portugal Pede Ajuda Externa  (notícia)
+   event ptx.1094    Greve Geral em Portugal  (notícia)
+   event ptx.1095    Portugal Diz Sim às Regiões  (notícia)
+   event ptx.1096    Portugueses Recusam a Regionalização  (notícia)
+   event ptx.1097    Dívida Portuguesa Volta ao «Lixo»  (notícia)
+   event ptx.1098    Incêndios Devastam o Interior de Portugal  (notícia)
+   event ptx.1099    Recorde de Turistas em Portugal  (notícia)
+
+MUDADOS NA 5.1
    event ptx.915     Sala de Ensaio: a Imprensa e a Economia
-   event ptx.1061    A Nova Assembleia
-   event ptx.1062    Aprovada na Assembleia
-   event ptx.1063    Faltam Votos
    event ptx.1064    Chumbada na Assembleia
-   event ptx.1065    (escondido) sorteia o resultado do referendo da Regionalização
-   event ptx.1066    Moção de Censura
-   event ptx.1067    (escondido) conta os votos da moção de censura
    event ptx.1068    O Governo Caiu
-   event ptx.1069    A Moção Foi Rejeitada
-   event ptx.1070    A Assembleia Renovou a Confiança
-   event ptx.1071    Eleições Antecipadas
-   event ptx.1072    O País Renovou a Confiança
-   event ptx.1073    A Assembleia da República
-   event ptx.1074    A Manchete de Sábado
-   event ptx.1075    A Fuga de Informação
-   event ptx.1076    O Comentário de Domingo
-   event ptx.1077    A Notícia Falsa
-   event ptx.1078    Greve na Televisão Pública
-   event ptx.1079    A Comissão de Inquérito
-   event ptx.1080    O Microfone Aberto
-   event ptx.1081    Boas Notícias
-   event ptx.1082    O Jornal Que Fecha
-   event ptx.1084    As Agências de Notação
-   event ptx.1085    (escondido) revê a notação da dívida (a janela só aparece se a nota mudar)
    event ptx.1086    Os Juros Disparam
    event ptx.1087    Greve Geral
    event ptx.1088    O País Disse Sim
    event ptx.1089    O País Disse Não
 
-MUDADOS NA 5.0
-   event ptx.903     Sala de Ensaio: as Árvores
-   event ptx.980     (escondido) conta os votos da campanha (só durante uma campanha)
-
-TODOS OS ACONTECIMENTOS (352)
+TODOS OS ACONTECIMENTOS (368)
 
 -- O início e a crise --
    event ptx.1       À Beira-Mar Plantado
@@ -363,6 +354,24 @@ TODOS OS ACONTECIMENTOS (352)
    event ptx.1006    O Presidente Fala ao País
    event ptx.1007    O Debate a Dez
    event ptx.1008    Apanhados!
+
+-- Notícias de Portugal no jornal --
+   event ptx.1009    Casas em Lisboa Mais Caras do que Nunca  (notícia)
+   event ptx.1010    Seca no Alentejo  (notícia)
+   event ptx.1011    Escritora Portuguesa Vence Prémio Internacional  (notícia)
+   event ptx.1012    Novo Aeroporto de Lisboa: Mais um Estudo  (notícia)
+   event ptx.1013    Clube Português na Final Europeia  (notícia)
+   event ptx.1083    A Web Summit Volta a Lisboa  (notícia)
+   event ptx.1090    Portugal Vota: … à Frente  (notícia)
+   event ptx.1091    Cai o Governo em Lisboa  (notícia)
+   event ptx.1092    Portugal Sem Orçamento  (notícia)
+   event ptx.1093    Portugal Pede Ajuda Externa  (notícia)
+   event ptx.1094    Greve Geral em Portugal  (notícia)
+   event ptx.1095    Portugal Diz Sim às Regiões  (notícia)
+   event ptx.1096    Portugueses Recusam a Regionalização  (notícia)
+   event ptx.1097    Dívida Portuguesa Volta ao «Lixo»  (notícia)
+   event ptx.1098    Incêndios Devastam o Interior de Portugal  (notícia)
+   event ptx.1099    Recorde de Turistas em Portugal  (notícia)
 
 -- Golpes de Estado --
    event ptx.1020    (escondido) CUIDADO: tenta o golpe de Estado (80% de sucesso)

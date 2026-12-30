@@ -1,0 +1,10 @@
+# The Fire Rises: Portugal em Chamas 5.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_monthly_POR = {
+		effect = {
+			ptx_v51_mes = yes
+		}
+	}
+}

@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.0
+# The Fire Rises: Portugal em Chamas 5.1
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 add_namespace = ptx
@@ -147,7 +147,7 @@ country_event = {
 			remove_ideas = PTXI_ar_duodecimos
 		}
 		add_timed_idea = { idea = PTXI_ar_duodecimos days = 180 }
-		hidden_effect = { ptx_ar_limpar = yes }
+		hidden_effect = { ptx_ar_limpar = yes news_event = { id = ptx.1092 hours = 6 } }
 		ai_chance = { base = 1 }
 	}
 
@@ -172,6 +172,7 @@ country_event = {
 			remove_ideas = PTXI_ar_duodecimos
 		}
 		add_timed_idea = { idea = PTXI_ar_duodecimos days = 180 }
+		hidden_effect = { news_event = { id = ptx.1092 hours = 6 } }
 		ptx_ar_antecipadas = yes
 		ai_chance = { base = 1 }
 	}
@@ -216,6 +217,12 @@ country_event = {
 
 	is_triggered_only = yes
 
+	immediate = {
+		hidden_effect = {
+			news_event = { id = ptx.1095 hours = 6 }
+		}
+	}
+
 	option = {
 		name = ptx.1088.o1
 		if = {
@@ -236,6 +243,12 @@ country_event = {
 	picture = GFX_ptx_v50_urna
 
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			news_event = { id = ptx.1096 hours = 6 }
+		}
+	}
 
 	option = {
 		name = ptx.1089.o1
@@ -301,6 +314,7 @@ country_event = {
 			ptx_im_limites = yes
 		}
 		ptx_ar_antecipadas = yes
+		hidden_effect = { news_event = { id = ptx.1091 hours = 6 } }
 		ai_chance = { base = 1 }
 	}
 }
@@ -739,6 +753,7 @@ country_event = {
 			add_to_variable = { ptx_im_imagem = -10 }
 			ptx_im_limites = yes
 		}
+		hidden_effect = { news_event = { id = ptx.1093 hours = 6 } }
 		ai_chance = { base = 1 }
 	}
 
@@ -762,6 +777,12 @@ country_event = {
 	picture = GFX_ptx_v50_greve
 
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			news_event = { id = ptx.1094 hours = 6 }
+		}
+	}
 
 	option = {
 		name = ptx.1087.o1

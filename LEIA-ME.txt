@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 5.0
+Versão 5.1
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -29,12 +29,25 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    event ptx.903           abre qualquer árvore de focos, incluindo a de cada fação, e o Ultramar e o caminho secreto
    event ptx.900           mostra os 69 super eventos, um a um, com a música
    event ptx.914           a Assembleia: votar o Orçamento ou uma lei já, moção de censura, eleições antecipadas
-   event ptx.915           a imprensa e a economia: um caso nos jornais, a imagem, a notação, o resgate, a greve
+   event ptx.915           a imprensa e a economia: um caso nos jornais, a imagem, a notação, o resgate, a greve,
+                           e uma notícia de Portugal no jornal, ao acaso
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
 O ficheiro «Comandos de teste.txt», ao lado deste, tem um comando para cada acontecimento do mod, por temas, com os
 novos e os mudados desta versão no topo.
+
+O QUE HÁ DE NOVO NA 5.1
+- O ecrã de escolha do país, como o da Rússia. Na caixa ao lado do nome aparecem as bandeiras de seis países que se podem
+  jogar com árvores de focos: Portugal e cinco das dezoito fações da guerra civil (Portugal Revolucionário, a Junta de
+  Salvação Nacional, a Junta Governativa do Reino, os Açores e a Defesa do Barroso). Por baixo, três temas do mod («Vota!»,
+  «Arde» e o Quinto Império) e, ao lado, um resumo novo na «Brief History».
+- Notícias de Portugal no jornal, para o mundo inteiro, como o The Fire Rises faz com os outros países. Umas vêm do que
+  acontece no jogo: as eleições (com os deputados de cada partido), a queda do Governo, o Orçamento chumbado, o pedido de
+  resgate, a greve geral, o referendo da regionalização e a dívida no «lixo». Outras aparecem de vez em quando: os incêndios
+  no verão, a Web Summit em novembro, uma final europeia em maio, o turismo, as casas em Lisboa, a seca no Alentejo, um prémio
+  literário e mais um estudo para o novo aeroporto. Cada uma sai no máximo uma vez por ano, e as do dia a dia espaçadas de
+  pelo menos quatro meses. Saem também quando jogas com outro país.
 
 O QUE HÁ DE NOVO NA 5.0
 - A Assembleia da República. Há uma categoria nova nas decisões, com os 230 deputados. Começa com a Assembleia eleita em

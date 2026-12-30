@@ -1,0 +1,85 @@
+# The Fire Rises: Portugal em Chamas 5.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ideas = {
+	country = {
+		PTX_path_por = {
+			picture = GFX_idea_PTX_path_por
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+		PTX_path_rev = {
+			picture = GFX_idea_PTX_path_rev
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+		PTX_path_jun = {
+			picture = GFX_idea_PTX_path_jun
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+		PTX_path_cor = {
+			picture = GFX_idea_PTX_path_cor
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+		PTX_path_aco = {
+			picture = GFX_idea_PTX_path_aco
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+		PTX_path_bar = {
+			picture = GFX_idea_PTX_path_bar
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+			}
+		}
+
+	}
+}
