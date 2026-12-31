@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -48,7 +48,7 @@ focus_tree = {
 	focus = {
 		id = PTX_estado_emergencia
 		icon = GFX_focus_PTX_estado_emergencia
-		x = 12
+		x = 14
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_portugal_2020 }
@@ -67,7 +67,7 @@ focus_tree = {
 	focus = {
 		id = PTX_salvar_economia
 		icon = GFX_focus_PTX_salvar_economia
-		x = 20
+		x = 18
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_portugal_2020 }
@@ -87,7 +87,7 @@ focus_tree = {
 	focus = {
 		id = PTX_reforcar_sns
 		icon = GFX_focus_PTX_reforcar_sns
-		x = 10
+		x = 13
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_estado_emergencia }
@@ -105,7 +105,7 @@ focus_tree = {
 	focus = {
 		id = PTX_escola_em_casa
 		icon = GFX_focus_PTX_escola_em_casa
-		x = 14
+		x = 15
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_estado_emergencia }
@@ -123,7 +123,7 @@ focus_tree = {
 	focus = {
 		id = PTX_lay_off
 		icon = GFX_focus_PTX_lay_off
-		x = 20
+		x = 17
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_salvar_economia }
@@ -141,7 +141,7 @@ focus_tree = {
 	focus = {
 		id = PTX_turismo_zero
 		icon = GFX_focus_PTX_turismo_zero
-		x = 24
+		x = 19
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_salvar_economia }
@@ -160,7 +160,7 @@ focus_tree = {
 	focus = {
 		id = PTX_vacina
 		icon = GFX_focus_PTX_vacina
-		x = 10
+		x = 9
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_reforcar_sns }
@@ -178,7 +178,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fatura_pandemia
 		icon = GFX_focus_PTX_fatura_pandemia
-		x = 16
+		x = 17
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_escola_em_casa focus = PTX_lay_off focus = PTX_reforcar_sns }
@@ -195,7 +195,7 @@ focus_tree = {
 	focus = {
 		id = PTX_presidencia_ue
 		icon = GFX_focus_PTX_presidencia_ue
-		x = 6
+		x = 9
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_vacina }
@@ -212,7 +212,7 @@ focus_tree = {
 	focus = {
 		id = PTX_crise_casas
 		icon = GFX_focus_PTX_crise_casas
-		x = 9
+		x = 11
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -238,7 +238,7 @@ focus_tree = {
 	focus = {
 		id = PTX_professores
 		icon = GFX_focus_PTX_professores
-		x = 12
+		x = 13
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -283,7 +283,7 @@ focus_tree = {
 	focus = {
 		id = PTX_tap_salvar
 		icon = GFX_focus_PTX_tap_salvar
-		x = 18
+		x = 17
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -303,7 +303,7 @@ focus_tree = {
 	focus = {
 		id = PTX_tap_vender
 		icon = GFX_focus_PTX_tap_vender
-		x = 21
+		x = 19
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -324,7 +324,7 @@ focus_tree = {
 	focus = {
 		id = PTX_verao_em_chamas
 		icon = GFX_focus_PTX_verao_em_chamas
-		x = 25
+		x = 21
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -341,7 +341,7 @@ focus_tree = {
 	focus = {
 		id = PTX_porta_giratoria
 		icon = GFX_focus_PTX_porta_giratoria
-		x = 28
+		x = 23
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fatura_pandemia }
@@ -357,7 +357,7 @@ focus_tree = {
 	focus = {
 		id = PTX_imigracao
 		icon = GFX_focus_PTX_imigracao
-		x = 7
+		x = 11
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_crise_casas }
@@ -373,7 +373,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jmj
 		icon = GFX_focus_PTX_jmj
-		x = 12
+		x = 14
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_professores focus = PTX_pais_esquecido }
@@ -409,7 +409,7 @@ focus_tree = {
 	focus = {
 		id = PTX_aeroporto
 		icon = GFX_focus_PTX_aeroporto
-		x = 19
+		x = 18
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_tap_salvar focus = PTX_tap_vender }
@@ -428,7 +428,7 @@ focus_tree = {
 	focus = {
 		id = PTX_bombeiros
 		icon = GFX_focus_PTX_bombeiros
-		x = 24
+		x = 21
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_verao_em_chamas }
@@ -447,7 +447,7 @@ focus_tree = {
 	focus = {
 		id = PTX_quarteis_inquietos
 		icon = GFX_focus_PTX_quarteis_inquietos
-		x = 28
+		x = 23
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_porta_giratoria }
@@ -463,7 +463,7 @@ focus_tree = {
 	focus = {
 		id = PTX_orcamento
 		icon = GFX_focus_PTX_orcamento
-		x = 14
+		x = 11
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_imigracao focus = PTX_jmj focus = PTX_rua_treme focus = PTX_aeroporto }
@@ -483,7 +483,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mundial_candidatura
 		icon = GFX_focus_PTX_mundial_candidatura
-		x = 19
+		x = 17
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_aeroporto focus = PTX_jmj }
@@ -501,7 +501,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mocao_censura
 		icon = GFX_focus_PTX_mocao_censura
-		x = 24
+		x = 21
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_rua_treme }
@@ -521,7 +521,7 @@ focus_tree = {
 	focus = {
 		id = PTX_hemiciclo
 		icon = GFX_focus_PTX_hemiciclo
-		x = 14
+		x = 11
 		y = 7
 		cost = 5
 		prerequisite = { focus = PTX_orcamento }
@@ -616,7 +616,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_ps
 		icon = GFX_focus_PTX_p_ps
-		x = 11
+		x = 10
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -635,7 +635,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_jpp
 		icon = GFX_focus_PTX_p_jpp
-		x = 14
+		x = 12
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -655,7 +655,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_psd
 		icon = GFX_focus_PTX_p_psd
-		x = 17
+		x = 14
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -674,7 +674,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_cds
 		icon = GFX_focus_PTX_p_cds
-		x = 19
+		x = 16
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -693,7 +693,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_il
 		icon = GFX_focus_PTX_p_il
-		x = 21
+		x = 18
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -712,7 +712,7 @@ focus_tree = {
 	focus = {
 		id = PTX_p_chega
 		icon = GFX_focus_PTX_p_chega
-		x = 23
+		x = 20
 		y = 8
 		cost = 3
 		prerequisite = { focus = PTX_hemiciclo }
@@ -731,7 +731,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eleicoes
 		icon = GFX_focus_PTX_eleicoes
-		x = 14
+		x = 12
 		y = 9
 		cost = 5
 		prerequisite = { focus = PTX_p_pcp focus = PTX_p_be focus = PTX_p_livre focus = PTX_p_pan focus = PTX_p_ps focus = PTX_p_jpp focus = PTX_p_psd focus = PTX_p_cds focus = PTX_p_il focus = PTX_p_chega }
@@ -751,7 +751,7 @@ focus_tree = {
 	focus = {
 		id = PTX_queda_governo
 		icon = GFX_focus_PTX_queda_governo
-		x = 28
+		x = 22
 		y = 8
 		cost = 7
 		prerequisite = { focus = PTX_mocao_censura }
@@ -772,7 +772,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_pcp
 		icon = GFX_focus_PTX_d_gov_pcp
-		x = 2
+		x = 3
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }
@@ -802,7 +802,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_esquerda
 		icon = GFX_focus_PTX_d_gov_esquerda
-		x = 6
+		x = 7
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }
@@ -862,7 +862,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_bloco
 		icon = GFX_focus_PTX_d_gov_bloco
-		x = 14
+		x = 13
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }
@@ -892,7 +892,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_ad
 		icon = GFX_focus_PTX_d_gov_ad
-		x = 18
+		x = 15
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }
@@ -922,7 +922,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_il
 		icon = GFX_focus_PTX_d_gov_il
-		x = 21
+		x = 17
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }
@@ -952,7 +952,7 @@ focus_tree = {
 	focus = {
 		id = PTX_d_gov_chega
 		icon = GFX_focus_PTX_d_gov_chega
-		x = 23
+		x = 19
 		y = 10
 		cost = 7
 		prerequisite = { focus = PTX_eleicoes }

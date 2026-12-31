@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_raiz
 		icon = GFX_focus_PTX_glivre_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_sorteio
 		icon = GFX_focus_PTX_glivre_sorteio
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_glivre_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_estado_emerg
 		icon = GFX_focus_PTX_glivre_estado_emerg
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_sorteio }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_tribunal
 		icon = GFX_focus_PTX_glivre_tribunal
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_sorteio }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_transparencia
 		icon = GFX_focus_PTX_glivre_transparencia
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_glivre_estado_emerg focus = PTX_glivre_tribunal }
@@ -251,7 +251,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_constituicao
 		icon = GFX_focus_PTX_glivre_constituicao
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_glivre_transparencia }
@@ -269,7 +269,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_bruxelas
 		icon = GFX_focus_PTX_glivre_bruxelas
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_glivre_raiz }
@@ -285,7 +285,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_paris
 		icon = GFX_focus_PTX_glivre_paris
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_bruxelas }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_artigo7
 		icon = GFX_focus_PTX_glivre_artigo7
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_bruxelas }
@@ -327,7 +327,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_erasmus
 		icon = GFX_focus_PTX_glivre_erasmus
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_glivre_paris focus = PTX_glivre_artigo7 }
@@ -346,7 +346,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_euro
 		icon = GFX_focus_PTX_glivre_euro
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_glivre_erasmus }
@@ -364,7 +364,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_quatro_dias
 		icon = GFX_focus_PTX_glivre_quatro_dias
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_glivre_raiz }
@@ -382,7 +382,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_rendimento
 		icon = GFX_focus_PTX_glivre_rendimento
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_quatro_dias }
@@ -402,7 +402,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_ferrovia
 		icon = GFX_focus_PTX_glivre_ferrovia
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_quatro_dias }
@@ -458,7 +458,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_sul
 		icon = GFX_focus_PTX_glivre_sul
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_glivre_raiz }
@@ -517,7 +517,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_resgate
 		icon = GFX_focus_PTX_glivre_resgate
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_sul }
@@ -535,7 +535,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_federal
 		icon = GFX_focus_PTX_glivre_federal
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_glivre_sul }
@@ -552,7 +552,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_cimeira
 		icon = GFX_focus_PTX_glivre_cimeira
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_glivre_resgate focus = PTX_glivre_federal }
@@ -568,7 +568,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_exercito
 		icon = GFX_focus_PTX_glivre_exercito
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_glivre_cimeira }
@@ -585,7 +585,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_regresso
 		icon = GFX_focus_PTX_glivre_regresso
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_glivre_cimeira }
@@ -602,7 +602,7 @@ focus_tree = {
 	focus = {
 		id = PTX_glivre_fim
 		icon = GFX_focus_PTX_glivre_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_glivre_constituicao }

@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_raiz
 		icon = GFX_focus_PTX_fi_raiz
-		x = 10
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_hora
 		icon = GFX_focus_PTX_fi_hora
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fi_raiz }
@@ -198,7 +198,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_constituicao
 		icon = GFX_focus_PTX_fi_constituicao
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fi_raiz }
@@ -216,7 +216,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_ave
 		icon = GFX_focus_PTX_fi_ave
-		x = 13
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fi_raiz }
@@ -235,7 +235,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_liga
 		icon = GFX_focus_PTX_fi_liga
-		x = 18
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fi_raiz }
@@ -253,7 +253,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_agua
 		icon = GFX_focus_PTX_fi_agua
-		x = 5
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fi_hora focus = PTX_fi_constituicao }
@@ -271,7 +271,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_energia
 		icon = GFX_focus_PTX_fi_energia
-		x = 11
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fi_constituicao focus = PTX_fi_ave }
@@ -290,7 +290,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_forcas
 		icon = GFX_focus_PTX_fi_forcas
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fi_ave focus = PTX_fi_liga }
@@ -309,7 +309,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_america
 		icon = GFX_focus_PTX_fi_america
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fi_agua focus = PTX_fi_energia focus = PTX_fi_forcas }
@@ -328,7 +328,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_rei_republica
 		icon = GFX_focus_PTX_fi_rei_republica
-		x = 6
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fi_america }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_europa
 		icon = GFX_focus_PTX_fi_europa
-		x = 14
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fi_america }
@@ -362,7 +362,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fi_fim
 		icon = GFX_focus_PTX_fi_fim
-		x = 10
+		x = 5
 		y = 5
 		cost = 10
 		prerequisite = { focus = PTX_fi_rei_republica }

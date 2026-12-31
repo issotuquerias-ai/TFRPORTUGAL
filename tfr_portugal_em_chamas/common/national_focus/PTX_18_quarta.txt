@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_raiz
 		icon = GFX_focus_PTX_qr_raiz
-		x = 12
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -182,7 +182,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_constituinte
 		icon = GFX_focus_PTX_qr_constituinte
-		x = 4
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_qr_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_presidente_governa
 		icon = GFX_focus_PTX_qr_presidente_governa
-		x = 9
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_qr_raiz }
@@ -216,7 +216,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_senado
 		icon = GFX_focus_PTX_qr_senado
-		x = 15
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_qr_raiz }
@@ -240,7 +240,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_uninominais
 		icon = GFX_focus_PTX_qr_uninominais
-		x = 21
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_qr_raiz }
@@ -258,7 +258,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_sidonio
 		icon = GFX_focus_PTX_qr_sidonio
-		x = 6
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_qr_constituinte focus = PTX_qr_presidente_governa }
@@ -278,7 +278,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_dois_mandatos
 		icon = GFX_focus_PTX_qr_dois_mandatos
-		x = 11
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_qr_presidente_governa focus = PTX_qr_senado }
@@ -296,7 +296,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_policia_unica
 		icon = GFX_focus_PTX_qr_policia_unica
-		x = 17
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_qr_senado focus = PTX_qr_uninominais }
@@ -313,7 +313,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_contas_abertas
 		icon = GFX_focus_PTX_qr_contas_abertas
-		x = 22
+		x = 9
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_qr_uninominais }
@@ -331,7 +331,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_quinas_azuis
 		icon = GFX_focus_PTX_qr_quinas_azuis
-		x = 4
+		x = 2
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_qr_sidonio }
@@ -349,7 +349,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_freios
 		icon = GFX_focus_PTX_qr_freios
-		x = 9
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_qr_sidonio focus = PTX_qr_dois_mandatos }
@@ -366,7 +366,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_soberania
 		icon = GFX_focus_PTX_qr_soberania
-		x = 15
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_qr_dois_mandatos focus = PTX_qr_policia_unica }
@@ -383,7 +383,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_referendos
 		icon = GFX_focus_PTX_qr_referendos
-		x = 20
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_qr_policia_unica focus = PTX_qr_contas_abertas }
@@ -402,7 +402,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_bandeira
 		icon = GFX_focus_PTX_qr_bandeira
-		x = 7
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_qr_quinas_azuis focus = PTX_qr_freios }
@@ -419,7 +419,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_primeira_eleicao
 		icon = GFX_focus_PTX_qr_primeira_eleicao
-		x = 16
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_qr_soberania focus = PTX_qr_referendos }
@@ -444,7 +444,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_quarta_republica
 		icon = GFX_focus_PTX_qr_quarta_republica
-		x = 12
+		x = 5
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_qr_bandeira focus = PTX_qr_primeira_eleicao }
@@ -471,7 +471,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_d_cumprido
 		icon = GFX_focus_PTX_qr_d_cumprido
-		x = 9
+		x = 4
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_qr_quarta_republica }
@@ -488,7 +488,7 @@ focus_tree = {
 	focus = {
 		id = PTX_qr_d_mundo
 		icon = GFX_focus_PTX_qr_d_mundo
-		x = 15
+		x = 6
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_qr_quarta_republica }

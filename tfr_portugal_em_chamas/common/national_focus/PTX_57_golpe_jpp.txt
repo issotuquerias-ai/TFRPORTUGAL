@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_raiz
 		icon = GFX_focus_PTX_gjpp_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_capital
 		icon = GFX_focus_PTX_gjpp_capital
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_autonomias
 		icon = GFX_focus_PTX_gjpp_autonomias
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_capital }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_juntas
 		icon = GFX_focus_PTX_gjpp_juntas
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_capital }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_lei
 		icon = GFX_focus_PTX_gjpp_lei
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_autonomias focus = PTX_gjpp_juntas }
@@ -251,7 +251,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_estatuto
 		icon = GFX_focus_PTX_gjpp_estatuto
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_lei }
@@ -269,7 +269,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_londres
 		icon = GFX_focus_PTX_gjpp_londres
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_raiz }
@@ -285,7 +285,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_bases
 		icon = GFX_focus_PTX_gjpp_bases
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_londres }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_sozinhas
 		icon = GFX_focus_PTX_gjpp_sozinhas
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_londres }
@@ -326,7 +326,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_zona
 		icon = GFX_focus_PTX_gjpp_zona
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_bases focus = PTX_gjpp_sozinhas }
@@ -344,7 +344,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_portos
 		icon = GFX_focus_PTX_gjpp_portos
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_zona }
@@ -362,7 +362,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_mar
 		icon = GFX_focus_PTX_gjpp_mar
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_raiz }
@@ -381,7 +381,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_turismo
 		icon = GFX_focus_PTX_gjpp_turismo
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_mar }
@@ -399,7 +399,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_voos
 		icon = GFX_focus_PTX_gjpp_voos
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_mar }
@@ -454,7 +454,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_macaronesia
 		icon = GFX_focus_PTX_gjpp_macaronesia
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_raiz }
@@ -487,7 +487,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_praia
 		icon = GFX_focus_PTX_gjpp_praia
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_macaronesia }
@@ -521,7 +521,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_selvagens
 		icon = GFX_focus_PTX_gjpp_selvagens
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_macaronesia }
@@ -554,7 +554,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_canarias
 		icon = GFX_focus_PTX_gjpp_canarias
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_praia focus = PTX_gjpp_selvagens }
@@ -587,7 +587,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_ilhas_espanholas
 		icon = GFX_focus_PTX_gjpp_ilhas_espanholas
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_canarias }
@@ -616,7 +616,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_atlantico_paz
 		icon = GFX_focus_PTX_gjpp_atlantico_paz
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gjpp_canarias }
@@ -634,7 +634,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gjpp_fim
 		icon = GFX_focus_PTX_gjpp_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gjpp_estatuto }

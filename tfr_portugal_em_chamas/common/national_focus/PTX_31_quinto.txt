@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_encoberto
 		icon = GFX_focus_PTX_rs_encoberto
-		x = 10
+		x = 5
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -191,7 +191,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_interrogatorio
 		icon = GFX_focus_PTX_fq_interrogatorio
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_encoberto }
@@ -209,7 +209,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_sapatos
 		icon = GFX_focus_PTX_fq_sapatos
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_encoberto }
@@ -226,7 +226,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_marrocos
 		icon = GFX_focus_PTX_fq_marrocos
-		x = 14
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_encoberto }
@@ -244,7 +244,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_ordem_cristo
 		icon = GFX_focus_PTX_rs_ordem_cristo
-		x = 18
+		x = 8
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_rs_encoberto }
@@ -268,7 +268,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_peregrinos
 		icon = GFX_focus_PTX_fq_peregrinos
-		x = 5
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fq_interrogatorio focus = PTX_fq_sapatos }
@@ -286,7 +286,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_naus
 		icon = GFX_focus_PTX_rs_naus
-		x = 16
+		x = 7
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_fq_marrocos focus = PTX_rs_ordem_cristo }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_mensagem
 		icon = GFX_focus_PTX_fq_mensagem
-		x = 10
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fq_sapatos focus = PTX_fq_marrocos }
@@ -326,7 +326,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_ilha
 		icon = GFX_focus_PTX_fq_ilha
-		x = 4
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fq_peregrinos focus = PTX_fq_mensagem }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_espirito
 		icon = GFX_focus_PTX_fq_espirito
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fq_mensagem focus = PTX_rs_naus }
@@ -365,7 +365,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_embaixadas
 		icon = GFX_focus_PTX_fq_embaixadas
-		x = 15
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_rs_naus focus = PTX_fq_mensagem }
@@ -382,7 +382,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_quinto_imperio
 		icon = GFX_focus_PTX_rs_quinto_imperio
-		x = 10
+		x = 5
 		y = 4
 		cost = 7
 		prerequisite = { focus = PTX_fq_ilha focus = PTX_fq_espirito focus = PTX_fq_embaixadas }
@@ -409,7 +409,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_abdicacao
 		icon = GFX_focus_PTX_fq_abdicacao
-		x = 6
+		x = 4
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_rs_quinto_imperio }
@@ -428,7 +428,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_horizonte
 		icon = GFX_focus_PTX_fq_horizonte
-		x = 14
+		x = 6
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_rs_quinto_imperio }
@@ -445,7 +445,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fq_fim
 		icon = GFX_focus_PTX_fq_fim
-		x = 10
+		x = 5
 		y = 6
 		cost = 10
 		prerequisite = { focus = PTX_fq_abdicacao }

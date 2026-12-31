@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_raiz
 		icon = GFX_focus_PTX_gcds_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -182,7 +182,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_regencia
 		icon = GFX_focus_PTX_gcds_regencia
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gcds_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_familia
 		icon = GFX_focus_PTX_gcds_familia
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_regencia }
@@ -216,7 +216,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_ensino
 		icon = GFX_focus_PTX_gcds_ensino
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_regencia }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_policia
 		icon = GFX_focus_PTX_gcds_policia
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gcds_familia focus = PTX_gcds_ensino }
@@ -251,7 +251,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_constituicao
 		icon = GFX_focus_PTX_gcds_constituicao
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gcds_policia }
@@ -270,7 +270,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_brasilia
 		icon = GFX_focus_PTX_gcds_brasilia
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gcds_raiz }
@@ -286,7 +286,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_comercio
 		icon = GFX_focus_PTX_gcds_comercio
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_brasilia }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_deus
 		icon = GFX_focus_PTX_gcds_deus
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_brasilia }
@@ -326,7 +326,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_fatima
 		icon = GFX_focus_PTX_gcds_fatima
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gcds_comercio focus = PTX_gcds_deus }
@@ -343,7 +343,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_vaticano
 		icon = GFX_focus_PTX_gcds_vaticano
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gcds_fatima }
@@ -360,7 +360,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_rural
 		icon = GFX_focus_PTX_gcds_rural
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gcds_raiz }
@@ -383,7 +383,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_corporacoes
 		icon = GFX_focus_PTX_gcds_corporacoes
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_rural }
@@ -401,7 +401,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_poupanca
 		icon = GFX_focus_PTX_gcds_poupanca
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_rural }
@@ -456,7 +456,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_cristandade
 		icon = GFX_focus_PTX_gcds_cristandade
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gcds_raiz }
@@ -502,7 +502,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_olivenca
 		icon = GFX_focus_PTX_gcds_olivenca
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_cristandade }
@@ -534,7 +534,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_timor
 		icon = GFX_focus_PTX_gcds_timor
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gcds_cristandade }
@@ -566,7 +566,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_lusofonia
 		icon = GFX_focus_PTX_gcds_lusofonia
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gcds_olivenca focus = PTX_gcds_timor }
@@ -625,7 +625,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_olivenca_forca
 		icon = GFX_focus_PTX_gcds_olivenca_forca
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gcds_lusofonia }
@@ -654,7 +654,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_paz
 		icon = GFX_focus_PTX_gcds_paz
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gcds_lusofonia }
@@ -672,7 +672,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gcds_fim
 		icon = GFX_focus_PTX_gcds_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gcds_constituicao }

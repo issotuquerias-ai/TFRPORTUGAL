@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_conselho
 		icon = GFX_focus_PTX_jn_conselho
-		x = 12
+		x = 6
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -184,7 +184,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_recolher
 		icon = GFX_focus_PTX_jn_recolher
-		x = 4
+		x = 3
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_jn_conselho }
@@ -201,7 +201,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_lei_ordem
 		icon = GFX_focus_PTX_jn_lei_ordem
-		x = 9
+		x = 5
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_jn_conselho }
@@ -219,7 +219,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_purga
 		icon = GFX_focus_PTX_jn_purga
-		x = 15
+		x = 7
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_jn_conselho }
@@ -237,7 +237,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_posto_comando
 		icon = GFX_focus_PTX_jn_posto_comando
-		x = 20
+		x = 10
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_jn_conselho }
@@ -273,7 +273,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_obras
 		icon = GFX_focus_PTX_jn_obras
-		x = 7
+		x = 4
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_jn_recolher focus = PTX_jn_lei_ordem }
@@ -291,7 +291,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_tribunais
 		icon = GFX_focus_PTX_jn_tribunais
-		x = 12
+		x = 6
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_jn_lei_ordem focus = PTX_jn_purga }
@@ -308,7 +308,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_rearmar
 		icon = GFX_focus_PTX_jn_rearmar
-		x = 17
+		x = 8
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_jn_purga }
@@ -330,7 +330,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_nato
 		icon = GFX_focus_PTX_jn_nato
-		x = 22
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_jn_posto_comando }
@@ -348,7 +348,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_greve
 		icon = GFX_focus_PTX_jn_greve
-		x = 5
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_censura focus = PTX_jn_obras }
@@ -365,7 +365,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_abastecer
 		icon = GFX_focus_PTX_jn_abastecer
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_obras focus = PTX_jn_tribunais }
@@ -383,7 +383,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_velhos_nomes
 		icon = GFX_focus_PTX_jn_velhos_nomes
-		x = 15
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_tribunais focus = PTX_jn_rearmar }
@@ -401,7 +401,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_ilhas
 		icon = GFX_focus_PTX_jn_ilhas
-		x = 20
+		x = 9
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_rearmar focus = PTX_jn_nato }
@@ -417,7 +417,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_mundo_olha
 		icon = GFX_focus_PTX_jn_mundo_olha
-		x = 6
+		x = 3
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_jn_greve focus = PTX_jn_abastecer }
@@ -436,7 +436,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_divide
 		icon = GFX_focus_PTX_jn_divide
-		x = 13
+		x = 6
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_jn_abastecer focus = PTX_jn_velhos_nomes focus = PTX_jn_ilhas focus = PTX_jn_mundo_olha }
@@ -452,7 +452,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_d_spinola
 		icon = GFX_focus_PTX_jn_d_spinola
-		x = 8
+		x = 4
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_jn_divide }
@@ -469,7 +469,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_d_quarta
 		icon = GFX_focus_PTX_jn_d_quarta
-		x = 13
+		x = 6
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_jn_divide }
@@ -486,7 +486,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_d_novissimo
 		icon = GFX_focus_PTX_jn_d_novissimo
-		x = 18
+		x = 8
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_jn_divide }

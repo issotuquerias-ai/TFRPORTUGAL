@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_raiz
 		icon = GFX_focus_PTX_fe_raiz
-		x = 10
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_parlamento
 		icon = GFX_focus_PTX_fe_parlamento
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fe_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_exercito
 		icon = GFX_focus_PTX_fe_exercito
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fe_raiz }
@@ -218,7 +218,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_banco
 		icon = GFX_focus_PTX_fe_banco
-		x = 13
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fe_raiz }
@@ -237,7 +237,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_linguas
 		icon = GFX_focus_PTX_fe_linguas
-		x = 18
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fe_raiz }
@@ -255,7 +255,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_turim
 		icon = GFX_focus_PTX_fe_turim
-		x = 5
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fe_parlamento focus = PTX_fe_exercito }
@@ -273,7 +273,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_servico
 		icon = GFX_focus_PTX_fe_servico
-		x = 11
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fe_exercito focus = PTX_fe_banco }
@@ -290,7 +290,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_muros
 		icon = GFX_focus_PTX_fe_muros
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fe_banco focus = PTX_fe_linguas }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_presidencia
 		icon = GFX_focus_PTX_fe_presidencia
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fe_turim focus = PTX_fe_servico focus = PTX_fe_muros }
@@ -325,7 +325,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_hino
 		icon = GFX_focus_PTX_fe_hino
-		x = 6
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fe_presidencia }
@@ -343,7 +343,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_voto
 		icon = GFX_focus_PTX_fe_voto
-		x = 14
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fe_presidencia }
@@ -360,7 +360,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fe_fim
 		icon = GFX_focus_PTX_fe_fim
-		x = 10
+		x = 5
 		y = 5
 		cost = 10
 		prerequisite = { focus = PTX_fe_hino }

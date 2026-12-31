@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_partido
 		icon = GFX_focus_PTX_pp_partido
-		x = 12
+		x = 8
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -187,7 +187,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_cunhal
 		icon = GFX_focus_PTX_cu_cunhal
-		x = 12
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pp_partido }
@@ -206,7 +206,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_plano
 		icon = GFX_focus_PTX_pp_plano
-		x = 4
+		x = 5
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_cu_cunhal }
@@ -225,7 +225,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_vigilancia
 		icon = GFX_focus_PTX_pp_vigilancia
-		x = 20
+		x = 11
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_cu_cunhal }
@@ -243,7 +243,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_unidades
 		icon = GFX_focus_PTX_cu_unidades
-		x = 9
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_cu_cunhal }
@@ -262,7 +262,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_literatura
 		icon = GFX_focus_PTX_cu_literatura
-		x = 15
+		x = 9
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_cu_cunhal }
@@ -280,7 +280,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_lisnave
 		icon = GFX_focus_PTX_pp_lisnave
-		x = 3
+		x = 4
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_pp_plano }
@@ -299,7 +299,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_siderurgia
 		icon = GFX_focus_PTX_cu_siderurgia
-		x = 7
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pp_plano focus = PTX_cu_unidades }
@@ -318,7 +318,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_medicos
 		icon = GFX_focus_PTX_cu_medicos
-		x = 12
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_cu_unidades focus = PTX_cu_literatura }
@@ -338,7 +338,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_tipografia
 		icon = GFX_focus_PTX_cu_tipografia
-		x = 17
+		x = 10
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_cu_literatura focus = PTX_pp_vigilancia }
@@ -355,7 +355,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_comissariado
 		icon = GFX_focus_PTX_pp_comissariado
-		x = 21
+		x = 13
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_pp_vigilancia }
@@ -415,7 +415,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_paz
 		icon = GFX_focus_PTX_cu_paz
-		x = 12
+		x = 9
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_cu_medicos focus = PTX_cu_tipografia }
@@ -432,7 +432,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_cinturas
 		icon = GFX_focus_PTX_cu_cinturas
-		x = 17
+		x = 11
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_cu_tipografia focus = PTX_pp_comissariado }
@@ -451,7 +451,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_legalidade
 		icon = GFX_focus_PTX_cu_legalidade
-		x = 12
+		x = 9
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_cu_planeamento focus = PTX_cu_paz focus = PTX_cu_cinturas }
@@ -467,7 +467,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_republica_popular
 		icon = GFX_focus_PTX_pp_republica_popular
-		x = 12
+		x = 9
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_cu_legalidade }
@@ -495,7 +495,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_d_revolucao
 		icon = GFX_focus_PTX_cu_d_revolucao
-		x = 9
+		x = 8
 		y = 7
 		cost = 7
 		prerequisite = { focus = PTX_pp_republica_popular }
@@ -512,7 +512,7 @@ focus_tree = {
 	focus = {
 		id = PTX_cu_d_cumprido
 		icon = GFX_focus_PTX_cu_d_cumprido
-		x = 15
+		x = 10
 		y = 7
 		cost = 7
 		prerequisite = { focus = PTX_pp_republica_popular }

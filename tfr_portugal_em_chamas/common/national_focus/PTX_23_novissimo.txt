@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_novo_regime
 		icon = GFX_focus_PTX_jn_novo_regime
-		x = 12
+		x = 6
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -188,7 +188,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_financas
 		icon = GFX_focus_PTX_nv_financas
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_jn_novo_regime }
@@ -209,7 +209,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_camara_corporativa
 		icon = GFX_focus_PTX_jn_camara_corporativa
-		x = 8
+		x = 4
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_jn_novo_regime }
@@ -227,7 +227,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_policia
 		icon = GFX_focus_PTX_jn_policia
-		x = 16
+		x = 7
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_jn_novo_regime }
@@ -244,7 +244,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_uniao_nacional
 		icon = GFX_focus_PTX_nv_uniao_nacional
-		x = 21
+		x = 9
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_jn_novo_regime }
@@ -262,7 +262,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_trilogia
 		icon = GFX_focus_PTX_jn_trilogia
-		x = 6
+		x = 3
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_nv_financas focus = PTX_jn_camara_corporativa }
@@ -280,7 +280,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_tres_efes
 		icon = GFX_focus_PTX_nv_tres_efes
-		x = 11
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_jn_camara_corporativa focus = PTX_jn_policia }
@@ -299,7 +299,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_lapis_azul
 		icon = GFX_focus_PTX_nv_lapis_azul
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_jn_policia }
@@ -318,7 +318,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_mocidade
 		icon = GFX_focus_PTX_jn_mocidade
-		x = 21
+		x = 9
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_jn_policia focus = PTX_nv_uniao_nacional }
@@ -336,7 +336,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_exposicao
 		icon = GFX_focus_PTX_nv_exposicao
-		x = 4
+		x = 2
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_trilogia focus = PTX_nv_tres_efes }
@@ -354,7 +354,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_plano_fomento
 		icon = GFX_focus_PTX_nv_plano_fomento
-		x = 9
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_trilogia focus = PTX_nv_tres_efes }
@@ -372,7 +372,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_salto
 		icon = GFX_focus_PTX_nv_salto
-		x = 14
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_nv_tres_efes focus = PTX_nv_lapis_azul }
@@ -390,7 +390,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_tarrafal
 		icon = GFX_focus_PTX_nv_tarrafal
-		x = 19
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_nv_lapis_azul focus = PTX_jn_mocidade }
@@ -409,7 +409,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_legiao
 		icon = GFX_focus_PTX_nv_legiao
-		x = 22
+		x = 10
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_jn_mocidade }
@@ -427,7 +427,7 @@ focus_tree = {
 	focus = {
 		id = PTX_jn_estado_novissimo
 		icon = GFX_focus_PTX_jn_estado_novissimo
-		x = 12
+		x = 6
 		y = 4
 		cost = 7
 		prerequisite = { focus = PTX_nv_exposicao focus = PTX_nv_plano_fomento focus = PTX_nv_salto focus = PTX_nv_tarrafal focus = PTX_nv_legiao }
@@ -454,7 +454,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_sos_relva
 		icon = GFX_focus_PTX_nv_sos_relva
-		x = 17
+		x = 8
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_jn_estado_novissimo }
@@ -471,7 +471,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_concordata
 		icon = GFX_focus_PTX_nv_concordata
-		x = 7
+		x = 4
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_jn_estado_novissimo }
@@ -489,7 +489,7 @@ focus_tree = {
 	focus = {
 		id = PTX_nv_d_sos
 		icon = GFX_focus_PTX_nv_d_sos
-		x = 12
+		x = 6
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_jn_estado_novissimo }

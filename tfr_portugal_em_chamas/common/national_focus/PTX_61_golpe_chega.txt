@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_raiz
 		icon = GFX_focus_PTX_gchega_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -182,7 +182,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_sitio
 		icon = GFX_focus_PTX_gchega_sitio
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gchega_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_deputados
 		icon = GFX_focus_PTX_gchega_deputados
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_sitio }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_policia
 		icon = GFX_focus_PTX_gchega_policia
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_sitio }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_imprensa
 		icon = GFX_focus_PTX_gchega_imprensa
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gchega_deputados focus = PTX_gchega_policia }
@@ -252,7 +252,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_constituicao
 		icon = GFX_focus_PTX_gchega_constituicao
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gchega_imprensa }
@@ -270,7 +270,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_washington
 		icon = GFX_focus_PTX_gchega_washington
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gchega_raiz }
@@ -286,7 +286,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_reconhecimento
 		icon = GFX_focus_PTX_gchega_reconhecimento
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_washington }
@@ -309,7 +309,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_sos
 		icon = GFX_focus_PTX_gchega_sos
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_washington }
@@ -329,7 +329,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_fronteiras
 		icon = GFX_focus_PTX_gchega_fronteiras
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gchega_reconhecimento focus = PTX_gchega_sos }
@@ -348,7 +348,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_exercito
 		icon = GFX_focus_PTX_gchega_exercito
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gchega_fronteiras }
@@ -366,7 +366,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_subsidios
 		icon = GFX_focus_PTX_gchega_subsidios
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gchega_raiz }
@@ -386,7 +386,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_impostos
 		icon = GFX_focus_PTX_gchega_impostos
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_subsidios }
@@ -404,7 +404,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_corrupcao
 		icon = GFX_focus_PTX_gchega_corrupcao
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_subsidios }
@@ -457,7 +457,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_mapa
 		icon = GFX_focus_PTX_gchega_mapa
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gchega_raiz }
@@ -508,7 +508,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_ilhas
 		icon = GFX_focus_PTX_gchega_ilhas
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_mapa }
@@ -544,7 +544,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_guine
 		icon = GFX_focus_PTX_gchega_guine
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gchega_mapa }
@@ -570,7 +570,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_onu
 		icon = GFX_focus_PTX_gchega_onu
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gchega_ilhas focus = PTX_gchega_guine }
@@ -589,7 +589,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_angola
 		icon = GFX_focus_PTX_gchega_angola
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gchega_onu }
@@ -627,7 +627,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_autonomia
 		icon = GFX_focus_PTX_gchega_autonomia
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gchega_onu }
@@ -645,7 +645,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gchega_fim
 		icon = GFX_focus_PTX_gchega_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gchega_constituicao }

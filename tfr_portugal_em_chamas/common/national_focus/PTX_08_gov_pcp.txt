@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -32,7 +32,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_raiz
 		icon = GFX_focus_PTX_pc_raiz
-		x = 12
+		x = 8
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -50,7 +50,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_salarios
 		icon = GFX_focus_PTX_pc_salarios
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pc_raiz }
@@ -72,7 +72,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_produzir
 		icon = GFX_focus_PTX_pc_produzir
-		x = 9
+		x = 5
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pc_raiz }
@@ -89,7 +89,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_setores
 		icon = GFX_focus_PTX_pc_setores
-		x = 15
+		x = 9
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pc_raiz }
@@ -108,7 +108,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_artigo_setimo
 		icon = GFX_focus_PTX_pc_artigo_setimo
-		x = 21
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pc_raiz }
@@ -128,7 +128,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_barcos
 		icon = GFX_focus_PTX_pc_barcos
-		x = 5
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pc_salarios focus = PTX_pc_produzir }
@@ -146,7 +146,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_festa
 		icon = GFX_focus_PTX_pc_festa
-		x = 10
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pc_produzir }
@@ -165,7 +165,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_sns_publico
 		icon = GFX_focus_PTX_pc_sns_publico
-		x = 15
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pc_setores }
@@ -189,7 +189,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_divida
 		icon = GFX_focus_PTX_pc_divida
-		x = 20
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pc_setores focus = PTX_pc_artigo_setimo }
@@ -225,7 +225,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_margem_sul
 		icon = GFX_focus_PTX_pc_margem_sul
-		x = 8
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pc_barcos focus = PTX_pc_festa }
@@ -242,7 +242,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_alojamento
 		icon = GFX_focus_PTX_pc_alojamento
-		x = 13
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pc_festa focus = PTX_pc_sns_publico }
@@ -267,7 +267,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_escudo
 		icon = GFX_focus_PTX_pc_escudo
-		x = 18
+		x = 9
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pc_sns_publico focus = PTX_pc_divida }
@@ -286,7 +286,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_jeronimo
 		icon = GFX_focus_PTX_pc_jeronimo
-		x = 8
+		x = 5
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_pc_sindicatos focus = PTX_pc_margem_sul focus = PTX_pc_alojamento }
@@ -305,7 +305,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_raimundo
 		icon = GFX_focus_PTX_pc_raimundo
-		x = 16
+		x = 8
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_pc_alojamento focus = PTX_pc_escudo }
@@ -324,7 +324,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_paredes
 		icon = GFX_focus_PTX_pc_paredes
-		x = 12
+		x = 6
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_pc_jeronimo focus = PTX_pc_raimundo }
@@ -342,7 +342,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_d_abril
 		icon = GFX_focus_PTX_pc_d_abril
-		x = 8
+		x = 4
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_pc_paredes }
@@ -359,7 +359,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_d_neutral
 		icon = GFX_focus_PTX_pc_d_neutral
-		x = 12
+		x = 6
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_pc_paredes }
@@ -376,7 +376,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_d_cunhal
 		icon = GFX_focus_PTX_pc_d_cunhal
-		x = 16
+		x = 8
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_pc_paredes }
@@ -393,7 +393,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_programa
 		icon = GFX_focus_PTX_pc_x_programa
-		x = 30
+		x = 14
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_pc_raiz }
@@ -410,7 +410,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_mil
 		icon = GFX_focus_PTX_pc_x_mil
-		x = 27
+		x = 12
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_programa }
@@ -430,7 +430,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_quinze
 		icon = GFX_focus_PTX_pc_x_quinze
-		x = 33
+		x = 16
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_programa }
@@ -449,7 +449,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_pensoes
 		icon = GFX_focus_PTX_pc_x_pensoes
-		x = 25
+		x = 11
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_mil }
@@ -469,7 +469,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_sessenta_cinco
 		icon = GFX_focus_PTX_pc_x_sessenta_cinco
-		x = 29
+		x = 13
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_mil }
@@ -489,7 +489,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_casas
 		icon = GFX_focus_PTX_pc_x_casas
-		x = 31
+		x = 15
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_quinze }
@@ -515,7 +515,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_despejos
 		icon = GFX_focus_PTX_pc_x_despejos
-		x = 35
+		x = 17
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_quinze }
@@ -540,7 +540,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_horas
 		icon = GFX_focus_PTX_pc_x_horas
-		x = 27
+		x = 12
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_pensoes focus = PTX_pc_x_sessenta_cinco }
@@ -559,7 +559,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_investimento
 		icon = GFX_focus_PTX_pc_x_investimento
-		x = 30
+		x = 14
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_sessenta_cinco focus = PTX_pc_x_casas }
@@ -579,7 +579,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_cemtimos
 		icon = GFX_focus_PTX_pc_x_cemtimos
-		x = 33
+		x = 16
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_casas focus = PTX_pc_x_despejos }
@@ -599,7 +599,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_vinte_um
 		icon = GFX_focus_PTX_pc_x_vinte_um
-		x = 28
+		x = 13
 		y = 5
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_horas focus = PTX_pc_x_investimento }
@@ -616,7 +616,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_papel
 		icon = GFX_focus_PTX_pc_x_papel
-		x = 32
+		x = 15
 		y = 5
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_investimento focus = PTX_pc_x_cemtimos }
@@ -634,7 +634,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_verdes
 		icon = GFX_focus_PTX_pc_x_verdes
-		x = 30
+		x = 14
 		y = 6
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_vinte_um }
@@ -654,7 +654,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pc_x_futuro
 		icon = GFX_focus_PTX_pc_x_futuro
-		x = 30
+		x = 14
 		y = 7
 		cost = 4
 		prerequisite = { focus = PTX_pc_x_verdes }

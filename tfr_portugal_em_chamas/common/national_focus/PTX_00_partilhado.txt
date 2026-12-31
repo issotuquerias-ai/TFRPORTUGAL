@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # Arvores partilhadas: economia e Forcas Armadas
@@ -6,7 +6,7 @@
 shared_focus = {
 	id = PTX_bazuca
 	icon = GFX_focus_PTX_bazuca
-	x = 44
+	x = 31
 	y = 0
 	cost = 7
 	search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -24,7 +24,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_sines
 	icon = GFX_focus_PTX_sines
-	x = 40
+	x = 28
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_bazuca }
@@ -41,7 +41,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_reindustrializar
 	icon = GFX_focus_PTX_reindustrializar
-	x = 44
+	x = 30
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_bazuca }
@@ -58,7 +58,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_transicao_energetica
 	icon = GFX_focus_PTX_transicao_energetica
-	x = 48
+	x = 34
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_bazuca }
@@ -75,7 +75,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_aguas_profundas
 	icon = GFX_focus_PTX_aguas_profundas
-	x = 39
+	x = 27
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_sines }
@@ -94,7 +94,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_alta_velocidade
 	icon = GFX_focus_PTX_alta_velocidade
-	x = 42
+	x = 29
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_sines }
@@ -114,7 +114,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_textil_automovel
 	icon = GFX_focus_PTX_textil_automovel
-	x = 45
+	x = 31
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_reindustrializar }
@@ -131,7 +131,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_litio
 	icon = GFX_focus_PTX_litio
-	x = 48
+	x = 33
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_transicao_energetica }
@@ -148,7 +148,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_renovaveis
 	icon = GFX_focus_PTX_renovaveis
-	x = 51
+	x = 35
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_transicao_energetica }
@@ -170,7 +170,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_grande_lago
 	icon = GFX_focus_PTX_grande_lago
-	x = 40
+	x = 27
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_aguas_profundas }
@@ -190,7 +190,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_cerebros_que_ficam
 	icon = GFX_focus_PTX_cerebros_que_ficam
-	x = 43
+	x = 30
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_alta_velocidade focus = PTX_textil_automovel }
@@ -208,7 +208,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_unicornios
 	icon = GFX_focus_PTX_unicornios
-	x = 46
+	x = 32
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_textil_automovel }
@@ -227,7 +227,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_tamega
 	icon = GFX_focus_PTX_tamega
-	x = 49
+	x = 34
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_litio focus = PTX_renovaveis }
@@ -247,7 +247,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_hidrogenio
 	icon = GFX_focus_PTX_hidrogenio
-	x = 52
+	x = 36
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_renovaveis }
@@ -267,7 +267,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_arsenal_alfeite
 	icon = GFX_focus_PTX_arsenal_alfeite
-	x = 41
+	x = 28
 	y = 4
 	cost = 7
 	prerequisite = { focus = PTX_cerebros_que_ficam }
@@ -284,7 +284,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_ceus_alverca
 	icon = GFX_focus_PTX_ceus_alverca
-	x = 44
+	x = 30
 	y = 4
 	cost = 7
 	prerequisite = { focus = PTX_cerebros_que_ficam }
@@ -302,7 +302,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_enxames
 	icon = GFX_focus_PTX_enxames
-	x = 47
+	x = 32
 	y = 4
 	cost = 7
 	prerequisite = { focus = PTX_cerebros_que_ficam }
@@ -320,7 +320,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_milagre_portugues
 	icon = GFX_focus_PTX_milagre_portugues
-	x = 44
+	x = 30
 	y = 5
 	cost = 7
 	prerequisite = { focus = PTX_arsenal_alfeite }
@@ -341,7 +341,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_cortica
 	icon = GFX_focus_PTX_cortica
-	x = 38
+	x = 26
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_milagre_portugues }
@@ -362,7 +362,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_moldes
 	icon = GFX_focus_PTX_moldes
-	x = 41
+	x = 28
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_milagre_portugues }
@@ -381,7 +381,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_turismo
 	icon = GFX_focus_PTX_turismo
-	x = 44
+	x = 30
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_milagre_portugues }
@@ -401,7 +401,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_chips
 	icon = GFX_focus_PTX_chips
-	x = 47
+	x = 32
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_milagre_portugues }
@@ -420,7 +420,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_azul
 	icon = GFX_focus_PTX_azul
-	x = 50
+	x = 34
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_milagre_portugues }
@@ -441,7 +441,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_vinho
 	icon = GFX_focus_PTX_vinho
-	x = 37
+	x = 26
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_cortica }
@@ -461,7 +461,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_ferramentas
 	icon = GFX_focus_PTX_ferramentas
-	x = 40
+	x = 28
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_cortica focus = PTX_moldes }
@@ -479,7 +479,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_amalia
 	icon = GFX_focus_PTX_amalia
-	x = 46
+	x = 32
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_chips focus = PTX_turismo }
@@ -498,7 +498,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_oceanario
 	icon = GFX_focus_PTX_oceanario
-	x = 51
+	x = 36
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_azul }
@@ -517,7 +517,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_fundo_soberano
 	icon = GFX_focus_PTX_fundo_soberano
-	x = 43
+	x = 28
 	y = 8
 	cost = 5
 	prerequisite = { focus = PTX_ferramentas focus = PTX_turismo focus = PTX_vinho }
@@ -537,7 +537,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_reindustria
 	icon = GFX_focus_PTX_reindustria
-	x = 48
+	x = 32
 	y = 8
 	cost = 5
 	prerequisite = { focus = PTX_amalia focus = PTX_oceanario focus = PTX_azul }
@@ -557,7 +557,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_decada
 	icon = GFX_focus_PTX_decada
-	x = 45
+	x = 30
 	y = 9
 	cost = 7
 	prerequisite = { focus = PTX_fundo_soberano }
@@ -579,7 +579,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_forcas_armadas
 	icon = GFX_focus_PTX_forcas_armadas
-	x = 66
+	x = 44
 	y = 0
 	cost = 7
 	search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -598,7 +598,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_exercito
 	icon = GFX_focus_PTX_exercito
-	x = 62
+	x = 40
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_forcas_armadas }
@@ -615,7 +615,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_marinha
 	icon = GFX_focus_PTX_marinha
-	x = 66
+	x = 44
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_forcas_armadas }
@@ -632,7 +632,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_forca_aerea
 	icon = GFX_focus_PTX_forca_aerea
-	x = 70
+	x = 48
 	y = 1
 	cost = 7
 	prerequisite = { focus = PTX_forcas_armadas }
@@ -651,7 +651,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_brigada_intervencao
 	icon = GFX_focus_PTX_brigada_intervencao
-	x = 61
+	x = 39
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_exercito }
@@ -668,7 +668,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_mama_sumae
 	icon = GFX_focus_PTX_mama_sumae
-	x = 63
+	x = 41
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_exercito }
@@ -685,7 +685,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_tridentes
 	icon = GFX_focus_PTX_tridentes
-	x = 65
+	x = 43
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_marinha }
@@ -702,7 +702,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_navio_drones
 	icon = GFX_focus_PTX_navio_drones
-	x = 67
+	x = 45
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_marinha }
@@ -720,7 +720,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_depois_f16
 	icon = GFX_focus_PTX_depois_f16
-	x = 69
+	x = 47
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_forca_aerea }
@@ -737,7 +737,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_lajes
 	icon = GFX_focus_PTX_lajes
-	x = 71
+	x = 49
 	y = 2
 	cost = 7
 	prerequisite = { focus = PTX_forca_aerea }
@@ -760,7 +760,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_servico_militar
 	icon = GFX_focus_PTX_servico_militar
-	x = 61
+	x = 39
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_brigada_intervencao }
@@ -778,7 +778,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_fuzileiros
 	icon = GFX_focus_PTX_fuzileiros
-	x = 64
+	x = 42
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_mama_sumae }
@@ -797,7 +797,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_plataforma_continental
 	icon = GFX_focus_PTX_plataforma_continental
-	x = 67
+	x = 44
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_tridentes focus = PTX_navio_drones }
@@ -815,7 +815,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_ciberdefesa
 	icon = GFX_focus_PTX_ciberdefesa
-	x = 70
+	x = 47
 	y = 3
 	cost = 7
 	prerequisite = { focus = PTX_depois_f16 focus = PTX_lajes }
@@ -831,7 +831,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pequena_nacao
 	icon = GFX_focus_PTX_pequena_nacao
-	x = 66
+	x = 44
 	y = 4
 	cost = 7
 	prerequisite = { focus = PTX_fuzileiros }
@@ -860,7 +860,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_paraquedistas
 	icon = GFX_focus_PTX_paraquedistas
-	x = 59
+	x = 39
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pequena_nacao }
@@ -877,7 +877,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_leopardos
 	icon = GFX_focus_PTX_leopardos
-	x = 62
+	x = 41
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pequena_nacao }
@@ -895,7 +895,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_bangui
 	icon = GFX_focus_PTX_bangui
-	x = 65
+	x = 43
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pequena_nacao }
@@ -913,7 +913,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_constelacao
 	icon = GFX_focus_PTX_constelacao
-	x = 68
+	x = 45
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pequena_nacao }
@@ -932,7 +932,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_kc390
 	icon = GFX_focus_PTX_kc390
-	x = 71
+	x = 48
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pequena_nacao }
@@ -950,7 +950,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_rangers
 	icon = GFX_focus_PTX_rangers
-	x = 58
+	x = 39
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_paraquedistas }
@@ -968,7 +968,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_obuses
 	icon = GFX_focus_PTX_obuses
-	x = 61
+	x = 41
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_paraquedistas focus = PTX_leopardos }
@@ -986,7 +986,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_patrulhas
 	icon = GFX_focus_PTX_patrulhas
-	x = 66
+	x = 44
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_bangui focus = PTX_constelacao }
@@ -1004,7 +1004,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_caca_eua
 	icon = GFX_focus_PTX_caca_eua
-	x = 69
+	x = 46
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_constelacao focus = PTX_kc390 }
@@ -1025,7 +1025,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_caca_ue
 	icon = GFX_focus_PTX_caca_ue
-	x = 72
+	x = 48
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_constelacao focus = PTX_kc390 }
@@ -1046,7 +1046,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_antiaerea
 	icon = GFX_focus_PTX_antiaerea
-	x = 74
+	x = 50
 	y = 6
 	cost = 5
 	prerequisite = { focus = PTX_kc390 }
@@ -1064,7 +1064,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_reserva
 	icon = GFX_focus_PTX_reserva
-	x = 60
+	x = 40
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_rangers focus = PTX_obuses }
@@ -1082,7 +1082,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_fragatas
 	icon = GFX_focus_PTX_fragatas
-	x = 65
+	x = 44
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_patrulhas }
@@ -1101,7 +1101,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_doutrina
 	icon = GFX_focus_PTX_doutrina
-	x = 69
+	x = 48
 	y = 7
 	cost = 5
 	prerequisite = { focus = PTX_caca_eua focus = PTX_caca_ue focus = PTX_antiaerea }
@@ -1121,7 +1121,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_infante
 	icon = GFX_focus_PTX_infante
-	x = 66
+	x = 44
 	y = 8
 	cost = 7
 	prerequisite = { focus = PTX_reserva focus = PTX_fragatas focus = PTX_doutrina }
@@ -1142,7 +1142,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_raiz
 	icon = GFX_focus_PTX_pe_rep_raiz
-	x = 84
+	x = 65
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -1166,7 +1166,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_pontes
 	icon = GFX_focus_PTX_pe_rep_pontes
-	x = 80
+	x = 63
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_raiz }
@@ -1189,7 +1189,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_marshall
 	icon = GFX_focus_PTX_pe_rep_marshall
-	x = 84
+	x = 65
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_raiz }
@@ -1211,7 +1211,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_mortos
 	icon = GFX_focus_PTX_pe_rep_mortos
-	x = 88
+	x = 67
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_raiz }
@@ -1235,7 +1235,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_saal
 	icon = GFX_focus_PTX_pe_rep_saal
-	x = 79
+	x = 62
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_pontes }
@@ -1259,7 +1259,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_luz
 	icon = GFX_focus_PTX_pe_rep_luz
-	x = 82
+	x = 64
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_pontes focus = PTX_pe_rep_marshall }
@@ -1281,7 +1281,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_divida
 	icon = GFX_focus_PTX_pe_rep_divida
-	x = 86
+	x = 66
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_marshall focus = PTX_pe_rep_mortos }
@@ -1305,7 +1305,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_regresso
 	icon = GFX_focus_PTX_pe_rep_regresso
-	x = 89
+	x = 68
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_mortos }
@@ -1327,7 +1327,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_escolas
 	icon = GFX_focus_PTX_pe_rep_escolas
-	x = 80
+	x = 63
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_saal focus = PTX_pe_rep_luz }
@@ -1349,7 +1349,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_turistas
 	icon = GFX_focus_PTX_pe_rep_turistas
-	x = 84
+	x = 65
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_luz focus = PTX_pe_rep_divida }
@@ -1371,7 +1371,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_fabricas
 	icon = GFX_focus_PTX_pe_rep_fabricas
-	x = 88
+	x = 67
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_divida focus = PTX_pe_rep_regresso }
@@ -1394,7 +1394,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_arquivo
 	icon = GFX_focus_PTX_pe_rep_arquivo
-	x = 82
+	x = 64
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_escolas focus = PTX_pe_rep_turistas }
@@ -1417,7 +1417,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_emprego
 	icon = GFX_focus_PTX_pe_rep_emprego
-	x = 86
+	x = 66
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_turistas focus = PTX_pe_rep_fabricas }
@@ -1441,7 +1441,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rep_milagre
 	icon = GFX_focus_PTX_pe_rep_milagre
-	x = 84
+	x = 65
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pe_rep_arquivo }
@@ -1475,7 +1475,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_raiz
 	icon = GFX_focus_PTX_pm_rep_raiz
-	x = 97
+	x = 74
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -1499,7 +1499,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_desarmar
 	icon = GFX_focus_PTX_pm_rep_desarmar
-	x = 93
+	x = 72
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_raiz }
@@ -1520,7 +1520,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_juramento
 	icon = GFX_focus_PTX_pm_rep_juramento
-	x = 97
+	x = 74
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_raiz }
@@ -1542,7 +1542,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_generais
 	icon = GFX_focus_PTX_pm_rep_generais
-	x = 101
+	x = 76
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_raiz }
@@ -1563,7 +1563,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_gnr
 	icon = GFX_focus_PTX_pm_rep_gnr
-	x = 92
+	x = 71
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_desarmar }
@@ -1584,7 +1584,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_academia
 	icon = GFX_focus_PTX_pm_rep_academia
-	x = 95
+	x = 73
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_desarmar focus = PTX_pm_rep_juramento }
@@ -1607,7 +1607,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_leopardos
 	icon = GFX_focus_PTX_pm_rep_leopardos
-	x = 99
+	x = 75
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_juramento focus = PTX_pm_rep_generais }
@@ -1628,7 +1628,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_mar
 	icon = GFX_focus_PTX_pm_rep_mar
-	x = 102
+	x = 77
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_generais }
@@ -1649,7 +1649,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_engenharia
 	icon = GFX_focus_PTX_pm_rep_engenharia
-	x = 93
+	x = 72
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_gnr focus = PTX_pm_rep_academia }
@@ -1672,7 +1672,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_azuis
 	icon = GFX_focus_PTX_pm_rep_azuis
-	x = 97
+	x = 74
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_academia focus = PTX_pm_rep_leopardos }
@@ -1694,7 +1694,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_industria
 	icon = GFX_focus_PTX_pm_rep_industria
-	x = 101
+	x = 76
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_leopardos focus = PTX_pm_rep_mar }
@@ -1717,7 +1717,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_defesa
 	icon = GFX_focus_PTX_pm_rep_defesa
-	x = 95
+	x = 73
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_engenharia focus = PTX_pm_rep_azuis }
@@ -1747,7 +1747,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_nacao
 	icon = GFX_focus_PTX_pm_rep_nacao
-	x = 99
+	x = 75
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_azuis focus = PTX_pm_rep_industria }
@@ -1777,7 +1777,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rep_nunca
 	icon = GFX_focus_PTX_pm_rep_nunca
-	x = 97
+	x = 74
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pm_rep_defesa focus = PTX_pm_rep_nacao }
@@ -1800,7 +1800,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_raiz
 	icon = GFX_focus_PTX_pe_prec_raiz
-	x = 84
+	x = 65
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -1824,7 +1824,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_terra
 	icon = GFX_focus_PTX_pe_prec_terra
-	x = 80
+	x = 63
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_raiz }
@@ -1846,7 +1846,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_banca
 	icon = GFX_focus_PTX_pe_prec_banca
-	x = 84
+	x = 65
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_raiz }
@@ -1870,7 +1870,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_plano
 	icon = GFX_focus_PTX_pe_prec_plano
-	x = 88
+	x = 67
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_raiz }
@@ -1892,7 +1892,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_ucp
 	icon = GFX_focus_PTX_pe_prec_ucp
-	x = 79
+	x = 62
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_terra }
@@ -1915,7 +1915,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_alfabeto
 	icon = GFX_focus_PTX_pe_prec_alfabeto
-	x = 82
+	x = 64
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_terra focus = PTX_pe_prec_banca }
@@ -1938,7 +1938,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_casas
 	icon = GFX_focus_PTX_pe_prec_casas
-	x = 86
+	x = 66
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_banca focus = PTX_pe_prec_plano }
@@ -1968,7 +1968,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_cintura
 	icon = GFX_focus_PTX_pe_prec_cintura
-	x = 89
+	x = 68
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_plano }
@@ -1991,7 +1991,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_mercados
 	icon = GFX_focus_PTX_pe_prec_mercados
-	x = 80
+	x = 63
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_ucp focus = PTX_pe_prec_alfabeto }
@@ -2015,7 +2015,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_moldes
 	icon = GFX_focus_PTX_pe_prec_moldes
-	x = 84
+	x = 65
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_alfabeto focus = PTX_pe_prec_casas }
@@ -2038,7 +2038,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_africa
 	icon = GFX_focus_PTX_pe_prec_africa
-	x = 88
+	x = 67
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_casas focus = PTX_pe_prec_cintura }
@@ -2060,7 +2060,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_industria
 	icon = GFX_focus_PTX_pe_prec_industria
-	x = 82
+	x = 64
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_mercados focus = PTX_pe_prec_moldes }
@@ -2083,7 +2083,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_serra
 	icon = GFX_focus_PTX_pe_prec_serra
-	x = 86
+	x = 66
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_moldes focus = PTX_pe_prec_africa }
@@ -2107,7 +2107,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_prec_cumprido
 	icon = GFX_focus_PTX_pe_prec_cumprido
-	x = 84
+	x = 65
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pe_prec_industria }
@@ -2141,7 +2141,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_raiz
 	icon = GFX_focus_PTX_pm_prec_raiz
-	x = 97
+	x = 74
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -2165,7 +2165,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_ralis
 	icon = GFX_focus_PTX_pm_prec_ralis
-	x = 93
+	x = 72
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_raiz }
@@ -2187,7 +2187,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_copcon
 	icon = GFX_focus_PTX_pm_prec_copcon
-	x = 97
+	x = 74
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_raiz }
@@ -2209,7 +2209,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_suv
 	icon = GFX_focus_PTX_pm_prec_suv
-	x = 101
+	x = 76
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_raiz }
@@ -2230,7 +2230,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_milicias
 	icon = GFX_focus_PTX_pm_prec_milicias
-	x = 92
+	x = 71
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_ralis }
@@ -2252,7 +2252,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_dinamizacao
 	icon = GFX_focus_PTX_pm_prec_dinamizacao
-	x = 95
+	x = 73
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_ralis focus = PTX_pm_prec_copcon }
@@ -2275,7 +2275,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_alfeite
 	icon = GFX_focus_PTX_pm_prec_alfeite
-	x = 99
+	x = 75
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_copcon focus = PTX_pm_prec_suv }
@@ -2296,7 +2296,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_g3
 	icon = GFX_focus_PTX_pm_prec_g3
-	x = 102
+	x = 77
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_suv }
@@ -2318,7 +2318,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_brigadas
 	icon = GFX_focus_PTX_pm_prec_brigadas
-	x = 93
+	x = 72
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_milicias focus = PTX_pm_prec_dinamizacao }
@@ -2339,7 +2339,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_oficiais
 	icon = GFX_focus_PTX_pm_prec_oficiais
-	x = 97
+	x = 74
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_dinamizacao focus = PTX_pm_prec_alfeite }
@@ -2360,7 +2360,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_costa
 	icon = GFX_focus_PTX_pm_prec_costa
-	x = 101
+	x = 76
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_alfeite focus = PTX_pm_prec_g3 }
@@ -2381,7 +2381,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_regular
 	icon = GFX_focus_PTX_pm_prec_regular
-	x = 95
+	x = 73
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_brigadas focus = PTX_pm_prec_oficiais }
@@ -2411,7 +2411,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_povo
 	icon = GFX_focus_PTX_pm_prec_povo
-	x = 99
+	x = 75
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_oficiais focus = PTX_pm_prec_costa }
@@ -2441,7 +2441,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_prec_guarda
 	icon = GFX_focus_PTX_pm_prec_guarda
-	x = 97
+	x = 74
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pm_prec_regular focus = PTX_pm_prec_povo }
@@ -2464,7 +2464,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_raiz
 	icon = GFX_focus_PTX_pe_junta_raiz
-	x = 84
+	x = 65
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -2488,7 +2488,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_fomento
 	icon = GFX_focus_PTX_pe_junta_fomento
-	x = 80
+	x = 63
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_raiz }
@@ -2510,7 +2510,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_greves
 	icon = GFX_focus_PTX_pe_junta_greves
-	x = 84
+	x = 65
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_raiz }
@@ -2533,7 +2533,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_familias
 	icon = GFX_focus_PTX_pe_junta_familias
-	x = 88
+	x = 67
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_raiz }
@@ -2557,7 +2557,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_estradas
 	icon = GFX_focus_PTX_pe_junta_estradas
-	x = 79
+	x = 62
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_fomento }
@@ -2579,7 +2579,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_cimento
 	icon = GFX_focus_PTX_pe_junta_cimento
-	x = 82
+	x = 64
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_fomento focus = PTX_pe_junta_greves }
@@ -2601,7 +2601,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_zona
 	icon = GFX_focus_PTX_pe_junta_zona
-	x = 86
+	x = 66
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_greves focus = PTX_pe_junta_familias }
@@ -2623,7 +2623,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_remessas
 	icon = GFX_focus_PTX_pe_junta_remessas
-	x = 89
+	x = 68
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_familias }
@@ -2646,7 +2646,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_precos
 	icon = GFX_focus_PTX_pe_junta_precos
-	x = 80
+	x = 63
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_estradas focus = PTX_pe_junta_cimento }
@@ -2668,7 +2668,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_turismo
 	icon = GFX_focus_PTX_pe_junta_turismo
-	x = 84
+	x = 65
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_cimento focus = PTX_pe_junta_zona }
@@ -2691,7 +2691,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_exportar
 	icon = GFX_focus_PTX_pe_junta_exportar
-	x = 88
+	x = 67
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_zona focus = PTX_pe_junta_remessas }
@@ -2715,7 +2715,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_siderurgia
 	icon = GFX_focus_PTX_pe_junta_siderurgia
-	x = 82
+	x = 64
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_precos focus = PTX_pe_junta_turismo }
@@ -2738,7 +2738,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_bairros
 	icon = GFX_focus_PTX_pe_junta_bairros
-	x = 86
+	x = 66
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_turismo focus = PTX_pe_junta_exportar }
@@ -2767,7 +2767,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_junta_balanco
 	icon = GFX_focus_PTX_pe_junta_balanco
-	x = 84
+	x = 65
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pe_junta_siderurgia }
@@ -2800,7 +2800,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_raiz
 	icon = GFX_focus_PTX_pm_junta_raiz
-	x = 97
+	x = 74
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -2825,7 +2825,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_brio
 	icon = GFX_focus_PTX_pm_junta_brio
-	x = 93
+	x = 72
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_raiz }
@@ -2846,7 +2846,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_smo
 	icon = GFX_focus_PTX_pm_junta_smo
-	x = 97
+	x = 74
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_raiz }
@@ -2868,7 +2868,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_informacoes
 	icon = GFX_focus_PTX_pm_junta_informacoes
-	x = 101
+	x = 76
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_raiz }
@@ -2890,7 +2890,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_comandos
 	icon = GFX_focus_PTX_pm_junta_comandos
-	x = 92
+	x = 71
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_brio }
@@ -2911,7 +2911,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_manual
 	icon = GFX_focus_PTX_pm_junta_manual
-	x = 95
+	x = 73
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_brio focus = PTX_pm_junta_smo }
@@ -2932,7 +2932,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_chaimite
 	icon = GFX_focus_PTX_pm_junta_chaimite
-	x = 99
+	x = 75
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_smo focus = PTX_pm_junta_informacoes }
@@ -2954,7 +2954,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_alverca
 	icon = GFX_focus_PTX_pm_junta_alverca
-	x = 102
+	x = 77
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_informacoes }
@@ -2975,7 +2975,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_raia
 	icon = GFX_focus_PTX_pm_junta_raia
-	x = 93
+	x = 72
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_comandos focus = PTX_pm_junta_manual }
@@ -2996,7 +2996,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_escola
 	icon = GFX_focus_PTX_pm_junta_escola
-	x = 97
+	x = 74
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_manual focus = PTX_pm_junta_chaimite }
@@ -3018,7 +3018,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_marinha
 	icon = GFX_focus_PTX_pm_junta_marinha
-	x = 101
+	x = 76
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_chaimite focus = PTX_pm_junta_alverca }
@@ -3040,7 +3040,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_profissional
 	icon = GFX_focus_PTX_pm_junta_profissional
-	x = 95
+	x = 73
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_raia focus = PTX_pm_junta_escola }
@@ -3069,7 +3069,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_massas
 	icon = GFX_focus_PTX_pm_junta_massas
-	x = 99
+	x = 75
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_escola focus = PTX_pm_junta_marinha }
@@ -3099,7 +3099,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_junta_parada
 	icon = GFX_focus_PTX_pm_junta_parada
-	x = 97
+	x = 74
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pm_junta_profissional focus = PTX_pm_junta_massas }
@@ -3121,7 +3121,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_raiz
 	icon = GFX_focus_PTX_pe_rei_raiz
-	x = 84
+	x = 65
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -3145,7 +3145,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_caminho
 	icon = GFX_focus_PTX_pe_rei_caminho
-	x = 80
+	x = 63
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_raiz }
@@ -3168,7 +3168,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_douro
 	icon = GFX_focus_PTX_pe_rei_douro
-	x = 84
+	x = 65
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_raiz }
@@ -3191,7 +3191,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_palacios
 	icon = GFX_focus_PTX_pe_rei_palacios
-	x = 88
+	x = 67
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_raiz }
@@ -3214,7 +3214,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_misericordias
 	icon = GFX_focus_PTX_pe_rei_misericordias
-	x = 79
+	x = 62
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_caminho }
@@ -3238,7 +3238,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_morgados
 	icon = GFX_focus_PTX_pe_rei_morgados
-	x = 82
+	x = 64
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_caminho focus = PTX_pe_rei_douro }
@@ -3261,7 +3261,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_bolsa
 	icon = GFX_focus_PTX_pe_rei_bolsa
-	x = 86
+	x = 66
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_douro focus = PTX_pe_rei_palacios }
@@ -3283,7 +3283,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_methuen
 	icon = GFX_focus_PTX_pe_rei_methuen
-	x = 89
+	x = 68
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_palacios }
@@ -3306,7 +3306,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_oceano
 	icon = GFX_focus_PTX_pe_rei_oceano
-	x = 80
+	x = 63
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_misericordias focus = PTX_pe_rei_morgados }
@@ -3329,7 +3329,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_concelhos
 	icon = GFX_focus_PTX_pe_rei_concelhos
-	x = 84
+	x = 65
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_morgados focus = PTX_pe_rei_bolsa }
@@ -3358,7 +3358,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_lotaria
 	icon = GFX_focus_PTX_pe_rei_lotaria
-	x = 88
+	x = 67
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_bolsa focus = PTX_pe_rei_methuen }
@@ -3381,7 +3381,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_fomento
 	icon = GFX_focus_PTX_pe_rei_fomento
-	x = 82
+	x = 64
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_oceano focus = PTX_pe_rei_concelhos }
@@ -3406,7 +3406,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_marca
 	icon = GFX_focus_PTX_pe_rei_marca
-	x = 86
+	x = 66
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_concelhos focus = PTX_pe_rei_lotaria }
@@ -3430,7 +3430,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pe_rei_reinado
 	icon = GFX_focus_PTX_pe_rei_reinado
-	x = 84
+	x = 65
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pe_rei_fomento }
@@ -3461,7 +3461,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_raiz
 	icon = GFX_focus_PTX_pm_rei_raiz
-	x = 97
+	x = 74
 	y = 0
 	cost = 5
 	allow_branch = {
@@ -3485,7 +3485,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_archeiros
 	icon = GFX_focus_PTX_pm_rei_archeiros
-	x = 93
+	x = 72
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_raiz }
@@ -3507,7 +3507,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_lippe
 	icon = GFX_focus_PTX_pm_rei_lippe
-	x = 97
+	x = 74
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_raiz }
@@ -3528,7 +3528,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_lanceiros
 	icon = GFX_focus_PTX_pm_rei_lanceiros
-	x = 101
+	x = 76
 	y = 1
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_raiz }
@@ -3549,7 +3549,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_cacadores
 	icon = GFX_focus_PTX_pm_rei_cacadores
-	x = 92
+	x = 71
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_archeiros }
@@ -3570,7 +3570,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_academia
 	icon = GFX_focus_PTX_pm_rei_academia
-	x = 95
+	x = 73
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_archeiros focus = PTX_pm_rei_lippe }
@@ -3592,7 +3592,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_armada
 	icon = GFX_focus_PTX_pm_rei_armada
-	x = 99
+	x = 75
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_lippe focus = PTX_pm_rei_lanceiros }
@@ -3613,7 +3613,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_torres
 	icon = GFX_focus_PTX_pm_rei_torres
-	x = 102
+	x = 77
 	y = 2
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_lanceiros }
@@ -3634,7 +3634,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_voluntarios
 	icon = GFX_focus_PTX_pm_rei_voluntarios
-	x = 93
+	x = 72
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_cacadores focus = PTX_pm_rei_academia }
@@ -3655,7 +3655,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_britanicos
 	icon = GFX_focus_PTX_pm_rei_britanicos
-	x = 97
+	x = 74
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_academia focus = PTX_pm_rei_armada }
@@ -3676,7 +3676,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_ceu
 	icon = GFX_focus_PTX_pm_rei_ceu
-	x = 101
+	x = 76
 	y = 3
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_armada focus = PTX_pm_rei_torres }
@@ -3697,7 +3697,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_alianca
 	icon = GFX_focus_PTX_pm_rei_alianca
-	x = 95
+	x = 73
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_voluntarios focus = PTX_pm_rei_britanicos }
@@ -3727,7 +3727,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_proprio
 	icon = GFX_focus_PTX_pm_rei_proprio
-	x = 99
+	x = 75
 	y = 4
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_britanicos focus = PTX_pm_rei_ceu }
@@ -3757,7 +3757,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_pm_rei_galos
 	icon = GFX_focus_PTX_pm_rei_galos
-	x = 97
+	x = 74
 	y = 5
 	cost = 5
 	prerequisite = { focus = PTX_pm_rei_alianca focus = PTX_pm_rei_proprio }
@@ -3780,7 +3780,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_raiz
 	icon = GFX_focus_PTX_x_ultramar_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -3859,7 +3859,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_cartaz
 	icon = GFX_focus_PTX_x_ultramar_cartaz
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_raiz }
@@ -3880,7 +3880,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_agencia
 	icon = GFX_focus_PTX_x_ultramar_agencia
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_raiz }
@@ -3900,7 +3900,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_frota
 	icon = GFX_focus_PTX_x_ultramar_frota
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_raiz }
@@ -3920,7 +3920,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_casa
 	icon = GFX_focus_PTX_x_ultramar_casa
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_cartaz }
@@ -3942,7 +3942,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_cabinda
 	icon = GFX_focus_PTX_x_ultramar_cabinda
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_cartaz focus = PTX_x_ultramar_agencia }
@@ -3984,7 +3984,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_bissau
 	icon = GFX_focus_PTX_x_ultramar_bissau
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_agencia focus = PTX_x_ultramar_frota }
@@ -4029,7 +4029,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_onu
 	icon = GFX_focus_PTX_x_ultramar_onu
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_frota }
@@ -4049,7 +4049,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_luanda
 	icon = GFX_focus_PTX_x_ultramar_luanda
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_casa focus = PTX_x_ultramar_cabinda }
@@ -4088,7 +4088,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_maes
 	icon = GFX_focus_PTX_x_ultramar_maes
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_cabinda focus = PTX_x_ultramar_bissau }
@@ -4109,7 +4109,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_beira
 	icon = GFX_focus_PTX_x_ultramar_beira
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_bissau focus = PTX_x_ultramar_onu }
@@ -4155,7 +4155,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_treze
 	icon = GFX_focus_PTX_x_ultramar_treze
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_luanda focus = PTX_x_ultramar_maes }
@@ -4180,7 +4180,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_autonomia
 	icon = GFX_focus_PTX_x_ultramar_autonomia
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_maes focus = PTX_x_ultramar_beira }
@@ -4203,7 +4203,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_ultramar_ultimo
 	icon = GFX_focus_PTX_x_ultramar_ultimo
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_ultramar_treze focus = PTX_x_ultramar_autonomia }
@@ -4232,7 +4232,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_raiz
 	icon = GFX_focus_PTX_x_lusiada_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -4255,7 +4255,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_texto
 	icon = GFX_focus_PTX_x_lusiada_texto
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_raiz }
@@ -4277,7 +4277,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_luanda
 	icon = GFX_focus_PTX_x_lusiada_luanda
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_raiz }
@@ -4309,7 +4309,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_maputo
 	icon = GFX_focus_PTX_x_lusiada_maputo
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_raiz }
@@ -4341,7 +4341,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_comandos
 	icon = GFX_focus_PTX_x_lusiada_comandos
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_texto }
@@ -4362,7 +4362,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_bissau
 	icon = GFX_focus_PTX_x_lusiada_bissau
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_texto focus = PTX_x_lusiada_luanda }
@@ -4394,7 +4394,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_brasilia
 	icon = GFX_focus_PTX_x_lusiada_brasilia
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_luanda focus = PTX_x_lusiada_maputo }
@@ -4426,7 +4426,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_moeda
 	icon = GFX_focus_PTX_x_lusiada_moeda
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_maputo }
@@ -4448,7 +4448,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_senado
 	icon = GFX_focus_PTX_x_lusiada_senado
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_comandos focus = PTX_x_lusiada_bissau }
@@ -4469,7 +4469,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_escola
 	icon = GFX_focus_PTX_x_lusiada_escola
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_bissau focus = PTX_x_lusiada_brasilia }
@@ -4490,7 +4490,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_radio
 	icon = GFX_focus_PTX_x_lusiada_radio
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_brasilia focus = PTX_x_lusiada_moeda }
@@ -4511,7 +4511,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_iguais
 	icon = GFX_focus_PTX_x_lusiada_iguais
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_senado focus = PTX_x_lusiada_escola }
@@ -4534,7 +4534,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_sede
 	icon = GFX_focus_PTX_x_lusiada_sede
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_escola focus = PTX_x_lusiada_radio }
@@ -4558,7 +4558,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_lusiada_federacao
 	icon = GFX_focus_PTX_x_lusiada_federacao
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_lusiada_iguais focus = PTX_x_lusiada_sede }
@@ -4603,7 +4603,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_raiz
 	icon = GFX_focus_PTX_x_reinounido_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -4626,7 +4626,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_corte
 	icon = GFX_focus_PTX_x_reinounido_corte
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_raiz }
@@ -4646,7 +4646,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_comunidade
 	icon = GFX_focus_PTX_x_reinounido_comunidade
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_raiz }
@@ -4666,7 +4666,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_cafe
 	icon = GFX_focus_PTX_x_reinounido_cafe
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_raiz }
@@ -4688,7 +4688,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_ipiranga
 	icon = GFX_focus_PTX_x_reinounido_ipiranga
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_corte }
@@ -4720,7 +4720,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_desculpa
 	icon = GFX_focus_PTX_x_reinounido_desculpa
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_corte focus = PTX_x_reinounido_comunidade }
@@ -4796,7 +4796,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_ultimato
 	icon = GFX_focus_PTX_x_reinounido_ultimato
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_comunidade focus = PTX_x_reinounido_cafe }
@@ -4817,7 +4817,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_esquadra
 	icon = GFX_focus_PTX_x_reinounido_esquadra
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_cafe }
@@ -4837,7 +4837,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_africa
 	icon = GFX_focus_PTX_x_reinounido_africa
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_ipiranga focus = PTX_x_reinounido_desculpa }
@@ -4880,7 +4880,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_jogos
 	icon = GFX_focus_PTX_x_reinounido_jogos
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_desculpa focus = PTX_x_reinounido_ultimato }
@@ -4901,7 +4901,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_lingua
 	icon = GFX_focus_PTX_x_reinounido_lingua
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_ultimato focus = PTX_x_reinounido_esquadra }
@@ -4923,7 +4923,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_simbolo
 	icon = GFX_focus_PTX_x_reinounido_simbolo
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_africa focus = PTX_x_reinounido_jogos }
@@ -4946,7 +4946,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_uniao
 	icon = GFX_focus_PTX_x_reinounido_uniao
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_jogos focus = PTX_x_reinounido_lingua }
@@ -4970,7 +4970,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_reinounido_reino
 	icon = GFX_focus_PTX_x_reinounido_reino
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_reinounido_simbolo focus = PTX_x_reinounido_uniao }
@@ -5016,7 +5016,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_raiz
 	icon = GFX_focus_PTX_x_quintoimp_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -5040,7 +5040,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_ceuta
 	icon = GFX_focus_PTX_x_quintoimp_ceuta
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_raiz }
@@ -5076,7 +5076,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_elefante
 	icon = GFX_focus_PTX_x_quintoimp_elefante
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_raiz }
@@ -5097,7 +5097,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_goa
 	icon = GFX_focus_PTX_x_quintoimp_goa
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_raiz }
@@ -5121,7 +5121,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_joao
 	icon = GFX_focus_PTX_x_quintoimp_joao
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_ceuta }
@@ -5158,7 +5158,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_fortes
 	icon = GFX_focus_PTX_x_quintoimp_fortes
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_ceuta focus = PTX_x_quintoimp_elefante }
@@ -5178,7 +5178,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_nagasaqui
 	icon = GFX_focus_PTX_x_quintoimp_nagasaqui
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_elefante focus = PTX_x_quintoimp_goa }
@@ -5216,7 +5216,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_marrocos
 	icon = GFX_focus_PTX_x_quintoimp_marrocos
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_goa }
@@ -5255,7 +5255,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_naus
 	icon = GFX_focus_PTX_x_quintoimp_naus
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_joao focus = PTX_x_quintoimp_fortes }
@@ -5277,7 +5277,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_lingua
 	icon = GFX_focus_PTX_x_quintoimp_lingua
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_fortes focus = PTX_x_quintoimp_nagasaqui }
@@ -5300,7 +5300,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_bandarra
 	icon = GFX_focus_PTX_x_quintoimp_bandarra
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_nagasaqui focus = PTX_x_quintoimp_marrocos }
@@ -5321,7 +5321,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_espirito
 	icon = GFX_focus_PTX_x_quintoimp_espirito
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_naus focus = PTX_x_quintoimp_lingua }
@@ -5345,7 +5345,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_espada
 	icon = GFX_focus_PTX_x_quintoimp_espada
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_lingua focus = PTX_x_quintoimp_bandarra }
@@ -5383,7 +5383,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_quintoimp_mapa
 	icon = GFX_focus_PTX_x_quintoimp_mapa
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_quintoimp_espirito focus = PTX_x_quintoimp_espada }
@@ -5412,7 +5412,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_raiz
 	icon = GFX_focus_PTX_x_internacional_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -5435,7 +5435,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_radio
 	icon = GFX_focus_PTX_x_internacional_radio
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_raiz }
@@ -5456,7 +5456,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_quadros
 	icon = GFX_focus_PTX_x_internacional_quadros
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_raiz }
@@ -5478,7 +5478,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_havana
 	icon = GFX_focus_PTX_x_internacional_havana
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_raiz }
@@ -5515,7 +5515,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_novembro
 	icon = GFX_focus_PTX_x_internacional_novembro
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_radio }
@@ -5587,7 +5587,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_estiva
 	icon = GFX_focus_PTX_x_internacional_estiva
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_radio focus = PTX_x_internacional_quadros }
@@ -5609,7 +5609,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_vigo
 	icon = GFX_focus_PTX_x_internacional_vigo
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_quadros focus = PTX_x_internacional_havana }
@@ -5656,7 +5656,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_brigada
 	icon = GFX_focus_PTX_x_internacional_brigada
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_havana }
@@ -5677,7 +5677,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_paris
 	icon = GFX_focus_PTX_x_internacional_paris
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_novembro focus = PTX_x_internacional_estiva }
@@ -5712,7 +5712,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_bissau
 	icon = GFX_focus_PTX_x_internacional_bissau
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_estiva focus = PTX_x_internacional_vigo }
@@ -5761,7 +5761,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_cinema
 	icon = GFX_focus_PTX_x_internacional_cinema
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_vigo focus = PTX_x_internacional_brigada }
@@ -5782,7 +5782,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_urnas
 	icon = GFX_focus_PTX_x_internacional_urnas
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_paris focus = PTX_x_internacional_bissau }
@@ -5855,7 +5855,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_armas
 	icon = GFX_focus_PTX_x_internacional_armas
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_bissau focus = PTX_x_internacional_cinema }
@@ -5894,7 +5894,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_internacional_congresso
 	icon = GFX_focus_PTX_x_internacional_congresso
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_internacional_urnas focus = PTX_x_internacional_armas }
@@ -5924,7 +5924,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_raiz
 	icon = GFX_focus_PTX_x_exporta_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -5949,7 +5949,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_sartre
 	icon = GFX_focus_PTX_x_exporta_sartre
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_raiz }
@@ -5971,7 +5971,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_enxada
 	icon = GFX_focus_PTX_x_exporta_enxada
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_raiz }
@@ -5993,7 +5993,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_cartazes
 	icon = GFX_focus_PTX_x_exporta_cartazes
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_raiz }
@@ -6014,7 +6014,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_renascenca
 	icon = GFX_focus_PTX_x_exporta_renascenca
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_sartre }
@@ -6035,7 +6035,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_marinaleda
 	icon = GFX_focus_PTX_x_exporta_marinaleda
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_sartre focus = PTX_x_exporta_enxada }
@@ -6070,7 +6070,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_atenas
 	icon = GFX_focus_PTX_x_exporta_atenas
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_enxada focus = PTX_x_exporta_cartazes }
@@ -6117,7 +6117,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_chiapas
 	icon = GFX_focus_PTX_x_exporta_chiapas
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_cartazes }
@@ -6154,7 +6154,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_barcos
 	icon = GFX_focus_PTX_x_exporta_barcos
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_renascenca focus = PTX_x_exporta_marinaleda }
@@ -6176,7 +6176,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_raia
 	icon = GFX_focus_PTX_x_exporta_raia
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_marinaleda focus = PTX_x_exporta_atenas }
@@ -6203,7 +6203,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_festival
 	icon = GFX_focus_PTX_x_exporta_festival
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_atenas focus = PTX_x_exporta_chiapas }
@@ -6224,7 +6224,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_exemplo
 	icon = GFX_focus_PTX_x_exporta_exemplo
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_barcos focus = PTX_x_exporta_raia }
@@ -6247,7 +6247,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_empurrao
 	icon = GFX_focus_PTX_x_exporta_empurrao
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_raia focus = PTX_x_exporta_festival }
@@ -6298,7 +6298,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_exporta_abril
 	icon = GFX_focus_PTX_x_exporta_abril
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_exporta_exemplo focus = PTX_x_exporta_empurrao }
@@ -6328,7 +6328,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_raiz
 	icon = GFX_focus_PTX_x_atl_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -6351,7 +6351,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_viena
 	icon = GFX_focus_PTX_x_atl_viena
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_raiz }
@@ -6372,7 +6372,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_plataforma
 	icon = GFX_focus_PTX_x_atl_plataforma
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_raiz }
@@ -6393,7 +6393,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_selvagens
 	icon = GFX_focus_PTX_x_atl_selvagens
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_raiz }
@@ -6429,7 +6429,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_passaportes
 	icon = GFX_focus_PTX_x_atl_passaportes
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_viena }
@@ -6451,7 +6451,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_ponte
 	icon = GFX_focus_PTX_x_atl_ponte
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_viena focus = PTX_x_atl_plataforma }
@@ -6471,7 +6471,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_lajes
 	icon = GFX_focus_PTX_x_atl_lajes
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_plataforma focus = PTX_x_atl_selvagens }
@@ -6492,7 +6492,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_guine
 	icon = GFX_focus_PTX_x_atl_guine
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_selvagens }
@@ -6542,7 +6542,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_nota
 	icon = GFX_focus_PTX_x_atl_nota
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_passaportes focus = PTX_x_atl_ponte }
@@ -6575,7 +6575,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_cabo
 	icon = GFX_focus_PTX_x_atl_cabo
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_ponte focus = PTX_x_atl_lajes }
@@ -6598,7 +6598,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_cartas
 	icon = GFX_focus_PTX_x_atl_cartas
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_lajes focus = PTX_x_atl_guine }
@@ -6620,7 +6620,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_haia
 	icon = GFX_focus_PTX_x_atl_haia
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_nota focus = PTX_x_atl_cabo }
@@ -6642,7 +6642,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_elvas
 	icon = GFX_focus_PTX_x_atl_elvas
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_cabo focus = PTX_x_atl_cartas }
@@ -6682,7 +6682,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_atl_oceano
 	icon = GFX_focus_PTX_x_atl_oceano
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_atl_haia focus = PTX_x_atl_elvas }
@@ -6713,7 +6713,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_raiz
 	icon = GFX_focus_PTX_x_cplp_raiz
-	x = 30
+	x = 56
 	y = 0
 	cost = 6
 	allow_branch = {
@@ -6791,7 +6791,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_mobilidade
 	icon = GFX_focus_PTX_x_cplp_mobilidade
-	x = 26
+	x = 54
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_raiz }
@@ -6814,7 +6814,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_timor
 	icon = GFX_focus_PTX_x_cplp_timor
-	x = 30
+	x = 56
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_raiz }
@@ -6836,7 +6836,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_clima
 	icon = GFX_focus_PTX_x_cplp_clima
-	x = 34
+	x = 58
 	y = 1
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_raiz }
@@ -6859,7 +6859,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_cabo
 	icon = GFX_focus_PTX_x_cplp_cabo
-	x = 25
+	x = 53
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_mobilidade }
@@ -6882,7 +6882,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_delgado
 	icon = GFX_focus_PTX_x_cplp_delgado
-	x = 28
+	x = 55
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_mobilidade focus = PTX_x_cplp_timor }
@@ -6919,7 +6919,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_museus
 	icon = GFX_focus_PTX_x_cplp_museus
-	x = 32
+	x = 57
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_timor focus = PTX_x_cplp_clima }
@@ -6983,7 +6983,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_hospitais
 	icon = GFX_focus_PTX_x_cplp_hospitais
-	x = 35
+	x = 59
 	y = 2
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_clima }
@@ -7004,7 +7004,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_erasmus
 	icon = GFX_focus_PTX_x_cplp_erasmus
-	x = 26
+	x = 54
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_cabo focus = PTX_x_cplp_delgado }
@@ -7026,7 +7026,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_banco
 	icon = GFX_focus_PTX_x_cplp_banco
-	x = 30
+	x = 56
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_delgado focus = PTX_x_cplp_museus }
@@ -7048,7 +7048,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_presidencias
 	icon = GFX_focus_PTX_x_cplp_presidencias
-	x = 34
+	x = 58
 	y = 3
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_museus focus = PTX_x_cplp_hospitais }
@@ -7068,7 +7068,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_bruxelas
 	icon = GFX_focus_PTX_x_cplp_bruxelas
-	x = 28
+	x = 55
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_erasmus focus = PTX_x_cplp_banco }
@@ -7092,7 +7092,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_eixo
 	icon = GFX_focus_PTX_x_cplp_eixo
-	x = 32
+	x = 57
 	y = 4
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_banco focus = PTX_x_cplp_presidencias }
@@ -7131,7 +7131,7 @@ shared_focus = {
 shared_focus = {
 	id = PTX_x_cplp_casa
 	icon = GFX_focus_PTX_x_cplp_casa
-	x = 30
+	x = 56
 	y = 5
 	cost = 6
 	prerequisite = { focus = PTX_x_cplp_bruxelas focus = PTX_x_cplp_eixo }

@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_segundo_prec
 		icon = GFX_focus_PTX_pp_segundo_prec
-		x = 12
+		x = 7
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -185,7 +185,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_comissoes
 		icon = GFX_focus_PTX_pp_comissoes
-		x = 4
+		x = 3
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_pp_segundo_prec }
@@ -203,7 +203,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_banca
 		icon = GFX_focus_PTX_pp_banca
-		x = 9
+		x = 6
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_pp_segundo_prec }
@@ -222,7 +222,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_terra
 		icon = GFX_focus_PTX_pp_terra
-		x = 15
+		x = 9
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_pp_segundo_prec }
@@ -240,7 +240,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_conselho
 		icon = GFX_focus_PTX_pp_conselho
-		x = 20
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_pp_segundo_prec }
@@ -275,7 +275,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_controlo_operario
 		icon = GFX_focus_PTX_pp_controlo_operario
-		x = 6
+		x = 4
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_pp_comissoes focus = PTX_pp_banca }
@@ -293,7 +293,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_cooperativas
 		icon = GFX_focus_PTX_pp_cooperativas
-		x = 13
+		x = 8
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_pp_banca focus = PTX_pp_terra }
@@ -314,7 +314,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_suv
 		icon = GFX_focus_PTX_pp_suv
-		x = 17
+		x = 10
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_pp_terra focus = PTX_pp_conselho }
@@ -332,7 +332,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_saal
 		icon = GFX_focus_PTX_pp_saal
-		x = 9
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pp_banca }
@@ -357,7 +357,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_dinamizacao
 		icon = GFX_focus_PTX_pp_dinamizacao
-		x = 21
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_pp_conselho }
@@ -383,7 +383,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_onze_marco
 		icon = GFX_focus_PTX_pp_onze_marco
-		x = 4
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pp_assembleias focus = PTX_pp_controlo_operario }
@@ -403,7 +403,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_renascenca
 		icon = GFX_focus_PTX_pp_renascenca
-		x = 8
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pp_controlo_operario focus = PTX_pp_saal }
@@ -421,7 +421,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_verao_quente
 		icon = GFX_focus_PTX_pp_verao_quente
-		x = 13
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pp_saal focus = PTX_pp_cooperativas focus = PTX_pp_suv }
@@ -439,7 +439,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_cerco
 		icon = GFX_focus_PTX_pp_cerco
-		x = 19
+		x = 12
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_pp_suv focus = PTX_pp_dinamizacao }
@@ -457,7 +457,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_rede
 		icon = GFX_focus_PTX_pp_rede
-		x = 9
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_pp_verao_quente }
@@ -476,7 +476,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_fp25_nao
 		icon = GFX_focus_PTX_pp_fp25_nao
-		x = 15
+		x = 8
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_pp_verao_quente }
@@ -495,7 +495,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_fp25_sim
 		icon = GFX_focus_PTX_pp_fp25_sim
-		x = 18
+		x = 10
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_pp_verao_quente }
@@ -516,7 +516,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_novembro
 		icon = GFX_focus_PTX_pp_novembro
-		x = 12
+		x = 8
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_pp_rede }
@@ -534,7 +534,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_quem_manda
 		icon = GFX_focus_PTX_pp_quem_manda
-		x = 12
+		x = 8
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_pp_novembro }
@@ -550,7 +550,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_d_cunhal
 		icon = GFX_focus_PTX_pp_d_cunhal
-		x = 7
+		x = 6
 		y = 7
 		cost = 7
 		prerequisite = { focus = PTX_pp_quem_manda }
@@ -567,7 +567,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_d_otelo
 		icon = GFX_focus_PTX_pp_d_otelo
-		x = 12
+		x = 8
 		y = 7
 		cost = 7
 		prerequisite = { focus = PTX_pp_quem_manda }
@@ -584,7 +584,7 @@ focus_tree = {
 	focus = {
 		id = PTX_pp_d_mrpp
 		icon = GFX_focus_PTX_pp_d_mrpp
-		x = 17
+		x = 10
 		y = 7
 		cost = 7
 		prerequisite = { focus = PTX_pp_quem_manda }

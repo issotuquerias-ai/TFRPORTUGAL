@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_raiz
 		icon = GFX_focus_PTX_fs_raiz
-		x = 10
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -183,7 +183,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_autarcia
 		icon = GFX_focus_PTX_fs_autarcia
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fs_raiz }
@@ -204,7 +204,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_muralha
 		icon = GFX_focus_PTX_fs_muralha
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fs_raiz }
@@ -222,7 +222,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_retrato
 		icon = GFX_focus_PTX_fs_retrato
-		x = 13
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fs_raiz }
@@ -239,7 +239,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_juventude
 		icon = GFX_focus_PTX_fs_juventude
-		x = 18
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fs_raiz }
@@ -258,7 +258,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_mercado_negro
 		icon = GFX_focus_PTX_fs_mercado_negro
-		x = 5
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fs_autarcia focus = PTX_fs_muralha }
@@ -278,7 +278,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_cartas
 		icon = GFX_focus_PTX_fs_cartas
-		x = 11
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fs_muralha focus = PTX_fs_retrato }
@@ -296,7 +296,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_capitaes
 		icon = GFX_focus_PTX_fs_capitaes
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fs_retrato focus = PTX_fs_juventude }
@@ -314,7 +314,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_cadeira
 		icon = GFX_focus_PTX_fs_cadeira
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fs_mercado_negro focus = PTX_fs_cartas focus = PTX_fs_capitaes }
@@ -332,7 +332,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_silencio
 		icon = GFX_focus_PTX_fs_silencio
-		x = 6
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fs_cadeira }
@@ -349,7 +349,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_madrugada
 		icon = GFX_focus_PTX_fs_madrugada
-		x = 14
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fs_cadeira }
@@ -368,7 +368,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_fim
 		icon = GFX_focus_PTX_fs_fim
-		x = 10
+		x = 6
 		y = 5
 		cost = 10
 		prerequisite = { focus = PTX_fs_silencio }
@@ -409,7 +409,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fs_vimieiro
 		icon = GFX_focus_PTX_fs_vimieiro
-		x = 4
+		x = 2
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_fs_silencio }

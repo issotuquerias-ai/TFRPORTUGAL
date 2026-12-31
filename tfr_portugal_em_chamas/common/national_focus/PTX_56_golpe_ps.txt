@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_raiz
 		icon = GFX_focus_PTX_gps_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_decretos
 		icon = GFX_focus_PTX_gps_decretos
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gps_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_ordem
 		icon = GFX_focus_PTX_gps_ordem
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_decretos }
@@ -216,7 +216,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_tecnicos
 		icon = GFX_focus_PTX_gps_tecnicos
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_decretos }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_comunicacao
 		icon = GFX_focus_PTX_gps_comunicacao
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gps_ordem focus = PTX_gps_tecnicos }
@@ -252,7 +252,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_revisao
 		icon = GFX_focus_PTX_gps_revisao
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gps_comunicacao }
@@ -270,7 +270,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_madrid
 		icon = GFX_focus_PTX_gps_madrid
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gps_raiz }
@@ -286,7 +286,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_mercados
 		icon = GFX_focus_PTX_gps_mercados
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_madrid }
@@ -308,7 +308,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_entre_nos
 		icon = GFX_focus_PTX_gps_entre_nos
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_madrid }
@@ -327,7 +327,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_prr
 		icon = GFX_focus_PTX_gps_prr
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gps_mercados focus = PTX_gps_entre_nos }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_nato
 		icon = GFX_focus_PTX_gps_nato
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gps_prr }
@@ -362,7 +362,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_sns
 		icon = GFX_focus_PTX_gps_sns
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gps_raiz }
@@ -380,7 +380,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_casas
 		icon = GFX_focus_PTX_gps_casas
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_sns }
@@ -401,7 +401,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_salarios
 		icon = GFX_focus_PTX_gps_salarios
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_sns }
@@ -461,7 +461,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_iberia
 		icon = GFX_focus_PTX_gps_iberia
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gps_raiz }
@@ -493,7 +493,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_mercado
 		icon = GFX_focus_PTX_gps_mercado
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_iberia }
@@ -512,7 +512,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_exercito
 		icon = GFX_focus_PTX_gps_exercito
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gps_iberia }
@@ -529,7 +529,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_referendo
 		icon = GFX_focus_PTX_gps_referendo
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gps_mercado focus = PTX_gps_exercito }
@@ -546,7 +546,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_federacao
 		icon = GFX_focus_PTX_gps_federacao
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gps_referendo }
@@ -580,7 +580,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_europa
 		icon = GFX_focus_PTX_gps_europa
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gps_referendo }
@@ -597,7 +597,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gps_fim
 		icon = GFX_focus_PTX_gps_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gps_revisao }

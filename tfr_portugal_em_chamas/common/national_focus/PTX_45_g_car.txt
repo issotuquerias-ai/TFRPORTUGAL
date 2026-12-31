@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -26,7 +26,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_raiz
 		icon = GFX_focus_PTX_g_car_raiz
-		x = 2
+		x = 1
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -44,7 +44,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_goma
 		icon = GFX_focus_PTX_g_car_goma
-		x = 6
+		x = 3
 		y = 0
 		cost = 4
 		prerequisite = { focus = PTX_g_car_raiz }
@@ -65,7 +65,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_vigias
 		icon = GFX_focus_PTX_g_car_vigias
-		x = 10
+		x = 5
 		y = 0
 		cost = 4
 		prerequisite = { focus = PTX_g_car_goma }
@@ -82,7 +82,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_fardos
 		icon = GFX_focus_PTX_g_car_fardos
-		x = 14
+		x = 7
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_g_car_vigias }
@@ -100,7 +100,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_lavar
 		icon = GFX_focus_PTX_g_car_lavar
-		x = 18
+		x = 9
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_g_car_fardos }
@@ -118,7 +118,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_comprar
 		icon = GFX_focus_PTX_g_car_comprar
-		x = 18
+		x = 9
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_car_lavar }
@@ -143,7 +143,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_motores
 		icon = GFX_focus_PTX_g_car_motores
-		x = 14
+		x = 7
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_car_comprar }
@@ -160,7 +160,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_armas_car
 		icon = GFX_focus_PTX_g_car_armas_car
-		x = 10
+		x = 5
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_car_motores }
@@ -185,7 +185,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_quinta
 		icon = GFX_focus_PTX_g_car_quinta
-		x = 6
+		x = 3
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_car_armas_car }
@@ -203,7 +203,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_hoteis
 		icon = GFX_focus_PTX_g_car_hoteis
-		x = 2
+		x = 1
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_car_quinta }
@@ -221,7 +221,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_gnr_car
 		icon = GFX_focus_PTX_g_car_gnr_car
-		x = 2
+		x = 1
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_g_car_hoteis }
@@ -246,7 +246,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_sic
 		icon = GFX_focus_PTX_g_car_sic
-		x = 6
+		x = 3
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_g_car_gnr_car }
@@ -275,7 +275,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_mesa
 		icon = GFX_focus_PTX_g_car_mesa
-		x = 10
+		x = 5
 		y = 4
 		cost = 3
 		prerequisite = { focus = PTX_g_car_sic }
@@ -291,7 +291,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_conselho
 		icon = GFX_focus_PTX_g_car_conselho
-		x = 14
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_g_car_mesa }
@@ -312,7 +312,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_guerra
 		icon = GFX_focus_PTX_g_car_guerra
-		x = 10
+		x = 5
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_g_car_mesa }
@@ -332,7 +332,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_privada
 		icon = GFX_focus_PTX_g_car_privada
-		x = 18
+		x = 9
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_g_car_conselho }
@@ -366,7 +366,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_medo_car
 		icon = GFX_focus_PTX_g_car_medo_car
-		x = 6
+		x = 3
 		y = 5
 		cost = 4
 		prerequisite = { focus = PTX_g_car_guerra }
@@ -391,7 +391,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_pescad
 		icon = GFX_focus_PTX_g_car_pescad
-		x = 2
+		x = 1
 		y = 5
 		cost = 4
 		prerequisite = { focus = PTX_g_car_medo_car focus = PTX_g_car_gnr_car }
@@ -424,7 +424,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_serra_car
 		icon = GFX_focus_PTX_g_car_serra_car
-		x = 2
+		x = 1
 		y = 6
 		cost = 4
 		prerequisite = { focus = PTX_g_car_pescad }
@@ -441,7 +441,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_subir
 		icon = GFX_focus_PTX_g_car_subir
-		x = 10
+		x = 5
 		y = 6
 		cost = 6
 		prerequisite = { focus = PTX_g_car_serra_car focus = PTX_g_car_privada }
@@ -460,7 +460,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_raiz
 		icon = GFX_focus_PTX_g_car_d_raiz
-		x = 32
+		x = 16
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -481,7 +481,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_casino
 		icon = GFX_focus_PTX_g_car_d_casino
-		x = 27
+		x = 13
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_raiz }
@@ -499,7 +499,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_min
 		icon = GFX_focus_PTX_g_car_d_min
-		x = 32
+		x = 16
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_raiz }
@@ -516,7 +516,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_bairro
 		icon = GFX_focus_PTX_g_car_d_bairro
-		x = 37
+		x = 20
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_raiz }
@@ -538,7 +538,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_legal
 		icon = GFX_focus_PTX_g_car_d_legal
-		x = 29
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_casino focus = PTX_g_car_d_min }
@@ -599,7 +599,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_preso
 		icon = GFX_focus_PTX_g_car_d_preso
-		x = 35
+		x = 18
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_min focus = PTX_g_car_d_bairro }
@@ -627,7 +627,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_porto
 		icon = GFX_focus_PTX_g_car_d_porto
-		x = 25
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_car_d_casino }
@@ -646,7 +646,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_d_fim
 		icon = GFX_focus_PTX_g_car_d_fim
-		x = 32
+		x = 15
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_g_car_d_legal focus = PTX_g_car_d_preso }
@@ -667,7 +667,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_p_quarta
 		icon = GFX_focus_PTX_g_car_p_quarta
-		x = 32
+		x = 15
 		y = 4
 		cost = 8
 		prerequisite = { focus = PTX_g_car_d_fim }
@@ -694,7 +694,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_raiz
 		icon = GFX_focus_PTX_g_car_m_raiz
-		x = 50
+		x = 25
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -713,7 +713,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_ketama
 		icon = GFX_focus_PTX_g_car_m_ketama
-		x = 45
+		x = 23
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_g_car_m_raiz }
@@ -754,7 +754,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_bissau
 		icon = GFX_focus_PTX_g_car_m_bissau
-		x = 50
+		x = 25
 		y = 1
 		cost = 6
 		prerequisite = { focus = PTX_g_car_m_raiz }
@@ -795,7 +795,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_praia
 		icon = GFX_focus_PTX_g_car_m_praia
-		x = 55
+		x = 27
 		y = 1
 		cost = 6
 		prerequisite = { focus = PTX_g_car_m_raiz }
@@ -836,7 +836,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_costa
 		icon = GFX_focus_PTX_g_car_m_costa
-		x = 47
+		x = 24
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_g_car_m_ketama focus = PTX_g_car_m_bissau }
@@ -876,7 +876,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_canarias
 		icon = GFX_focus_PTX_g_car_m_canarias
-		x = 53
+		x = 26
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_g_car_m_bissau focus = PTX_g_car_m_praia }
@@ -913,7 +913,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_car_m_fim
 		icon = GFX_focus_PTX_g_car_m_fim
-		x = 50
+		x = 25
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_g_car_m_costa focus = PTX_g_car_m_canarias }

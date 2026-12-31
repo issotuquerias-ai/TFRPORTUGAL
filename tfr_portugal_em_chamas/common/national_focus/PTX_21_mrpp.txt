@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_raiz
 		icon = GFX_focus_PTX_mr_raiz
-		x = 12
+		x = 6
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -187,7 +187,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_arnaldo
 		icon = GFX_focus_PTX_mr_arnaldo
-		x = 12
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_mr_raiz }
@@ -206,7 +206,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_murais
 		icon = GFX_focus_PTX_mr_murais
-		x = 4
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_mr_arnaldo }
@@ -225,7 +225,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_linha_negra
 		icon = GFX_focus_PTX_mr_linha_negra
-		x = 9
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_mr_arnaldo }
@@ -243,7 +243,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_social_fascistas
 		icon = GFX_focus_PTX_mr_social_fascistas
-		x = 15
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_mr_arnaldo }
@@ -261,7 +261,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_campo
 		icon = GFX_focus_PTX_mr_campo
-		x = 20
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_mr_arnaldo }
@@ -281,7 +281,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_luta_popular
 		icon = GFX_focus_PTX_mr_luta_popular
-		x = 6
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_mr_murais focus = PTX_mr_linha_negra }
@@ -298,7 +298,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_escolas_noturnas
 		icon = GFX_focus_PTX_mr_escolas_noturnas
-		x = 12
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_mr_linha_negra focus = PTX_mr_social_fascistas }
@@ -318,7 +318,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_comicio
 		icon = GFX_focus_PTX_mr_comicio
-		x = 18
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_mr_social_fascistas focus = PTX_mr_campo }
@@ -354,7 +354,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_fornos
 		icon = GFX_focus_PTX_mr_fornos
-		x = 9
+		x = 5
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_mr_luta_popular focus = PTX_mr_escolas_noturnas }
@@ -373,7 +373,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_autocritica
 		icon = GFX_focus_PTX_mr_autocritica
-		x = 15
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_mr_escolas_noturnas focus = PTX_mr_comicio }
@@ -394,7 +394,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_milicia_estudante
 		icon = GFX_focus_PTX_mr_milicia_estudante
-		x = 21
+		x = 9
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_mr_campo focus = PTX_mr_comicio }
@@ -412,7 +412,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_garcia
 		icon = GFX_focus_PTX_mr_garcia
-		x = 12
+		x = 5
 		y = 5
 		cost = 5
 		prerequisite = { focus = PTX_mr_fornos focus = PTX_mr_autocritica focus = PTX_mr_pequim }
@@ -430,7 +430,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_pensamento
 		icon = GFX_focus_PTX_mr_pensamento
-		x = 7
+		x = 5
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_mr_garcia }
@@ -449,7 +449,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_reeducar
 		icon = GFX_focus_PTX_mr_reeducar
-		x = 17
+		x = 7
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_mr_garcia focus = PTX_mr_milicia_estudante }
@@ -468,7 +468,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_republica_vermelha
 		icon = GFX_focus_PTX_mr_republica_vermelha
-		x = 12
+		x = 6
 		y = 7
 		cost = 5
 		prerequisite = { focus = PTX_mr_pensamento focus = PTX_mr_reeducar }
@@ -494,7 +494,7 @@ focus_tree = {
 	focus = {
 		id = PTX_mr_d_revolucao
 		icon = GFX_focus_PTX_mr_d_revolucao
-		x = 12
+		x = 6
 		y = 8
 		cost = 7
 		prerequisite = { focus = PTX_mr_republica_vermelha }

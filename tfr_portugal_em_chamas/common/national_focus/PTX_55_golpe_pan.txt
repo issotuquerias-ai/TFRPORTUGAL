@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_raiz
 		icon = GFX_focus_PTX_gpan_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_conselho
 		icon = GFX_focus_PTX_gpan_conselho
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpan_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_policia
 		icon = GFX_focus_PTX_gpan_policia
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_conselho }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_racionamento
 		icon = GFX_focus_PTX_gpan_racionamento
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_conselho }
@@ -233,7 +233,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_lei
 		icon = GFX_focus_PTX_gpan_lei
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpan_policia focus = PTX_gpan_racionamento }
@@ -250,7 +250,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_carta
 		icon = GFX_focus_PTX_gpan_carta
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpan_lei }
@@ -268,7 +268,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_berlim
 		icon = GFX_focus_PTX_gpan_berlim
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpan_raiz }
@@ -284,7 +284,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_fundos
 		icon = GFX_focus_PTX_gpan_fundos
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_berlim }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_sozinhos
 		icon = GFX_focus_PTX_gpan_sozinhos
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_berlim }
@@ -326,7 +326,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_pesca
 		icon = GFX_focus_PTX_gpan_pesca
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpan_fundos focus = PTX_gpan_sozinhos }
@@ -359,7 +359,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_selos
 		icon = GFX_focus_PTX_gpan_selos
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpan_pesca }
@@ -378,7 +378,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_touradas
 		icon = GFX_focus_PTX_gpan_touradas
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpan_raiz }
@@ -396,7 +396,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_pecuaria
 		icon = GFX_focus_PTX_gpan_pecuaria
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_touradas }
@@ -416,7 +416,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_floresta
 		icon = GFX_focus_PTX_gpan_floresta
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_touradas }
@@ -476,7 +476,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_santuario
 		icon = GFX_focus_PTX_gpan_santuario
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpan_raiz }
@@ -494,7 +494,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_embargo
 		icon = GFX_focus_PTX_gpan_embargo
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_santuario }
@@ -511,7 +511,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_coligacao
 		icon = GFX_focus_PTX_gpan_coligacao
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpan_santuario }
@@ -527,7 +527,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_plataforma
 		icon = GFX_focus_PTX_gpan_plataforma
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpan_embargo focus = PTX_gpan_coligacao }
@@ -544,7 +544,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_frota
 		icon = GFX_focus_PTX_gpan_frota
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpan_plataforma }
@@ -561,7 +561,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_cop
 		icon = GFX_focus_PTX_gpan_cop
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpan_plataforma }
@@ -578,7 +578,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpan_fim
 		icon = GFX_focus_PTX_gpan_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gpan_carta }

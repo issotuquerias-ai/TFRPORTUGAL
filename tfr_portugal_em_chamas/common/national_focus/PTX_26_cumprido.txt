@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_raiz
 		icon = GFX_focus_PTX_fc_raiz
-		x = 10
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_carris
 		icon = GFX_focus_PTX_fc_carris
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fc_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_emigrantes
 		icon = GFX_focus_PTX_fc_emigrantes
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fc_raiz }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_dividas_pagas
 		icon = GFX_focus_PTX_fc_dividas_pagas
-		x = 13
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fc_raiz }
@@ -242,7 +242,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_mar_limpo
 		icon = GFX_focus_PTX_fc_mar_limpo
-		x = 18
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_fc_raiz }
@@ -260,7 +260,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_mundial
 		icon = GFX_focus_PTX_fc_mundial
-		x = 4
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fc_carris focus = PTX_fc_emigrantes }
@@ -280,7 +280,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_nobel
 		icon = GFX_focus_PTX_fc_nobel
-		x = 10
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fc_emigrantes focus = PTX_fc_dividas_pagas }
@@ -300,7 +300,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_floresta
 		icon = GFX_focus_PTX_fc_floresta
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_fc_dividas_pagas focus = PTX_fc_mar_limpo }
@@ -324,7 +324,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_milagre
 		icon = GFX_focus_PTX_fc_milagre
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_fc_mundial focus = PTX_fc_nobel focus = PTX_fc_floresta }
@@ -342,7 +342,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_guimaraes
 		icon = GFX_focus_PTX_fc_guimaraes
-		x = 6
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fc_milagre }
@@ -359,7 +359,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_festa_final
 		icon = GFX_focus_PTX_fc_festa_final
-		x = 14
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_fc_milagre }
@@ -377,7 +377,7 @@ focus_tree = {
 	focus = {
 		id = PTX_fc_fim
 		icon = GFX_focus_PTX_fc_fim
-		x = 10
+		x = 5
 		y = 5
 		cost = 10
 		prerequisite = { focus = PTX_fc_guimaraes }

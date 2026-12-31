@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_constitucional
 		icon = GFX_focus_PTX_rs_constitucional
-		x = 12
+		x = 6
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -188,7 +188,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_carta1826
 		icon = GFX_focus_PTX_rc_carta1826
-		x = 4
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_constitucional }
@@ -205,7 +205,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_carta
 		icon = GFX_focus_PTX_rs_carta
-		x = 9
+		x = 5
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_rs_constitucional }
@@ -223,7 +223,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_casamentos
 		icon = GFX_focus_PTX_rs_casamentos
-		x = 15
+		x = 7
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_rs_constitucional }
@@ -240,7 +240,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_partido_monarquico
 		icon = GFX_focus_PTX_rc_partido_monarquico
-		x = 20
+		x = 9
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_constitucional }
@@ -259,7 +259,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_orcamento_real
 		icon = GFX_focus_PTX_rc_orcamento_real
-		x = 3
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rc_carta1826 focus = PTX_rs_carta }
@@ -278,7 +278,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_dom_pedro
 		icon = GFX_focus_PTX_rc_dom_pedro
-		x = 8
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rs_carta focus = PTX_rc_carta1826 }
@@ -296,7 +296,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_coroas_europa
 		icon = GFX_focus_PTX_rs_coroas_europa
-		x = 13
+		x = 6
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_rs_carta focus = PTX_rs_casamentos }
@@ -330,7 +330,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_infante
 		icon = GFX_focus_PTX_rc_infante
-		x = 18
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rs_casamentos focus = PTX_rc_partido_monarquico }
@@ -348,7 +348,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_brasil_casa
 		icon = GFX_focus_PTX_rc_brasil_casa
-		x = 22
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rc_partido_monarquico focus = PTX_rs_casamentos }
@@ -367,7 +367,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_premios
 		icon = GFX_focus_PTX_rc_premios
-		x = 6
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_rc_orcamento_real focus = PTX_rc_dom_pedro }
@@ -385,7 +385,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_porto_seguro
 		icon = GFX_focus_PTX_rc_porto_seguro
-		x = 11
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_rc_dom_pedro focus = PTX_rs_coroas_europa }
@@ -404,7 +404,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_crise_governo
 		icon = GFX_focus_PTX_rc_crise_governo
-		x = 16
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_rs_coroas_europa focus = PTX_rc_infante }
@@ -420,7 +420,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_exercito_real
 		icon = GFX_focus_PTX_rc_exercito_real
-		x = 21
+		x = 9
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_rc_infante focus = PTX_rc_brasil_casa }
@@ -439,7 +439,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_jubileu
 		icon = GFX_focus_PTX_rc_jubileu
-		x = 12
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_rc_premios focus = PTX_rc_porto_seguro focus = PTX_rc_crise_governo focus = PTX_rc_exercito_real }
@@ -465,7 +465,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_d_cumprido
 		icon = GFX_focus_PTX_rc_d_cumprido
-		x = 9
+		x = 5
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_rc_jubileu }
@@ -482,7 +482,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rc_d_mundo
 		icon = GFX_focus_PTX_rc_d_mundo
-		x = 15
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_rc_jubileu }

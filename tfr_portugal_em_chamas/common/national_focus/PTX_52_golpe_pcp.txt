@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_raiz
 		icon = GFX_focus_PTX_gpcp_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -182,7 +182,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_comites
 		icon = GFX_focus_PTX_gpcp_comites
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_imprensa
 		icon = GFX_focus_PTX_gpcp_imprensa
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_comites }
@@ -219,7 +219,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_chefias
 		icon = GFX_focus_PTX_gpcp_chefias
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_comites }
@@ -237,7 +237,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_lei
 		icon = GFX_focus_PTX_gpcp_lei
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_imprensa focus = PTX_gpcp_chefias }
@@ -255,7 +255,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_estado
 		icon = GFX_focus_PTX_gpcp_estado
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_lei }
@@ -273,7 +273,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_telefone
 		icon = GFX_focus_PTX_gpcp_telefone
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_raiz }
@@ -289,7 +289,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_sines
 		icon = GFX_focus_PTX_gpcp_sines
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_telefone }
@@ -312,7 +312,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_autarcia
 		icon = GFX_focus_PTX_gpcp_autarcia
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_telefone }
@@ -332,7 +332,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_conselheiros
 		icon = GFX_focus_PTX_gpcp_conselheiros
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_sines focus = PTX_gpcp_autarcia }
@@ -349,7 +349,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_armas
 		icon = GFX_focus_PTX_gpcp_armas
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_conselheiros }
@@ -367,7 +367,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_banca
 		icon = GFX_focus_PTX_gpcp_banca
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_raiz }
@@ -385,7 +385,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_reforma
 		icon = GFX_focus_PTX_gpcp_reforma
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_banca }
@@ -405,7 +405,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_casas
 		icon = GFX_focus_PTX_gpcp_casas
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_banca }
@@ -466,7 +466,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_fora
 		icon = GFX_focus_PTX_gpcp_fora
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_raiz }
@@ -552,7 +552,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_pacto
 		icon = GFX_focus_PTX_gpcp_pacto
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_fora }
@@ -598,7 +598,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_cortina
 		icon = GFX_focus_PTX_gpcp_cortina
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_fora }
@@ -615,7 +615,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_guadiana
 		icon = GFX_focus_PTX_gpcp_guadiana
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_pacto focus = PTX_gpcp_cortina }
@@ -648,7 +648,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_exportar
 		icon = GFX_focus_PTX_gpcp_exportar
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_guadiana }
@@ -674,7 +674,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_esquadra
 		icon = GFX_focus_PTX_gpcp_esquadra
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gpcp_guadiana }
@@ -720,7 +720,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gpcp_fim
 		icon = GFX_focus_PTX_gpcp_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gpcp_estado }

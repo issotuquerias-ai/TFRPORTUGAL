@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -26,7 +26,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_raiz
 		icon = GFX_focus_PTX_g_rec_raiz
-		x = 10
+		x = 5
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -43,7 +43,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_acamp
 		icon = GFX_focus_PTX_g_rec_acamp
-		x = 10
+		x = 5
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_raiz }
@@ -60,7 +60,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_tancos
 		icon = GFX_focus_PTX_g_rec_tancos
-		x = 10
+		x = 5
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_acamp }
@@ -88,7 +88,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_video
 		icon = GFX_focus_PTX_g_rec_video
-		x = 2
+		x = 1
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_tancos }
@@ -113,7 +113,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_livros
 		icon = GFX_focus_PTX_g_rec_livros
-		x = 6
+		x = 3
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_tancos }
@@ -132,7 +132,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_cavaleiros
 		icon = GFX_focus_PTX_g_rec_cavaleiros
-		x = 10
+		x = 5
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_tancos }
@@ -149,7 +149,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_raia
 		icon = GFX_focus_PTX_g_rec_raia
-		x = 14
+		x = 7
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_tancos }
@@ -171,7 +171,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_mosteiro
 		icon = GFX_focus_PTX_g_rec_mosteiro
-		x = 18
+		x = 9
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_tancos }
@@ -193,7 +193,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_palavra
 		icon = GFX_focus_PTX_g_rec_palavra
-		x = 10
+		x = 5
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_cavaleiros }
@@ -265,7 +265,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_lar
 		icon = GFX_focus_PTX_g_rec_lar
-		x = 10
+		x = 5
 		y = 5
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_palavra }
@@ -288,7 +288,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_ordem
 		icon = GFX_focus_PTX_g_rec_ordem
-		x = 4
+		x = 3
 		y = 6
 		cost = 6
 		prerequisite = { focus = PTX_g_rec_lar }
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_partido
 		icon = GFX_focus_PTX_g_rec_partido
-		x = 16
+		x = 7
 		y = 6
 		cost = 6
 		prerequisite = { focus = PTX_g_rec_lar }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_ferro
 		icon = GFX_focus_PTX_g_rec_ferro
-		x = 6
+		x = 4
 		y = 7
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_ordem }
@@ -374,7 +374,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_jovens
 		icon = GFX_focus_PTX_g_rec_jovens
-		x = 14
+		x = 6
 		y = 7
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_partido }
@@ -391,7 +391,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_alianca
 		icon = GFX_focus_PTX_g_rec_alianca
-		x = 18
+		x = 8
 		y = 7
 		cost = 4
 		prerequisite = { focus = PTX_g_rec_partido }
@@ -414,7 +414,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_marcha
 		icon = GFX_focus_PTX_g_rec_marcha
-		x = 10
+		x = 5
 		y = 8
 		cost = 6
 		prerequisite = { focus = PTX_g_rec_juramento focus = PTX_g_rec_ferro focus = PTX_g_rec_jovens focus = PTX_g_rec_alianca }
@@ -444,7 +444,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_raiz
 		icon = GFX_focus_PTX_g_rec_d_raiz
-		x = 31
+		x = 15
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -464,7 +464,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_minist
 		icon = GFX_focus_PTX_g_rec_d_minist
-		x = 27
+		x = 13
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_raiz }
@@ -550,7 +550,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_arte
 		icon = GFX_focus_PTX_g_rec_d_arte
-		x = 31
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_raiz }
@@ -571,7 +571,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_natal
 		icon = GFX_focus_PTX_g_rec_d_natal
-		x = 35
+		x = 17
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_raiz }
@@ -591,7 +591,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_homem
 		icon = GFX_focus_PTX_g_rec_d_homem
-		x = 25
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_minist }
@@ -608,7 +608,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_muro
 		icon = GFX_focus_PTX_g_rec_d_muro
-		x = 29
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_minist focus = PTX_g_rec_d_arte }
@@ -626,7 +626,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_uni
 		icon = GFX_focus_PTX_g_rec_d_uni
-		x = 33
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_arte focus = PTX_g_rec_d_natal }
@@ -645,7 +645,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_obra
 		icon = GFX_focus_PTX_g_rec_d_obra
-		x = 37
+		x = 18
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_d_natal }
@@ -664,7 +664,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_d_fim
 		icon = GFX_focus_PTX_g_rec_d_fim
-		x = 31
+		x = 15
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_g_rec_d_homem focus = PTX_g_rec_d_muro }
@@ -684,7 +684,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_p_quarta
 		icon = GFX_focus_PTX_g_rec_p_quarta
-		x = 31
+		x = 15
 		y = 4
 		cost = 8
 		prerequisite = { focus = PTX_g_rec_d_fim }
@@ -712,7 +712,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_raiz
 		icon = GFX_focus_PTX_g_rec_m_raiz
-		x = 50
+		x = 23
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -736,7 +736,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_estreito
 		icon = GFX_focus_PTX_g_rec_m_estreito
-		x = 46
+		x = 21
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_g_rec_m_raiz }
@@ -778,7 +778,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_tordes
 		icon = GFX_focus_PTX_g_rec_m_tordes
-		x = 50
+		x = 23
 		y = 1
 		cost = 6
 		prerequisite = { focus = PTX_g_rec_m_raiz }
@@ -816,7 +816,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_legenda
 		icon = GFX_focus_PTX_g_rec_m_legenda
-		x = 54
+		x = 25
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_rec_m_raiz }
@@ -878,7 +878,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_galiza
 		icon = GFX_focus_PTX_g_rec_m_galiza
-		x = 48
+		x = 22
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_g_rec_m_estreito focus = PTX_g_rec_m_tordes }
@@ -917,7 +917,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_toledo
 		icon = GFX_focus_PTX_g_rec_m_toledo
-		x = 52
+		x = 24
 		y = 2
 		cost = 8
 		prerequisite = { focus = PTX_g_rec_m_tordes focus = PTX_g_rec_m_legenda }
@@ -959,7 +959,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_rec_m_fim
 		icon = GFX_focus_PTX_g_rec_m_fim
-		x = 50
+		x = 23
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_g_rec_m_galiza focus = PTX_g_rec_m_toledo }

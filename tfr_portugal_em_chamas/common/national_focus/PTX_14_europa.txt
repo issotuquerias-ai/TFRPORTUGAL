@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_federalismo
 		icon = GFX_focus_PTX_ab_federalismo
-		x = 12
+		x = 6
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_erasmus
 		icon = GFX_focus_PTX_eu_erasmus
-		x = 4
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ab_federalismo }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_schuman
 		icon = GFX_focus_PTX_eu_schuman
-		x = 9
+		x = 5
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ab_federalismo }
@@ -219,7 +219,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_procuradoria
 		icon = GFX_focus_PTX_eu_procuradoria
-		x = 15
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ab_federalismo }
@@ -236,7 +236,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_cabo_iberico
 		icon = GFX_focus_PTX_eu_cabo_iberico
-		x = 20
+		x = 9
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ab_federalismo }
@@ -255,7 +255,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_linguas
 		icon = GFX_focus_PTX_eu_linguas
-		x = 3
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_eu_erasmus }
@@ -274,7 +274,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_tesouro
 		icon = GFX_focus_PTX_eu_tesouro
-		x = 7
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_eu_erasmus focus = PTX_eu_schuman }
@@ -294,7 +294,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_tratado_lisboa
 		icon = GFX_focus_PTX_ab_tratado_lisboa
-		x = 12
+		x = 6
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_eu_schuman focus = PTX_eu_procuradoria }
@@ -312,7 +312,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_exercito_europeu
 		icon = GFX_focus_PTX_ab_exercito_europeu
-		x = 17
+		x = 8
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_eu_procuradoria focus = PTX_eu_cabo_iberico }
@@ -333,7 +333,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_listas
 		icon = GFX_focus_PTX_eu_listas
-		x = 22
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_eu_cabo_iberico }
@@ -350,7 +350,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_soares
 		icon = GFX_focus_PTX_eu_soares
-		x = 5
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_eu_linguas focus = PTX_eu_tesouro }
@@ -369,7 +369,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_constituicao
 		icon = GFX_focus_PTX_eu_constituicao
-		x = 10
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_eu_tesouro focus = PTX_ab_tratado_lisboa }
@@ -387,7 +387,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_eixo_lisboa_madrid
 		icon = GFX_focus_PTX_ab_eixo_lisboa_madrid
-		x = 14
+		x = 7
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_ab_tratado_lisboa focus = PTX_ab_exercito_europeu }
@@ -409,7 +409,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_capital_atlantica
 		icon = GFX_focus_PTX_ab_capital_atlantica
-		x = 19
+		x = 9
 		y = 3
 		cost = 7
 		prerequisite = { focus = PTX_ab_exercito_europeu focus = PTX_eu_listas }
@@ -429,7 +429,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_fronteira
 		icon = GFX_focus_PTX_eu_fronteira
-		x = 22
+		x = 11
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_eu_listas }
@@ -447,7 +447,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_veto
 		icon = GFX_focus_PTX_eu_veto
-		x = 8
+		x = 3
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_eu_soares focus = PTX_eu_constituicao }
@@ -464,7 +464,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_estados_unidos_europa
 		icon = GFX_focus_PTX_ab_estados_unidos_europa
-		x = 13
+		x = 7
 		y = 4
 		cost = 7
 		prerequisite = { focus = PTX_eu_constituicao focus = PTX_ab_eixo_lisboa_madrid focus = PTX_ab_capital_atlantica }
@@ -490,7 +490,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_um_so_povo
 		icon = GFX_focus_PTX_ab_um_so_povo
-		x = 13
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_ab_estados_unidos_europa }
@@ -508,7 +508,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_d_capital
 		icon = GFX_focus_PTX_eu_d_capital
-		x = 10
+		x = 6
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_ab_um_so_povo }
@@ -525,7 +525,7 @@ focus_tree = {
 	focus = {
 		id = PTX_eu_d_hispania
 		icon = GFX_focus_PTX_eu_d_hispania
-		x = 16
+		x = 8
 		y = 6
 		cost = 7
 		prerequisite = { focus = PTX_ab_um_so_povo }

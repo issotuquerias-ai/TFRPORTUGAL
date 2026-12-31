@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_raiz
 		icon = GFX_focus_PTX_ib_raiz
-		x = 12
+		x = 5
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -182,7 +182,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_bitola
 		icon = GFX_focus_PTX_ib_bitola
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ib_raiz }
@@ -200,7 +200,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_rios
 		icon = GFX_focus_PTX_ib_rios
-		x = 8
+		x = 4
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ib_raiz }
@@ -218,7 +218,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_mercado_eletrico
 		icon = GFX_focus_PTX_ib_mercado_eletrico
-		x = 14
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ib_raiz }
@@ -236,7 +236,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_hospital_fronteira
 		icon = GFX_focus_PTX_ib_hospital_fronteira
-		x = 20
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_ib_raiz }
@@ -256,7 +256,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_saramago_jangada
 		icon = GFX_focus_PTX_ib_saramago_jangada
-		x = 5
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_ib_bitola focus = PTX_ib_rios }
@@ -274,7 +274,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_galego
 		icon = GFX_focus_PTX_ib_galego
-		x = 10
+		x = 5
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_ib_rios focus = PTX_ib_mercado_eletrico }
@@ -291,7 +291,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_cimeiras
 		icon = GFX_focus_PTX_ib_cimeiras
-		x = 16
+		x = 7
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_ib_mercado_eletrico focus = PTX_ib_hospital_fronteira }
@@ -310,7 +310,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_tropas_iberas
 		icon = GFX_focus_PTX_ib_tropas_iberas
-		x = 22
+		x = 9
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_ib_hospital_fronteira }
@@ -328,7 +328,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_cortes_elvas
 		icon = GFX_focus_PTX_ib_cortes_elvas
-		x = 7
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_ib_saramago_jangada focus = PTX_ib_galego }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_cataluna
 		icon = GFX_focus_PTX_ib_cataluna
-		x = 13
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_ib_galego focus = PTX_ib_cimeiras }
@@ -361,7 +361,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_olivenca_paz
 		icon = GFX_focus_PTX_ib_olivenca_paz
-		x = 19
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_ib_cimeiras focus = PTX_ib_tropas_iberas }
@@ -379,7 +379,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_saramago
 		icon = GFX_focus_PTX_ib_saramago
-		x = 12
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_ib_cortes_elvas focus = PTX_ib_cataluna focus = PTX_ib_olivenca_paz }
@@ -398,7 +398,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ab_federacao_iberica
 		icon = GFX_focus_PTX_ab_federacao_iberica
-		x = 12
+		x = 6
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_ib_saramago }
@@ -419,7 +419,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_lisboa_capital
 		icon = GFX_focus_PTX_ib_lisboa_capital
-		x = 7
+		x = 5
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_ab_federacao_iberica }
@@ -437,7 +437,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_tratado
 		icon = GFX_focus_PTX_ib_tratado
-		x = 17
+		x = 7
 		y = 6
 		cost = 5
 		prerequisite = { focus = PTX_ab_federacao_iberica }
@@ -454,7 +454,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_bom_vento
 		icon = GFX_focus_PTX_ib_bom_vento
-		x = 12
+		x = 6
 		y = 7
 		cost = 5
 		prerequisite = { focus = PTX_ib_lisboa_capital focus = PTX_ib_tratado }
@@ -480,7 +480,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_d_hispania
 		icon = GFX_focus_PTX_ib_d_hispania
-		x = 9
+		x = 5
 		y = 8
 		cost = 7
 		prerequisite = { focus = PTX_ib_bom_vento }
@@ -497,7 +497,7 @@ focus_tree = {
 	focus = {
 		id = PTX_ib_d_cumprido
 		icon = GFX_focus_PTX_ib_d_cumprido
-		x = 15
+		x = 7
 		y = 8
 		cost = 7
 		prerequisite = { focus = PTX_ib_bom_vento }

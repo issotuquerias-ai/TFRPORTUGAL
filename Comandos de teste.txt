@@ -1,4 +1,4 @@
-﻿PORTUGAL EM CHAMAS 5.1 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
+﻿PORTUGAL EM CHAMAS 5.2 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
 ==================================================================
 
 Abre a consola (a tecla à esquerda do 1) e escreve um comando de cada vez, por exemplo:  event ptx.914
@@ -15,6 +15,15 @@ SALAS DE ENSAIO (atalhos com escolhas)
    event ptx.913     o Ultramar e o caminho secreto
    event ptx.914     a Assembleia: votar já, censura, eleições antecipadas, referendo
    event ptx.915     a imprensa e a economia: casos, imagem, notação, resgate, greve, uma notícia no jornal
+
+PARA VER O QUE MUDOU NA 5.2 (não há acontecimentos novos nem mudados; mudam bandeiras, ícones e árvores)
+   event ptx.903     abre qualquer árvore de focos: vê os ícones e a arrumação nova
+   event ptx.901     começa a guerra civil: vê as bandeiras das dezoito fações no mapa
+   tag PTA           depois da guerra começar, passa a jogar com uma fação e vê a bandeira grande; «tag POR» volta a Portugal
+                     (PTA PTB PTC PTE PTG PTI PTJ PTK PTL PTM PTN PTQ PTR PTS PTT PTV PTW PTZ)
+   event ptx.902     acaba a guerra e ficas com o país: vê a bandeira da fação que ganhou
+   event ptx.913     o Ultramar: vê as bandeiras das províncias
+   focus.autocomplete   os focos acabam num dia: o último de cada regime muda a bandeira
 
 NOVOS NA 5.1 (em relação à 5.0)
    event ptx.1009    Casas em Lisboa Mais Caras do que Nunca  (notícia)

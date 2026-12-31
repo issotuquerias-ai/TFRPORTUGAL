@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_integralismo
 		icon = GFX_focus_PTX_rs_integralismo
-		x = 12
+		x = 5
 		y = 0
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -188,7 +188,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_foros
 		icon = GFX_focus_PTX_rs_foros
-		x = 5
+		x = 3
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_rs_integralismo }
@@ -206,7 +206,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_rei_governa
 		icon = GFX_focus_PTX_rs_rei_governa
-		x = 18
+		x = 7
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_rs_integralismo }
@@ -224,7 +224,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_nacao
 		icon = GFX_focus_PTX_in_nacao
-		x = 10
+		x = 5
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_rs_integralismo }
@@ -248,7 +248,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_sardinha
 		icon = GFX_focus_PTX_in_sardinha
-		x = 3
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rs_foros focus = PTX_in_nacao }
@@ -268,7 +268,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_artesaos
 		icon = GFX_focus_PTX_in_artesaos
-		x = 8
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rs_foros focus = PTX_in_nacao }
@@ -287,7 +287,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_miguel
 		icon = GFX_focus_PTX_in_miguel
-		x = 14
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_in_nacao focus = PTX_rs_rei_governa }
@@ -304,7 +304,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_ordens
 		icon = GFX_focus_PTX_in_ordens
-		x = 20
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_rs_rei_governa }
@@ -322,7 +322,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_trovas
 		icon = GFX_focus_PTX_in_trovas
-		x = 6
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_in_sardinha focus = PTX_in_artesaos }
@@ -341,7 +341,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_vieira
 		icon = GFX_focus_PTX_in_vieira
-		x = 11
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_in_artesaos focus = PTX_in_miguel }
@@ -360,7 +360,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_sebastica
 		icon = GFX_focus_PTX_in_sebastica
-		x = 17
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_in_miguel focus = PTX_in_ordens }
@@ -378,7 +378,7 @@ focus_tree = {
 	focus = {
 		id = PTX_rs_nevoeiro
 		icon = GFX_focus_PTX_rs_nevoeiro
-		x = 12
+		x = 5
 		y = 4
 		cost = 7
 		prerequisite = { focus = PTX_in_trovas focus = PTX_in_vieira focus = PTX_in_sebastica }
@@ -395,7 +395,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_d_quinto
 		icon = GFX_focus_PTX_in_d_quinto
-		x = 9
+		x = 4
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_rs_nevoeiro }
@@ -412,7 +412,7 @@ focus_tree = {
 	focus = {
 		id = PTX_in_sem_nevoeiro
 		icon = GFX_focus_PTX_in_sem_nevoeiro
-		x = 15
+		x = 6
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_rs_nevoeiro }

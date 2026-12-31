@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_noite
 		icon = GFX_focus_PTX_dr_noite
-		x = 9
+		x = 5
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -179,7 +179,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_aceitar
 		icon = GFX_focus_PTX_dr_aceitar
-		x = 4
+		x = 2
 		y = 1
 		cost = 3
 		prerequisite = { focus = PTX_dr_noite }
@@ -196,7 +196,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_pasta
 		icon = GFX_focus_PTX_dr_pasta
-		x = 4
+		x = 2
 		y = 2
 		cost = 3
 		prerequisite = { focus = PTX_dr_aceitar }
@@ -212,7 +212,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_reivindicar
 		icon = GFX_focus_PTX_dr_reivindicar
-		x = 14
+		x = 8
 		y = 1
 		cost = 3
 		prerequisite = { focus = PTX_dr_noite }
@@ -234,7 +234,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_rua
 		icon = GFX_focus_PTX_dr_rua
-		x = 11
+		x = 5
 		y = 2
 		cost = 3
 		prerequisite = { focus = PTX_dr_reivindicar }
@@ -253,7 +253,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_tribunais
 		icon = GFX_focus_PTX_dr_tribunais
-		x = 13
+		x = 7
 		y = 2
 		cost = 3
 		prerequisite = { focus = PTX_dr_reivindicar }
@@ -272,7 +272,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_quarteis
 		icon = GFX_focus_PTX_dr_quarteis
-		x = 15
+		x = 9
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_dr_reivindicar }
@@ -291,7 +291,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_fora
 		icon = GFX_focus_PTX_dr_fora
-		x = 17
+		x = 11
 		y = 2
 		cost = 3
 		prerequisite = { focus = PTX_dr_reivindicar }
@@ -310,7 +310,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_lista
 		icon = GFX_focus_PTX_dr_lista
-		x = 14
+		x = 8
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_dr_rua focus = PTX_dr_tribunais focus = PTX_dr_quarteis focus = PTX_dr_fora }
@@ -356,7 +356,7 @@ focus_tree = {
 	focus = {
 		id = PTX_dr_hora
 		icon = GFX_focus_PTX_dr_hora
-		x = 14
+		x = 8
 		y = 4
 		cost = 4
 		prerequisite = { focus = PTX_dr_lista }

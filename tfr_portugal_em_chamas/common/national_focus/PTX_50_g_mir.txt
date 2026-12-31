@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -26,7 +26,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_raiz
 		icon = GFX_focus_PTX_g_mir_raiz
-		x = 5
+		x = 2
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -43,7 +43,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_pau1
 		icon = GFX_focus_PTX_g_mir_pau1
-		x = 2
+		x = 1
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_raiz }
@@ -71,7 +71,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_pau2
 		icon = GFX_focus_PTX_g_mir_pau2
-		x = 8
+		x = 3
 		y = 1
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_raiz }
@@ -88,7 +88,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_lhengua
 		icon = GFX_focus_PTX_g_mir_lhengua
-		x = 4
+		x = 1
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_pau1 }
@@ -112,7 +112,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_albarda
 		icon = GFX_focus_PTX_g_mir_albarda
-		x = 6
+		x = 3
 		y = 2
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_pau2 }
@@ -133,7 +133,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_arriba
 		icon = GFX_focus_PTX_g_mir_arriba
-		x = 2
+		x = 1
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_lhengua }
@@ -150,7 +150,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_posta
 		icon = GFX_focus_PTX_g_mir_posta
-		x = 8
+		x = 3
 		y = 3
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_albarda }
@@ -177,7 +177,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_conc
 		icon = GFX_focus_PTX_g_mir_conc
-		x = 5
+		x = 2
 		y = 4
 		cost = 3
 		prerequisite = { focus = PTX_g_mir_arriba focus = PTX_g_mir_posta }
@@ -194,7 +194,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_imposto_m
 		icon = GFX_focus_PTX_g_mir_imposto_m
-		x = 2
+		x = 1
 		y = 5
 		cost = 6
 		prerequisite = { focus = PTX_g_mir_conc }
@@ -221,7 +221,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_indep_m
 		icon = GFX_focus_PTX_g_mir_indep_m
-		x = 8
+		x = 3
 		y = 5
 		cost = 6
 		prerequisite = { focus = PTX_g_mir_conc }
@@ -242,7 +242,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_luz
 		icon = GFX_focus_PTX_g_mir_luz
-		x = 4
+		x = 1
 		y = 6
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_imposto_m }
@@ -258,7 +258,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_leon
 		icon = GFX_focus_PTX_g_mir_leon
-		x = 6
+		x = 3
 		y = 6
 		cost = 4
 		prerequisite = { focus = PTX_g_mir_indep_m }
@@ -294,7 +294,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_quarto
 		icon = GFX_focus_PTX_g_mir_quarto
-		x = 5
+		x = 2
 		y = 7
 		cost = 6
 		prerequisite = { focus = PTX_g_mir_luz focus = PTX_g_mir_leon }
@@ -328,7 +328,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_d_raiz
 		icon = GFX_focus_PTX_g_mir_d_raiz
-		x = 20
+		x = 8
 		y = 0
 		cost = 2
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -347,7 +347,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_d_barr
 		icon = GFX_focus_PTX_g_mir_d_barr
-		x = 16
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_d_raiz }
@@ -368,7 +368,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_d_ling
 		icon = GFX_focus_PTX_g_mir_d_ling
-		x = 20
+		x = 8
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_d_raiz }
@@ -388,7 +388,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_d_douro_m
 		icon = GFX_focus_PTX_g_mir_d_douro_m
-		x = 24
+		x = 10
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_d_raiz }
@@ -406,7 +406,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_d_fim
 		icon = GFX_focus_PTX_g_mir_d_fim
-		x = 20
+		x = 8
 		y = 2
 		cost = 6
 		prerequisite = { focus = PTX_g_mir_d_barr focus = PTX_g_mir_d_ling }
@@ -425,7 +425,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_p_quarta
 		icon = GFX_focus_PTX_g_mir_p_quarta
-		x = 17
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_d_fim }
@@ -442,7 +442,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_p_abril
 		icon = GFX_focus_PTX_g_mir_p_abril
-		x = 23
+		x = 9
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_d_fim }
@@ -459,7 +459,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_m_raiz
 		icon = GFX_focus_PTX_g_mir_m_raiz
-		x = 31
+		x = 14
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -478,7 +478,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_m_leon
 		icon = GFX_focus_PTX_g_mir_m_leon
-		x = 28
+		x = 13
 		y = 1
 		cost = 7
 		prerequisite = { focus = PTX_g_mir_m_raiz }
@@ -517,7 +517,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_m_aguas
 		icon = GFX_focus_PTX_g_mir_m_aguas
-		x = 34
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_g_mir_m_raiz }
@@ -552,7 +552,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_m_astur
 		icon = GFX_focus_PTX_g_mir_m_astur
-		x = 29
+		x = 13
 		y = 2
 		cost = 7
 		prerequisite = { focus = PTX_g_mir_m_leon }
@@ -590,7 +590,7 @@ focus_tree = {
 	focus = {
 		id = PTX_g_mir_m_fim
 		icon = GFX_focus_PTX_g_mir_m_fim
-		x = 32
+		x = 13
 		y = 3
 		cost = 6
 		prerequisite = { focus = PTX_g_mir_m_astur focus = PTX_g_mir_m_aguas }

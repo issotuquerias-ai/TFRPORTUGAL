@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.1
+# The Fire Rises: Portugal em Chamas 5.2
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -164,7 +164,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_raiz
 		icon = GFX_focus_PTX_gil_raiz
-		x = 8
+		x = 9
 		y = 0
 		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -181,7 +181,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_kpi
 		icon = GFX_focus_PTX_gil_kpi
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gil_raiz }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_greves
 		icon = GFX_focus_PTX_gil_greves
-		x = 1
+		x = 2
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_kpi }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_funcao
 		icon = GFX_focus_PTX_gil_funcao
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_kpi }
@@ -236,7 +236,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_imprensa
 		icon = GFX_focus_PTX_gil_imprensa
-		x = 2
+		x = 4
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gil_greves focus = PTX_gil_funcao }
@@ -254,7 +254,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_contrato
 		icon = GFX_focus_PTX_gil_contrato
-		x = 2
+		x = 4
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gil_imprensa }
@@ -272,7 +272,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_londres
 		icon = GFX_focus_PTX_gil_londres
-		x = 6
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gil_raiz }
@@ -288,7 +288,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_investimento
 		icon = GFX_focus_PTX_gil_investimento
-		x = 5
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_londres }
@@ -310,7 +310,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_mercado
 		icon = GFX_focus_PTX_gil_mercado
-		x = 7
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_londres }
@@ -329,7 +329,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_neutralidade
 		icon = GFX_focus_PTX_gil_neutralidade
-		x = 6
+		x = 7
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gil_investimento focus = PTX_gil_mercado }
@@ -348,7 +348,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_reserva
 		icon = GFX_focus_PTX_gil_reserva
-		x = 6
+		x = 7
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gil_neutralidade }
@@ -365,7 +365,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_flat
 		icon = GFX_focus_PTX_gil_flat
-		x = 10
+		x = 11
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gil_raiz }
@@ -383,7 +383,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_cgd
 		icon = GFX_focus_PTX_gil_cgd
-		x = 9
+		x = 10
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_flat }
@@ -400,7 +400,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_escolas
 		icon = GFX_focus_PTX_gil_escolas
-		x = 11
+		x = 12
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_flat }
@@ -457,7 +457,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_portos
 		icon = GFX_focus_PTX_gil_portos
-		x = 14
+		x = 15
 		y = 1
 		cost = 5
 		prerequisite = { focus = PTX_gil_raiz }
@@ -475,7 +475,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_comercio
 		icon = GFX_focus_PTX_gil_comercio
-		x = 13
+		x = 14
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_portos }
@@ -535,7 +535,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_praca
 		icon = GFX_focus_PTX_gil_praca
-		x = 15
+		x = 16
 		y = 2
 		cost = 5
 		prerequisite = { focus = PTX_gil_portos }
@@ -553,7 +553,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_ue
 		icon = GFX_focus_PTX_gil_ue
-		x = 14
+		x = 15
 		y = 3
 		cost = 5
 		prerequisite = { focus = PTX_gil_comercio focus = PTX_gil_praca }
@@ -614,7 +614,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_cabo
 		icon = GFX_focus_PTX_gil_cabo
-		x = 13
+		x = 14
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gil_ue }
@@ -646,7 +646,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_neutro
 		icon = GFX_focus_PTX_gil_neutro
-		x = 15
+		x = 16
 		y = 4
 		cost = 5
 		prerequisite = { focus = PTX_gil_ue }
@@ -665,7 +665,7 @@ focus_tree = {
 	focus = {
 		id = PTX_gil_fim
 		icon = GFX_focus_PTX_gil_fim
-		x = 8
+		x = 7
 		y = 5
 		cost = 7
 		prerequisite = { focus = PTX_gil_contrato }

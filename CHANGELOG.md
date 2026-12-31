@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 5.2 — Bandeiras novas, colagens e árvores compactas
+*31 dez 2026*
+
+- As 63 bandeiras do mod foram redesenhadas de raiz, lisas e com brasões grandes, ao jeito das do Kaiserredux: Portugal e os seus regimes, as dezoito fações, os países que ficam quando cada fação ganha e as províncias ultramarinas. As que são verdadeiras mantêm o desenho verdadeiro (1816, 1911, 1965, FP-25, FLA, FLAMA, Miranda, a ibérica de 1854).
+- Mudam mais: o Estado Novo (cruz de Avis), o Portugal Pluricontinental (as ondas do Ultramar), a República Popular (espigas, esfera e estrela), a Federação Lusíada (nove estrelas), o Estado Federado, o Reino de Portugal e dos Algarves e o Estado Novíssimo.
+- Os ícones dos 2113 focos foram refeitos ao estilo do The Fire Rises: enchem a moldura, têm fundo próprio (multidão, bandeira, raios ou fumo), a base escurece por trás do título e cada árvore tem a sua cor.
+- Os dez focos da escolha do partido, no Hemiciclo, passam a bandeiras de campanha com multidão, em vez dos quadrados planos.
+- As 70 árvores foram arrumadas: quase todas as que eram largas ocupam cerca de metade da largura, os focos ficam centrados com os que abrem, e a economia e as Forças Armadas estão mais perto do governo. Nenhum efeito, custo ou requisito mudou.
+- Os quadrados das fações no painel de política e as bandeiras do ecrã de escolha usam os desenhos novos.
+
 ## 5.1 — O ecrã de escolha e as notícias
 *30 dez 2026*
 

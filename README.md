@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **5.1** (26 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **5.2** (31 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -30,12 +30,14 @@ A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas
 O `Comandos de teste.txt` tem um comando de consola para cada acontecimento do mod, com os novos de cada versão no topo.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 5.1 — O ecrã de escolha e as notícias
+## Última versão: 5.2 — Bandeiras novas, colagens e árvores compactas
 
-- O ecrã de escolha de Portugal passa a ser como o da Rússia: seis bandeiras de países que se podem jogar com árvores de focos (Portugal e cinco das dezoito fações da guerra civil), três temas do mod («Vota!», «Arde» e o Quinto Império) e uma «Brief History» nova.
-- Notícias de Portugal no jornal, para o mundo inteiro: as eleições com os deputados de cada partido, a queda do Governo, o Orçamento chumbado, o resgate, a greve geral, o referendo e a dívida no «lixo».
-- De vez em quando, notícias do dia a dia: os incêndios no verão, a Web Summit em novembro, uma final europeia em maio, o turismo, as casas em Lisboa, a seca, um prémio literário e mais um estudo para o novo aeroporto. Cada uma no máximo uma vez por ano.
-- Para testar: event ptx.915 tem uma notícia de Portugal ao acaso, e o «Comandos de teste.txt» lista os 368 acontecimentos.
+- As 63 bandeiras do mod foram redesenhadas de raiz, lisas e com brasões grandes, ao jeito das do Kaiserredux: Portugal e os seus regimes, as dezoito fações, os países que ficam quando cada fação ganha e as províncias ultramarinas. As que são verdadeiras mantêm o desenho verdadeiro (1816, 1911, 1965, FP-25, FLA, FLAMA, Miranda, a ibérica de 1854).
+- Mudam mais: o Estado Novo (cruz de Avis), o Portugal Pluricontinental (as ondas do Ultramar), a República Popular (espigas, esfera e estrela), a Federação Lusíada (nove estrelas), o Estado Federado, o Reino de Portugal e dos Algarves e o Estado Novíssimo.
+- Os ícones dos 2113 focos foram refeitos ao estilo do The Fire Rises: enchem a moldura, têm fundo próprio (multidão, bandeira, raios ou fumo), a base escurece por trás do título e cada árvore tem a sua cor.
+- Os dez focos da escolha do partido, no Hemiciclo, passam a bandeiras de campanha com multidão, em vez dos quadrados planos.
+- As 70 árvores foram arrumadas: quase todas as que eram largas ocupam cerca de metade da largura, os focos ficam centrados com os que abrem, e a economia e as Forças Armadas estão mais perto do governo. Nenhum efeito, custo ou requisito mudou.
+- Os quadrados das fações no painel de política e as bandeiras do ecrã de escolha usam os desenhos novos.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 
