@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # Arvores partilhadas: economia e Forcas Armadas
@@ -4576,6 +4576,7 @@ shared_focus = {
 			add_ideas = PTXI_federacao_lusiada
 		}
 		set_cosmetic_tag = PTX_LUSIADA
+		hidden_effect = { ptx_band_aplicar = yes }
 		add_stability = 0.06
 		add_political_power = 80
 		set_temp_variable = { income_var_temp = 6 }
@@ -4988,6 +4989,7 @@ shared_focus = {
 			add_ideas = PTXI_reino_unido_lusitano
 		}
 		set_cosmetic_tag = PTX_REINO_UNIDO
+		hidden_effect = { ptx_band_aplicar = yes }
 		add_stability = 0.06
 		add_political_power = 80
 		set_temp_variable = { income_var_temp = 8 }

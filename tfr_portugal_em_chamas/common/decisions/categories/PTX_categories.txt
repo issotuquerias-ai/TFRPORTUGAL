@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 PTX_cat_guerra = {
@@ -421,6 +421,17 @@ PTX_cat_ec = {
 	visible = {
 		ptx_ar_ativa = yes
 		is_ai = no
+	}
+}
+
+PTX_cat_band = {
+	icon = PTX_cat_band
+	allowed = {
+		OR = { original_tag = POR original_tag = PTR original_tag = PTV original_tag = PTJ original_tag = PTC original_tag = PTK original_tag = PTL original_tag = PTT original_tag = PTZ original_tag = PTS original_tag = PTE original_tag = PTQ original_tag = PTB original_tag = PTG original_tag = PTI original_tag = PTA original_tag = PTM original_tag = PTN original_tag = PTW }
+	}
+	visible = {
+		is_ai = no
+		ptx_band_tem = yes
 	}
 }
 

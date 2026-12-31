@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -700,6 +700,7 @@ focus_tree = {
 				add_ideas = PTXI_rg_ultimo_imperio
 			}
 			set_cosmetic_tag = PTX_IMPERIO
+			hidden_effect = { ptx_band_aplicar = yes }
 			ptx_se_fim_regresso = yes
 			set_country_flag = ptx_fim
 			add_political_power = 100

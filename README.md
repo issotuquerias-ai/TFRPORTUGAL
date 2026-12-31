@@ -1,6 +1,6 @@
 # Portugal em Chamas
 
-Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **5.2** (31 de dezembro de 2026).
+Submod não oficial de **Hearts of Iron IV** para o mod **The Fire Rises**, sobre Portugal. Versão **5.3** (31 de dezembro de 2026).
 
 Torna Portugal jogável de ponta a ponta: eleições em janeiro de 2021, campanha distrito a distrito, golpes de Estado,
 uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso às antigas colónias e um caminho secreto.
@@ -12,8 +12,8 @@ uma guerra civil com dezoito fações, os regimes que vêm depois, o regresso à
 | 70 | árvores de focos |
 | 2113 | focos |
 | 69 | super eventos, com música |
-| 368 | acontecimentos |
-| 285 | decisões |
+| 369 | acontecimentos |
+| 296 | decisões |
 | 586 | espíritos nacionais |
 | 18 | fações na guerra civil |
 | 25 | regiões no mapa (eram 4) |
@@ -30,14 +30,12 @@ A `Oficina.html` abre no navegador e serve para pôr músicas e fotografias tuas
 O `Comandos de teste.txt` tem um comando de consola para cada acontecimento do mod, com os novos de cada versão no topo.
 O ficheiro `Musicas sugeridas.txt` sugere uma música para cada super evento.
 
-## Última versão: 5.2 — Bandeiras novas, colagens e árvores compactas
+## Última versão: 5.3 — Escolher a bandeira
 
-- As 63 bandeiras do mod foram redesenhadas de raiz, lisas e com brasões grandes, ao jeito das do Kaiserredux: Portugal e os seus regimes, as dezoito fações, os países que ficam quando cada fação ganha e as províncias ultramarinas. As que são verdadeiras mantêm o desenho verdadeiro (1816, 1911, 1965, FP-25, FLA, FLAMA, Miranda, a ibérica de 1854).
-- Mudam mais: o Estado Novo (cruz de Avis), o Portugal Pluricontinental (as ondas do Ultramar), a República Popular (espigas, esfera e estrela), a Federação Lusíada (nove estrelas), o Estado Federado, o Reino de Portugal e dos Algarves e o Estado Novíssimo.
-- Os ícones dos 2113 focos foram refeitos ao estilo do The Fire Rises: enchem a moldura, têm fundo próprio (multidão, bandeira, raios ou fumo), a base escurece por trás do título e cada árvore tem a sua cor.
-- Os dez focos da escolha do partido, no Hemiciclo, passam a bandeiras de campanha com multidão, em vez dos quadrados planos.
-- As 70 árvores foram arrumadas: quase todas as que eram largas ocupam cerca de metade da largura, os focos ficam centrados com os que abrem, e a economia e as Forças Armadas estão mais perto do governo. Nenhum efeito, custo ou requisito mudou.
-- Os quadrados das fações no painel de política e as bandeiras do ecrã de escolha usam os desenhos novos.
+- Nova categoria «A Bandeira» nas decisões, como no Kaiserredux: cada regime escolhe entre as suas bandeiras. A República tem quatro: a Bandeira Nacional, a do 31 de Janeiro de 1891, o primeiro projeto da comissão de 1910 e a proposta de Guerra Junqueiro.
+- A República Socialista pode hastear a Bandeira da Revolução ou a Bandeira Vermelha (inventadas para o jogo); a Monarquia escolhe entre a azul e branca de 1830, a branca do reino e a do Reino Unido de 1816; as Juntas, os regimes das árvores e os dezassete vencedores possíveis da guerra civil podem hastear a Bandeira Nacional; a Comuna, a rubro-negra.
+- Só muda a bandeira: o nome e a cor no mapa ficam. É grátis e fica guardada por regime, mesmo quando o governo muda. A IA nunca muda de bandeira.
+- Para testar: event ptx.916 muda de regime (República, República Socialista, Reino, Junta, a Revolução vencedora, a Comuna) para veres as bandeiras de cada um.
 
 O histórico completo está em [CHANGELOG.md](CHANGELOG.md).
 

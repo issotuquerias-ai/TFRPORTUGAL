@@ -1,0 +1,465 @@
+# The Fire Rises: Portugal em Chamas 5.3
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+defined_text = {
+	name = PTX_BandAtual
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_rep_j31
+		}
+		localization_key = PTX_band_n_j31
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_rep_c10
+		}
+		localization_key = PTX_band_n_c10
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_rep_gj
+		}
+		localization_key = PTX_band_n_gj
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_soc_rev
+		}
+		localization_key = PTX_band_n_rev
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_soc_verm
+		}
+		localization_key = PTX_band_n_verm
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_popular_rev
+		}
+		localization_key = PTX_band_n_rev
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_popular_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_gcprec_verm
+		}
+		localization_key = PTX_band_n_verm
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_gcprec_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_mrpp_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_comuna_rn
+		}
+		localization_key = PTX_band_n_rn
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_reino_real
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_reino_ru
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_gcrei_real
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_gcrei_ru
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_integral_azb
+		}
+		localization_key = PTX_band_n_azb
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_integral_ru
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_reinounido_azb
+		}
+		localization_key = PTX_band_n_azb
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_reinounido_real
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_junta_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_quarta_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_quartam_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_europa_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_novissimo_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_lusiada_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_quinto_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vrev_rev
+		}
+		localization_key = PTX_band_n_rev
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vrev_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vcor_real
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vcor_ru
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vjun_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vnac_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vmal_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vrec_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vfp_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vmrp_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vest_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vagr_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vmz_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vcar_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vfat_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vaco_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vmad_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vbar_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_vmir_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptr_j31
+		}
+		localization_key = PTX_band_n_j31
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptr_c10
+		}
+		localization_key = PTX_band_n_c10
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptr_gj
+		}
+		localization_key = PTX_band_n_gj
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptv_verm
+		}
+		localization_key = PTX_band_n_verm
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptv_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptc_real
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptc_ru
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptj_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptk_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptl_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptt_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptz_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_pts_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_pte_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptq_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptb_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptg_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_pti_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_pta_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptm_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptn_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			has_cosmetic_tag = PTX_B_ptw_nac
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_rep = yes
+				ptx_band_f_soc = yes
+				ptx_band_f_ptr = yes
+			}
+		}
+		localization_key = PTX_band_n_nac
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_quarta = yes
+			}
+		}
+		localization_key = PTX_band_n_gj
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_gcprec = yes
+				ptx_band_f_ptv = yes
+			}
+		}
+		localization_key = PTX_band_n_rev
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_reino = yes
+				ptx_band_f_gcrei = yes
+				ptx_band_f_vcor = yes
+				ptx_band_f_ptc = yes
+			}
+		}
+		localization_key = PTX_band_n_azb
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_integral = yes
+			}
+		}
+		localization_key = PTX_band_n_real
+	}
+	text = {
+		trigger = {
+			OR = {
+				ptx_band_f_reinounido = yes
+			}
+		}
+		localization_key = PTX_band_n_ru
+	}
+	text = {
+		localization_key = PTX_band_n_propria
+	}
+}

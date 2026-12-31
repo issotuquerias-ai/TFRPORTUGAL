@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 ptx_arranque = {

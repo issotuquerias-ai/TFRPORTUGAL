@@ -136,6 +136,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/PTX/PTX_cat_ec.png"
 	}
 	spriteType = {
+		name = "GFX_decision_category_PTX_cat_band"
+		texturefile = "gfx/interface/decisions/PTX/PTX_cat_band.png"
+	}
+	spriteType = {
 		name = "GFX_decision_PTX_dec_voluntarios"
 		texturefile = "gfx/interface/decisions/PTX/PTX_dec_voluntarios.png"
 	}
@@ -1190,6 +1194,50 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_decision_PTX_dec_ec_amortizar"
 		texturefile = "gfx/interface/decisions/PTX/PTX_dec_ec_amortizar.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_nac"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_nac.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_j31"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_j31.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_c10"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_c10.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_gj"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_gj.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_rev"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_rev.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_verm"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_verm.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_azb"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_azb.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_real"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_real.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_ru"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_ru.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_rn"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_rn.png"
+	}
+	spriteType = {
+		name = "GFX_decision_PTX_dec_band_orig"
+		texturefile = "gfx/interface/decisions/PTX/PTX_dec_band_orig.png"
 	}
 	spriteType = {
 		name = "GFX_decision_PTX_dec_lado_rep"

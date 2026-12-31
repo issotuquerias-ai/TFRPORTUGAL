@@ -1,5 +1,5 @@
 ﻿THE FIRE RISES: PORTUGAL EM CHAMAS
-Versão 5.2
+Versão 5.3
 
 ANTES DE INSTALAR
 - Precisa dos dois mods: The Fire Rises e The Fire Redux. O mapa novo foi feito por cima do mapa do Redux.
@@ -31,11 +31,30 @@ Abre a consola (a tecla à esquerda do 1) e escreve:
    event ptx.914           a Assembleia: votar o Orçamento ou uma lei já, moção de censura, eleições antecipadas
    event ptx.915           a imprensa e a economia: um caso nos jornais, a imagem, a notação, o resgate, a greve,
                            e uma notícia de Portugal no jornal, ao acaso
+   event ptx.916           as bandeiras: muda de regime (República, República Socialista, Reino, Junta, a Revolução
+                           vencedora, a Comuna) e abre as decisões para ver as bandeiras de cada um
    focus.autocomplete      os focos acabam num dia
    pp 1000                 poder político
 Faz isto num jogo à parte.
 O ficheiro «Comandos de teste.txt», ao lado deste, tem um comando para cada acontecimento do mod, por temas, com os
 novos e os mudados desta versão no topo.
+
+O QUE HÁ DE NOVO NA 5.3
+- Escolher a bandeira, como no Kaiserredux. Há uma categoria nova nas decisões, «A Bandeira», com as bandeiras que o
+  regime em que estás pode hastear:
+  · a República: a Bandeira Nacional, a bandeira do 31 de Janeiro (a do clube republicano do Porto que se levantou em
+    1891), o primeiro projeto da comissão de 1910 (vermelho e verde, com um globo amarelo e uma estrela) e a proposta de
+    Guerra Junqueiro (azul e branca, com a esfera armilar e cinco estrelas);
+  · a República Socialista (quando governam os comunistas): a Bandeira Nacional, a Bandeira da Revolução (a nacional com
+    uma estrela vermelha) e a Bandeira Vermelha (estas duas são inventadas para o jogo);
+  · a Monarquia: a azul e branca de 1830, a branca do reino e a do Reino Unido com o Brasil, de 1816;
+  · as Juntas, os regimes das árvores (Quarta República, República Nova, Estado Federado, Estado Novíssimo, Federação
+    Lusíada, Quinto Império, as Repúblicas Populares) e os dezassete regimes que podem sair vencedores da guerra civil: a
+    bandeira deles ou a Bandeira Nacional; a Comuna, a sua ou a rubro-negra;
+  · as fações da guerra civil, quando jogas com uma delas, têm as mesmas escolhas.
+  Muda só a bandeira: o nome, a cor no mapa e o resto ficam iguais. Não custa nada e fica guardada por regime: se o governo
+  muda e o regime continua (o PS perde para a AD, por exemplo), a bandeira fica; se o regime cai e um dia volta, volta com
+  a bandeira que escolheste. A Inteligência Artificial nunca muda de bandeira.
 
 O QUE HÁ DE NOVO NA 5.2
 - As 63 bandeiras do mod foram redesenhadas de raiz, lisas e com brasões grandes, ao jeito das do Kaiserredux:
@@ -54,7 +73,7 @@ O QUE HÁ DE NOVO NA 5.2
   requisito mudou.
 - Os quadrados das fações no painel de política e as bandeiras do ecrã de escolha usam os desenhos novos.
 
-O QUE HAVIA DE NOVO NA 5.1
+O QUE HÁ DE NOVO NA 5.1
 - O ecrã de escolha do país, como o da Rússia. Na caixa ao lado do nome aparecem as bandeiras de seis países que se podem
   jogar com árvores de focos: Portugal e cinco das dezoito fações da guerra civil (Portugal Revolucionário, a Junta de
   Salvação Nacional, a Junta Governativa do Reino, os Açores e a Defesa do Barroso). Por baixo, três temas do mod («Vota!»,
@@ -286,12 +305,12 @@ O QUE HÁ DE NOVO NA 4.0
 - Bandeiras verdadeiras: FP-25, FLA, FLAMA, Terra de Miranda, PCTP/MRPP, Brigadas Revolucionárias, a União Ibérica (bandeira
   federalista de 1854), a Quarta República (proposta de Guerra Junqueiro, 1911) e a República Nova (proposta de Duarte Gomes Leal,
   1911). As árvores dos partidos levam os símbolos verdadeiros do PS, PSD, Chega, IL, Bloco, PCP e Livre.
-- Decisões: passam de 18 para 264. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
+- Decisões: passam de 18 para 275. Uma categoria para cada fação, mais guerra, reconstrução, conquista e governo em paz.
 
 O QUE TEM AO TODO
 - 70 árvores com 2113 focos, encadeadas e com finais. A linha principal acaba por volta de 2031.
   Com todos os ramos opcionais, uma campanha passa de 2040.
-- 69 super eventos, 576 espíritos nacionais, 253 acontecimentos e 103 líderes.
+- 69 super eventos, 576 espíritos nacionais, 254 acontecimentos e 103 líderes.
 
 TUDO ISTO É FICÇÃO. Nos super eventos, as frases assinadas por figuras históricas são citações delas, às vezes traduzidas ou
 encurtadas. As que dizem «a partir de» foram adaptadas. Nenhuma fala foi inventada para pessoas reais.
@@ -401,6 +420,8 @@ OUTROS CRÉDITOS
   federalista ibérica de 1854, PCTP/MRPP, Chega, PSD, AD, PCP, Bloco de Esquerda e Livre. As outras bandeiras dos movimentos
   foram desenhadas para o mod. Bandeiras nacionais: flag-icons, MIT.
 - Bandeiras da 5.2: redesenhadas em vetor para o mod. As do Kaiserredux serviram só de referência de estilo; não há nenhuma copiada.
+- Bandeiras que se escolhem na 5.3: a do 31 de Janeiro e o primeiro projeto da comissão de 1910 foram desenhados a partir das
+  descrições do Flags of the World; a Bandeira Vermelha e a Bandeira da Revolução são inventadas para o jogo.
 - Recortes dos ícones: muitos vêm dos ícones do The Fire Rises e do The Fire Redux, recortados com MobileSAM (Apache 2.0).
   Letras: Inter, Bebas Neue, Saira Stencil One, Black Ops One, Alfa Slab One, Staatliches, Big Shoulders Stencil e Anton (SIL OFL 1.1).
 - Mapas de apoio: Natural Earth, domínio público. Retrato d'O Encoberto: MakeHuman, CC0.

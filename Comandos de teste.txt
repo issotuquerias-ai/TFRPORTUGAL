@@ -1,4 +1,4 @@
-﻿PORTUGAL EM CHAMAS 5.2 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
+﻿PORTUGAL EM CHAMAS 5.3 — COMANDOS PARA TESTAR OS ACONTECIMENTOS
 ==================================================================
 
 Abre a consola (a tecla à esquerda do 1) e escreve um comando de cada vez, por exemplo:  event ptx.914
@@ -15,44 +15,16 @@ SALAS DE ENSAIO (atalhos com escolhas)
    event ptx.913     o Ultramar e o caminho secreto
    event ptx.914     a Assembleia: votar já, censura, eleições antecipadas, referendo
    event ptx.915     a imprensa e a economia: casos, imagem, notação, resgate, greve, uma notícia no jornal
+   event ptx.916     as bandeiras: mudar de regime e ver as bandeiras que cada um pode escolher
 
-PARA VER O QUE MUDOU NA 5.2 (não há acontecimentos novos nem mudados; mudam bandeiras, ícones e árvores)
-   event ptx.903     abre qualquer árvore de focos: vê os ícones e a arrumação nova
-   event ptx.901     começa a guerra civil: vê as bandeiras das dezoito fações no mapa
-   tag PTA           depois da guerra começar, passa a jogar com uma fação e vê a bandeira grande; «tag POR» volta a Portugal
-                     (PTA PTB PTC PTE PTG PTI PTJ PTK PTL PTM PTN PTQ PTR PTS PTT PTV PTW PTZ)
-   event ptx.902     acaba a guerra e ficas com o país: vê a bandeira da fação que ganhou
-   event ptx.913     o Ultramar: vê as bandeiras das províncias
-   focus.autocomplete   os focos acabam num dia: o último de cada regime muda a bandeira
+NOVOS NA 5.3 (em relação à 5.2)
+   event ptx.916     Sala de Ensaio: as Bandeiras
 
-NOVOS NA 5.1 (em relação à 5.0)
-   event ptx.1009    Casas em Lisboa Mais Caras do que Nunca  (notícia)
-   event ptx.1010    Seca no Alentejo  (notícia)
-   event ptx.1011    Escritora Portuguesa Vence Prémio Internacional  (notícia)
-   event ptx.1012    Novo Aeroporto de Lisboa: Mais um Estudo  (notícia)
-   event ptx.1013    Clube Português na Final Europeia  (notícia)
-   event ptx.1083    A Web Summit Volta a Lisboa  (notícia)
-   event ptx.1090    Portugal Vota: … à Frente  (notícia)
-   event ptx.1091    Cai o Governo em Lisboa  (notícia)
-   event ptx.1092    Portugal Sem Orçamento  (notícia)
-   event ptx.1093    Portugal Pede Ajuda Externa  (notícia)
-   event ptx.1094    Greve Geral em Portugal  (notícia)
-   event ptx.1095    Portugal Diz Sim às Regiões  (notícia)
-   event ptx.1096    Portugueses Recusam a Regionalização  (notícia)
-   event ptx.1097    Dívida Portuguesa Volta ao «Lixo»  (notícia)
-   event ptx.1098    Incêndios Devastam o Interior de Portugal  (notícia)
-   event ptx.1099    Recorde de Turistas em Portugal  (notícia)
+MUDADOS NA 5.3
+   event ptx.25      Madrid Disse que Sim
+   event ptx.903     Sala de Ensaio: as Árvores
 
-MUDADOS NA 5.1
-   event ptx.915     Sala de Ensaio: a Imprensa e a Economia
-   event ptx.1064    Chumbada na Assembleia
-   event ptx.1068    O Governo Caiu
-   event ptx.1086    Os Juros Disparam
-   event ptx.1087    Greve Geral
-   event ptx.1088    O País Disse Sim
-   event ptx.1089    O País Disse Não
-
-TODOS OS ACONTECIMENTOS (368)
+TODOS OS ACONTECIMENTOS (369)
 
 -- O início e a crise --
    event ptx.1       À Beira-Mar Plantado
@@ -322,6 +294,7 @@ TODOS OS ACONTECIMENTOS (368)
    event ptx.913     Sala de Ensaio: o Ultramar e o Segredo
    event ptx.914     Sala de Ensaio: a Assembleia
    event ptx.915     Sala de Ensaio: a Imprensa e a Economia
+   event ptx.916     Sala de Ensaio: as Bandeiras
 
 -- A guerra civil: as fações levantam-se --
    event ptx.950     (escondido) CUIDADO: dá o passo seguinte da guerra civil

@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 5.3 — Escolher a bandeira
+*31 dez 2026*
+
+- Nova categoria «A Bandeira» nas decisões, como no Kaiserredux: cada regime escolhe entre as suas bandeiras. A República tem quatro: a Bandeira Nacional, a do 31 de Janeiro de 1891, o primeiro projeto da comissão de 1910 e a proposta de Guerra Junqueiro.
+- A República Socialista pode hastear a Bandeira da Revolução ou a Bandeira Vermelha (inventadas para o jogo); a Monarquia escolhe entre a azul e branca de 1830, a branca do reino e a do Reino Unido de 1816; as Juntas, os regimes das árvores e os dezassete vencedores possíveis da guerra civil podem hastear a Bandeira Nacional; a Comuna, a rubro-negra.
+- Só muda a bandeira: o nome e a cor no mapa ficam. É grátis e fica guardada por regime, mesmo quando o governo muda. A IA nunca muda de bandeira.
+- Para testar: event ptx.916 muda de regime (República, República Socialista, Reino, Junta, a Revolução vencedora, a Comuna) para veres as bandeiras de cada um.
+
 ## 5.2 — Bandeiras novas, colagens e árvores compactas
 *31 dez 2026*
 

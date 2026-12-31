@@ -1,0 +1,1344 @@
+# The Fire Rises: Portugal em Chamas 5.3
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_band_sem_tag = {
+	NOT = {
+		OR = {
+			has_cosmetic_tag = GOD_Portuguese_State
+			has_cosmetic_tag = POR_bourbon_kingdom_of_portugal
+			has_cosmetic_tag = PTX_B_comuna_rn
+			has_cosmetic_tag = PTX_B_europa_nac
+			has_cosmetic_tag = PTX_B_gcprec_nac
+			has_cosmetic_tag = PTX_B_gcprec_verm
+			has_cosmetic_tag = PTX_B_gcrei_real
+			has_cosmetic_tag = PTX_B_gcrei_ru
+			has_cosmetic_tag = PTX_B_integral_azb
+			has_cosmetic_tag = PTX_B_integral_ru
+			has_cosmetic_tag = PTX_B_junta_nac
+			has_cosmetic_tag = PTX_B_lusiada_nac
+			has_cosmetic_tag = PTX_B_mrpp_nac
+			has_cosmetic_tag = PTX_B_novissimo_nac
+			has_cosmetic_tag = PTX_B_popular_nac
+			has_cosmetic_tag = PTX_B_popular_rev
+			has_cosmetic_tag = PTX_B_quarta_nac
+			has_cosmetic_tag = PTX_B_quartam_nac
+			has_cosmetic_tag = PTX_B_quinto_nac
+			has_cosmetic_tag = PTX_B_reino_real
+			has_cosmetic_tag = PTX_B_reino_ru
+			has_cosmetic_tag = PTX_B_reinounido_azb
+			has_cosmetic_tag = PTX_B_reinounido_real
+			has_cosmetic_tag = PTX_B_vaco_nac
+			has_cosmetic_tag = PTX_B_vagr_nac
+			has_cosmetic_tag = PTX_B_vbar_nac
+			has_cosmetic_tag = PTX_B_vcar_nac
+			has_cosmetic_tag = PTX_B_vcor_real
+			has_cosmetic_tag = PTX_B_vcor_ru
+			has_cosmetic_tag = PTX_B_vest_nac
+			has_cosmetic_tag = PTX_B_vfat_nac
+			has_cosmetic_tag = PTX_B_vfp_nac
+			has_cosmetic_tag = PTX_B_vjun_nac
+			has_cosmetic_tag = PTX_B_vmad_nac
+			has_cosmetic_tag = PTX_B_vmal_nac
+			has_cosmetic_tag = PTX_B_vmir_nac
+			has_cosmetic_tag = PTX_B_vmrp_nac
+			has_cosmetic_tag = PTX_B_vmz_nac
+			has_cosmetic_tag = PTX_B_vnac_nac
+			has_cosmetic_tag = PTX_B_vrec_nac
+			has_cosmetic_tag = PTX_B_vrev_nac
+			has_cosmetic_tag = PTX_B_vrev_rev
+			has_cosmetic_tag = PTX_COMUNA
+			has_cosmetic_tag = PTX_ESTADO_NOVO
+			has_cosmetic_tag = PTX_EUROPA
+			has_cosmetic_tag = PTX_GC_PREC
+			has_cosmetic_tag = PTX_GC_REI
+			has_cosmetic_tag = PTX_IBERIA
+			has_cosmetic_tag = PTX_IMPERIO
+			has_cosmetic_tag = PTX_INTEGRAL
+			has_cosmetic_tag = PTX_JUNTA
+			has_cosmetic_tag = PTX_LUSIADA
+			has_cosmetic_tag = PTX_MRPP
+			has_cosmetic_tag = PTX_NOVISSIMO
+			has_cosmetic_tag = PTX_POPULAR
+			has_cosmetic_tag = PTX_QUARTA
+			has_cosmetic_tag = PTX_QUARTA_M
+			has_cosmetic_tag = PTX_QUINTO
+			has_cosmetic_tag = PTX_REINO
+			has_cosmetic_tag = PTX_REINO_UNIDO
+			has_cosmetic_tag = PTX_U_ANG
+			has_cosmetic_tag = PTX_U_CAB
+			has_cosmetic_tag = PTX_U_ETI
+			has_cosmetic_tag = PTX_U_GNB
+			has_cosmetic_tag = PTX_U_MAC
+			has_cosmetic_tag = PTX_U_MZB
+			has_cosmetic_tag = PTX_U_PIN
+			has_cosmetic_tag = PTX_U_SAO
+			has_cosmetic_tag = PTX_V_aco
+			has_cosmetic_tag = PTX_V_agr
+			has_cosmetic_tag = PTX_V_bar
+			has_cosmetic_tag = PTX_V_car
+			has_cosmetic_tag = PTX_V_cor
+			has_cosmetic_tag = PTX_V_est
+			has_cosmetic_tag = PTX_V_fat
+			has_cosmetic_tag = PTX_V_fp
+			has_cosmetic_tag = PTX_V_jun
+			has_cosmetic_tag = PTX_V_mad
+			has_cosmetic_tag = PTX_V_mal
+			has_cosmetic_tag = PTX_V_mir
+			has_cosmetic_tag = PTX_V_mrp
+			has_cosmetic_tag = PTX_V_mz
+			has_cosmetic_tag = PTX_V_nac
+			has_cosmetic_tag = PTX_V_rec
+			has_cosmetic_tag = PTX_V_rev
+		}
+	}
+}
+
+ptx_band_f_rep = {
+	tag = POR
+	ptx_band_sem_tag = yes
+	NOT = { OR = { has_government = communist has_government = totalitarian_socialist } }
+}
+
+ptx_band_escolheu_rep = {
+	OR = {
+		has_country_flag = ptx_band_rep_j31
+		has_country_flag = ptx_band_rep_c10
+		has_country_flag = ptx_band_rep_gj
+	}
+}
+
+ptx_band_f_soc = {
+	tag = POR
+	ptx_band_sem_tag = yes
+	OR = { has_government = communist has_government = totalitarian_socialist }
+}
+
+ptx_band_escolheu_soc = {
+	OR = {
+		has_country_flag = ptx_band_soc_rev
+		has_country_flag = ptx_band_soc_verm
+	}
+}
+
+ptx_band_f_popular = {
+	OR = {
+		has_cosmetic_tag = PTX_POPULAR
+		has_cosmetic_tag = PTX_B_popular_rev
+		has_cosmetic_tag = PTX_B_popular_nac
+	}
+}
+
+ptx_band_escolheu_popular = {
+	OR = {
+		has_country_flag = ptx_band_popular_rev
+		has_country_flag = ptx_band_popular_nac
+	}
+}
+
+ptx_band_f_gcprec = {
+	OR = {
+		has_cosmetic_tag = PTX_GC_PREC
+		has_cosmetic_tag = PTX_B_gcprec_verm
+		has_cosmetic_tag = PTX_B_gcprec_nac
+	}
+}
+
+ptx_band_escolheu_gcprec = {
+	OR = {
+		has_country_flag = ptx_band_gcprec_verm
+		has_country_flag = ptx_band_gcprec_nac
+	}
+}
+
+ptx_band_f_mrpp = {
+	OR = {
+		has_cosmetic_tag = PTX_MRPP
+		has_cosmetic_tag = PTX_B_mrpp_nac
+	}
+}
+
+ptx_band_escolheu_mrpp = {
+	OR = {
+		has_country_flag = ptx_band_mrpp_nac
+	}
+}
+
+ptx_band_f_comuna = {
+	OR = {
+		has_cosmetic_tag = PTX_COMUNA
+		has_cosmetic_tag = PTX_B_comuna_rn
+	}
+}
+
+ptx_band_escolheu_comuna = {
+	OR = {
+		has_country_flag = ptx_band_comuna_rn
+	}
+}
+
+ptx_band_f_reino = {
+	OR = {
+		has_cosmetic_tag = PTX_REINO
+		has_cosmetic_tag = PTX_B_reino_real
+		has_cosmetic_tag = PTX_B_reino_ru
+	}
+}
+
+ptx_band_escolheu_reino = {
+	OR = {
+		has_country_flag = ptx_band_reino_real
+		has_country_flag = ptx_band_reino_ru
+	}
+}
+
+ptx_band_f_gcrei = {
+	OR = {
+		has_cosmetic_tag = PTX_GC_REI
+		has_cosmetic_tag = PTX_B_gcrei_real
+		has_cosmetic_tag = PTX_B_gcrei_ru
+	}
+}
+
+ptx_band_escolheu_gcrei = {
+	OR = {
+		has_country_flag = ptx_band_gcrei_real
+		has_country_flag = ptx_band_gcrei_ru
+	}
+}
+
+ptx_band_f_integral = {
+	OR = {
+		has_cosmetic_tag = PTX_INTEGRAL
+		has_cosmetic_tag = PTX_B_integral_azb
+		has_cosmetic_tag = PTX_B_integral_ru
+	}
+}
+
+ptx_band_escolheu_integral = {
+	OR = {
+		has_country_flag = ptx_band_integral_azb
+		has_country_flag = ptx_band_integral_ru
+	}
+}
+
+ptx_band_f_reinounido = {
+	OR = {
+		has_cosmetic_tag = PTX_REINO_UNIDO
+		has_cosmetic_tag = PTX_B_reinounido_azb
+		has_cosmetic_tag = PTX_B_reinounido_real
+	}
+}
+
+ptx_band_escolheu_reinounido = {
+	OR = {
+		has_country_flag = ptx_band_reinounido_azb
+		has_country_flag = ptx_band_reinounido_real
+	}
+}
+
+ptx_band_f_junta = {
+	OR = {
+		has_cosmetic_tag = PTX_JUNTA
+		has_cosmetic_tag = PTX_B_junta_nac
+	}
+}
+
+ptx_band_escolheu_junta = {
+	OR = {
+		has_country_flag = ptx_band_junta_nac
+	}
+}
+
+ptx_band_f_quarta = {
+	OR = {
+		has_cosmetic_tag = PTX_QUARTA
+		has_cosmetic_tag = PTX_B_quarta_nac
+	}
+}
+
+ptx_band_escolheu_quarta = {
+	OR = {
+		has_country_flag = ptx_band_quarta_nac
+	}
+}
+
+ptx_band_f_quartam = {
+	OR = {
+		has_cosmetic_tag = PTX_QUARTA_M
+		has_cosmetic_tag = PTX_B_quartam_nac
+	}
+}
+
+ptx_band_escolheu_quartam = {
+	OR = {
+		has_country_flag = ptx_band_quartam_nac
+	}
+}
+
+ptx_band_f_europa = {
+	OR = {
+		has_cosmetic_tag = PTX_EUROPA
+		has_cosmetic_tag = PTX_B_europa_nac
+	}
+}
+
+ptx_band_escolheu_europa = {
+	OR = {
+		has_country_flag = ptx_band_europa_nac
+	}
+}
+
+ptx_band_f_novissimo = {
+	OR = {
+		has_cosmetic_tag = PTX_NOVISSIMO
+		has_cosmetic_tag = PTX_B_novissimo_nac
+	}
+}
+
+ptx_band_escolheu_novissimo = {
+	OR = {
+		has_country_flag = ptx_band_novissimo_nac
+	}
+}
+
+ptx_band_f_lusiada = {
+	OR = {
+		has_cosmetic_tag = PTX_LUSIADA
+		has_cosmetic_tag = PTX_B_lusiada_nac
+	}
+}
+
+ptx_band_escolheu_lusiada = {
+	OR = {
+		has_country_flag = ptx_band_lusiada_nac
+	}
+}
+
+ptx_band_f_quinto = {
+	OR = {
+		has_cosmetic_tag = PTX_QUINTO
+		has_cosmetic_tag = PTX_B_quinto_nac
+	}
+}
+
+ptx_band_escolheu_quinto = {
+	OR = {
+		has_country_flag = ptx_band_quinto_nac
+	}
+}
+
+ptx_band_f_vrev = {
+	OR = {
+		has_cosmetic_tag = PTX_V_rev
+		has_cosmetic_tag = PTX_B_vrev_rev
+		has_cosmetic_tag = PTX_B_vrev_nac
+	}
+}
+
+ptx_band_escolheu_vrev = {
+	OR = {
+		has_country_flag = ptx_band_vrev_rev
+		has_country_flag = ptx_band_vrev_nac
+	}
+}
+
+ptx_band_f_vcor = {
+	OR = {
+		has_cosmetic_tag = PTX_V_cor
+		has_cosmetic_tag = PTX_B_vcor_real
+		has_cosmetic_tag = PTX_B_vcor_ru
+	}
+}
+
+ptx_band_escolheu_vcor = {
+	OR = {
+		has_country_flag = ptx_band_vcor_real
+		has_country_flag = ptx_band_vcor_ru
+	}
+}
+
+ptx_band_f_vjun = {
+	OR = {
+		has_cosmetic_tag = PTX_V_jun
+		has_cosmetic_tag = PTX_B_vjun_nac
+	}
+}
+
+ptx_band_escolheu_vjun = {
+	OR = {
+		has_country_flag = ptx_band_vjun_nac
+	}
+}
+
+ptx_band_f_vnac = {
+	OR = {
+		has_cosmetic_tag = PTX_V_nac
+		has_cosmetic_tag = PTX_B_vnac_nac
+	}
+}
+
+ptx_band_escolheu_vnac = {
+	OR = {
+		has_country_flag = ptx_band_vnac_nac
+	}
+}
+
+ptx_band_f_vmal = {
+	OR = {
+		has_cosmetic_tag = PTX_V_mal
+		has_cosmetic_tag = PTX_B_vmal_nac
+	}
+}
+
+ptx_band_escolheu_vmal = {
+	OR = {
+		has_country_flag = ptx_band_vmal_nac
+	}
+}
+
+ptx_band_f_vrec = {
+	OR = {
+		has_cosmetic_tag = PTX_V_rec
+		has_cosmetic_tag = PTX_B_vrec_nac
+	}
+}
+
+ptx_band_escolheu_vrec = {
+	OR = {
+		has_country_flag = ptx_band_vrec_nac
+	}
+}
+
+ptx_band_f_vfp = {
+	OR = {
+		has_cosmetic_tag = PTX_V_fp
+		has_cosmetic_tag = PTX_B_vfp_nac
+	}
+}
+
+ptx_band_escolheu_vfp = {
+	OR = {
+		has_country_flag = ptx_band_vfp_nac
+	}
+}
+
+ptx_band_f_vmrp = {
+	OR = {
+		has_cosmetic_tag = PTX_V_mrp
+		has_cosmetic_tag = PTX_B_vmrp_nac
+	}
+}
+
+ptx_band_escolheu_vmrp = {
+	OR = {
+		has_country_flag = ptx_band_vmrp_nac
+	}
+}
+
+ptx_band_f_vest = {
+	OR = {
+		has_cosmetic_tag = PTX_V_est
+		has_cosmetic_tag = PTX_B_vest_nac
+	}
+}
+
+ptx_band_escolheu_vest = {
+	OR = {
+		has_country_flag = ptx_band_vest_nac
+	}
+}
+
+ptx_band_f_vagr = {
+	OR = {
+		has_cosmetic_tag = PTX_V_agr
+		has_cosmetic_tag = PTX_B_vagr_nac
+	}
+}
+
+ptx_band_escolheu_vagr = {
+	OR = {
+		has_country_flag = ptx_band_vagr_nac
+	}
+}
+
+ptx_band_f_vmz = {
+	OR = {
+		has_cosmetic_tag = PTX_V_mz
+		has_cosmetic_tag = PTX_B_vmz_nac
+	}
+}
+
+ptx_band_escolheu_vmz = {
+	OR = {
+		has_country_flag = ptx_band_vmz_nac
+	}
+}
+
+ptx_band_f_vcar = {
+	OR = {
+		has_cosmetic_tag = PTX_V_car
+		has_cosmetic_tag = PTX_B_vcar_nac
+	}
+}
+
+ptx_band_escolheu_vcar = {
+	OR = {
+		has_country_flag = ptx_band_vcar_nac
+	}
+}
+
+ptx_band_f_vfat = {
+	OR = {
+		has_cosmetic_tag = PTX_V_fat
+		has_cosmetic_tag = PTX_B_vfat_nac
+	}
+}
+
+ptx_band_escolheu_vfat = {
+	OR = {
+		has_country_flag = ptx_band_vfat_nac
+	}
+}
+
+ptx_band_f_vaco = {
+	OR = {
+		has_cosmetic_tag = PTX_V_aco
+		has_cosmetic_tag = PTX_B_vaco_nac
+	}
+}
+
+ptx_band_escolheu_vaco = {
+	OR = {
+		has_country_flag = ptx_band_vaco_nac
+	}
+}
+
+ptx_band_f_vmad = {
+	OR = {
+		has_cosmetic_tag = PTX_V_mad
+		has_cosmetic_tag = PTX_B_vmad_nac
+	}
+}
+
+ptx_band_escolheu_vmad = {
+	OR = {
+		has_country_flag = ptx_band_vmad_nac
+	}
+}
+
+ptx_band_f_vbar = {
+	OR = {
+		has_cosmetic_tag = PTX_V_bar
+		has_cosmetic_tag = PTX_B_vbar_nac
+	}
+}
+
+ptx_band_escolheu_vbar = {
+	OR = {
+		has_country_flag = ptx_band_vbar_nac
+	}
+}
+
+ptx_band_f_vmir = {
+	OR = {
+		has_cosmetic_tag = PTX_V_mir
+		has_cosmetic_tag = PTX_B_vmir_nac
+	}
+}
+
+ptx_band_escolheu_vmir = {
+	OR = {
+		has_country_flag = ptx_band_vmir_nac
+	}
+}
+
+ptx_band_f_ptr = {
+	tag = PTR
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptr = {
+	OR = {
+		has_country_flag = ptx_band_ptr_j31
+		has_country_flag = ptx_band_ptr_c10
+		has_country_flag = ptx_band_ptr_gj
+	}
+}
+
+ptx_band_f_ptv = {
+	tag = PTV
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptv = {
+	OR = {
+		has_country_flag = ptx_band_ptv_verm
+		has_country_flag = ptx_band_ptv_nac
+	}
+}
+
+ptx_band_f_ptc = {
+	tag = PTC
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptc = {
+	OR = {
+		has_country_flag = ptx_band_ptc_real
+		has_country_flag = ptx_band_ptc_ru
+	}
+}
+
+ptx_band_f_ptj = {
+	tag = PTJ
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptj = {
+	OR = {
+		has_country_flag = ptx_band_ptj_nac
+	}
+}
+
+ptx_band_f_ptk = {
+	tag = PTK
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptk = {
+	OR = {
+		has_country_flag = ptx_band_ptk_nac
+	}
+}
+
+ptx_band_f_ptl = {
+	tag = PTL
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptl = {
+	OR = {
+		has_country_flag = ptx_band_ptl_nac
+	}
+}
+
+ptx_band_f_ptt = {
+	tag = PTT
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptt = {
+	OR = {
+		has_country_flag = ptx_band_ptt_nac
+	}
+}
+
+ptx_band_f_ptz = {
+	tag = PTZ
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptz = {
+	OR = {
+		has_country_flag = ptx_band_ptz_nac
+	}
+}
+
+ptx_band_f_pts = {
+	tag = PTS
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_pts = {
+	OR = {
+		has_country_flag = ptx_band_pts_nac
+	}
+}
+
+ptx_band_f_pte = {
+	tag = PTE
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_pte = {
+	OR = {
+		has_country_flag = ptx_band_pte_nac
+	}
+}
+
+ptx_band_f_ptq = {
+	tag = PTQ
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptq = {
+	OR = {
+		has_country_flag = ptx_band_ptq_nac
+	}
+}
+
+ptx_band_f_ptb = {
+	tag = PTB
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptb = {
+	OR = {
+		has_country_flag = ptx_band_ptb_nac
+	}
+}
+
+ptx_band_f_ptg = {
+	tag = PTG
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptg = {
+	OR = {
+		has_country_flag = ptx_band_ptg_nac
+	}
+}
+
+ptx_band_f_pti = {
+	tag = PTI
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_pti = {
+	OR = {
+		has_country_flag = ptx_band_pti_nac
+	}
+}
+
+ptx_band_f_pta = {
+	tag = PTA
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_pta = {
+	OR = {
+		has_country_flag = ptx_band_pta_nac
+	}
+}
+
+ptx_band_f_ptm = {
+	tag = PTM
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptm = {
+	OR = {
+		has_country_flag = ptx_band_ptm_nac
+	}
+}
+
+ptx_band_f_ptn = {
+	tag = PTN
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptn = {
+	OR = {
+		has_country_flag = ptx_band_ptn_nac
+	}
+}
+
+ptx_band_f_ptw = {
+	tag = PTW
+	ptx_band_sem_tag = yes
+}
+
+ptx_band_escolheu_ptw = {
+	OR = {
+		has_country_flag = ptx_band_ptw_nac
+	}
+}
+
+ptx_band_pode_nac = {
+	OR = {
+		AND = {
+			ptx_band_f_rep = yes
+			ptx_band_escolheu_rep = yes
+		}
+		AND = {
+			ptx_band_f_soc = yes
+			ptx_band_escolheu_soc = yes
+		}
+		AND = {
+			ptx_band_f_popular = yes
+			NOT = { has_country_flag = ptx_band_popular_nac }
+		}
+		AND = {
+			ptx_band_f_gcprec = yes
+			NOT = { has_country_flag = ptx_band_gcprec_nac }
+		}
+		AND = {
+			ptx_band_f_mrpp = yes
+			NOT = { has_country_flag = ptx_band_mrpp_nac }
+		}
+		AND = {
+			ptx_band_f_junta = yes
+			NOT = { has_country_flag = ptx_band_junta_nac }
+		}
+		AND = {
+			ptx_band_f_quarta = yes
+			NOT = { has_country_flag = ptx_band_quarta_nac }
+		}
+		AND = {
+			ptx_band_f_quartam = yes
+			NOT = { has_country_flag = ptx_band_quartam_nac }
+		}
+		AND = {
+			ptx_band_f_europa = yes
+			NOT = { has_country_flag = ptx_band_europa_nac }
+		}
+		AND = {
+			ptx_band_f_novissimo = yes
+			NOT = { has_country_flag = ptx_band_novissimo_nac }
+		}
+		AND = {
+			ptx_band_f_lusiada = yes
+			NOT = { has_country_flag = ptx_band_lusiada_nac }
+		}
+		AND = {
+			ptx_band_f_quinto = yes
+			NOT = { has_country_flag = ptx_band_quinto_nac }
+		}
+		AND = {
+			ptx_band_f_vrev = yes
+			NOT = { has_country_flag = ptx_band_vrev_nac }
+		}
+		AND = {
+			ptx_band_f_vjun = yes
+			NOT = { has_country_flag = ptx_band_vjun_nac }
+		}
+		AND = {
+			ptx_band_f_vnac = yes
+			NOT = { has_country_flag = ptx_band_vnac_nac }
+		}
+		AND = {
+			ptx_band_f_vmal = yes
+			NOT = { has_country_flag = ptx_band_vmal_nac }
+		}
+		AND = {
+			ptx_band_f_vrec = yes
+			NOT = { has_country_flag = ptx_band_vrec_nac }
+		}
+		AND = {
+			ptx_band_f_vfp = yes
+			NOT = { has_country_flag = ptx_band_vfp_nac }
+		}
+		AND = {
+			ptx_band_f_vmrp = yes
+			NOT = { has_country_flag = ptx_band_vmrp_nac }
+		}
+		AND = {
+			ptx_band_f_vest = yes
+			NOT = { has_country_flag = ptx_band_vest_nac }
+		}
+		AND = {
+			ptx_band_f_vagr = yes
+			NOT = { has_country_flag = ptx_band_vagr_nac }
+		}
+		AND = {
+			ptx_band_f_vmz = yes
+			NOT = { has_country_flag = ptx_band_vmz_nac }
+		}
+		AND = {
+			ptx_band_f_vcar = yes
+			NOT = { has_country_flag = ptx_band_vcar_nac }
+		}
+		AND = {
+			ptx_band_f_vfat = yes
+			NOT = { has_country_flag = ptx_band_vfat_nac }
+		}
+		AND = {
+			ptx_band_f_vaco = yes
+			NOT = { has_country_flag = ptx_band_vaco_nac }
+		}
+		AND = {
+			ptx_band_f_vmad = yes
+			NOT = { has_country_flag = ptx_band_vmad_nac }
+		}
+		AND = {
+			ptx_band_f_vbar = yes
+			NOT = { has_country_flag = ptx_band_vbar_nac }
+		}
+		AND = {
+			ptx_band_f_vmir = yes
+			NOT = { has_country_flag = ptx_band_vmir_nac }
+		}
+		AND = {
+			ptx_band_f_ptr = yes
+			ptx_band_escolheu_ptr = yes
+		}
+		AND = {
+			ptx_band_f_ptv = yes
+			NOT = { has_country_flag = ptx_band_ptv_nac }
+		}
+		AND = {
+			ptx_band_f_ptj = yes
+			NOT = { has_country_flag = ptx_band_ptj_nac }
+		}
+		AND = {
+			ptx_band_f_ptk = yes
+			NOT = { has_country_flag = ptx_band_ptk_nac }
+		}
+		AND = {
+			ptx_band_f_ptl = yes
+			NOT = { has_country_flag = ptx_band_ptl_nac }
+		}
+		AND = {
+			ptx_band_f_ptt = yes
+			NOT = { has_country_flag = ptx_band_ptt_nac }
+		}
+		AND = {
+			ptx_band_f_ptz = yes
+			NOT = { has_country_flag = ptx_band_ptz_nac }
+		}
+		AND = {
+			ptx_band_f_pts = yes
+			NOT = { has_country_flag = ptx_band_pts_nac }
+		}
+		AND = {
+			ptx_band_f_pte = yes
+			NOT = { has_country_flag = ptx_band_pte_nac }
+		}
+		AND = {
+			ptx_band_f_ptq = yes
+			NOT = { has_country_flag = ptx_band_ptq_nac }
+		}
+		AND = {
+			ptx_band_f_ptb = yes
+			NOT = { has_country_flag = ptx_band_ptb_nac }
+		}
+		AND = {
+			ptx_band_f_ptg = yes
+			NOT = { has_country_flag = ptx_band_ptg_nac }
+		}
+		AND = {
+			ptx_band_f_pti = yes
+			NOT = { has_country_flag = ptx_band_pti_nac }
+		}
+		AND = {
+			ptx_band_f_pta = yes
+			NOT = { has_country_flag = ptx_band_pta_nac }
+		}
+		AND = {
+			ptx_band_f_ptm = yes
+			NOT = { has_country_flag = ptx_band_ptm_nac }
+		}
+		AND = {
+			ptx_band_f_ptn = yes
+			NOT = { has_country_flag = ptx_band_ptn_nac }
+		}
+		AND = {
+			ptx_band_f_ptw = yes
+			NOT = { has_country_flag = ptx_band_ptw_nac }
+		}
+	}
+}
+
+ptx_band_pode_j31 = {
+	OR = {
+		AND = {
+			ptx_band_f_rep = yes
+			NOT = { has_country_flag = ptx_band_rep_j31 }
+		}
+		AND = {
+			ptx_band_f_ptr = yes
+			NOT = { has_country_flag = ptx_band_ptr_j31 }
+		}
+	}
+}
+
+ptx_band_pode_c10 = {
+	OR = {
+		AND = {
+			ptx_band_f_rep = yes
+			NOT = { has_country_flag = ptx_band_rep_c10 }
+		}
+		AND = {
+			ptx_band_f_ptr = yes
+			NOT = { has_country_flag = ptx_band_ptr_c10 }
+		}
+	}
+}
+
+ptx_band_pode_gj = {
+	OR = {
+		AND = {
+			ptx_band_f_rep = yes
+			NOT = { has_country_flag = ptx_band_rep_gj }
+		}
+		AND = {
+			ptx_band_f_quarta = yes
+			ptx_band_escolheu_quarta = yes
+		}
+		AND = {
+			ptx_band_f_ptr = yes
+			NOT = { has_country_flag = ptx_band_ptr_gj }
+		}
+	}
+}
+
+ptx_band_pode_rev = {
+	OR = {
+		AND = {
+			ptx_band_f_soc = yes
+			NOT = { has_country_flag = ptx_band_soc_rev }
+		}
+		AND = {
+			ptx_band_f_popular = yes
+			NOT = { has_country_flag = ptx_band_popular_rev }
+		}
+		AND = {
+			ptx_band_f_gcprec = yes
+			ptx_band_escolheu_gcprec = yes
+		}
+		AND = {
+			ptx_band_f_vrev = yes
+			NOT = { has_country_flag = ptx_band_vrev_rev }
+		}
+		AND = {
+			ptx_band_f_ptv = yes
+			ptx_band_escolheu_ptv = yes
+		}
+	}
+}
+
+ptx_band_pode_verm = {
+	OR = {
+		AND = {
+			ptx_band_f_soc = yes
+			NOT = { has_country_flag = ptx_band_soc_verm }
+		}
+		AND = {
+			ptx_band_f_gcprec = yes
+			NOT = { has_country_flag = ptx_band_gcprec_verm }
+		}
+		AND = {
+			ptx_band_f_ptv = yes
+			NOT = { has_country_flag = ptx_band_ptv_verm }
+		}
+	}
+}
+
+ptx_band_pode_azb = {
+	OR = {
+		AND = {
+			ptx_band_f_reino = yes
+			ptx_band_escolheu_reino = yes
+		}
+		AND = {
+			ptx_band_f_gcrei = yes
+			ptx_band_escolheu_gcrei = yes
+		}
+		AND = {
+			ptx_band_f_integral = yes
+			NOT = { has_country_flag = ptx_band_integral_azb }
+		}
+		AND = {
+			ptx_band_f_reinounido = yes
+			NOT = { has_country_flag = ptx_band_reinounido_azb }
+		}
+		AND = {
+			ptx_band_f_vcor = yes
+			ptx_band_escolheu_vcor = yes
+		}
+		AND = {
+			ptx_band_f_ptc = yes
+			ptx_band_escolheu_ptc = yes
+		}
+	}
+}
+
+ptx_band_pode_real = {
+	OR = {
+		AND = {
+			ptx_band_f_reino = yes
+			NOT = { has_country_flag = ptx_band_reino_real }
+		}
+		AND = {
+			ptx_band_f_gcrei = yes
+			NOT = { has_country_flag = ptx_band_gcrei_real }
+		}
+		AND = {
+			ptx_band_f_integral = yes
+			ptx_band_escolheu_integral = yes
+		}
+		AND = {
+			ptx_band_f_reinounido = yes
+			NOT = { has_country_flag = ptx_band_reinounido_real }
+		}
+		AND = {
+			ptx_band_f_vcor = yes
+			NOT = { has_country_flag = ptx_band_vcor_real }
+		}
+		AND = {
+			ptx_band_f_ptc = yes
+			NOT = { has_country_flag = ptx_band_ptc_real }
+		}
+	}
+}
+
+ptx_band_pode_ru = {
+	OR = {
+		AND = {
+			ptx_band_f_reino = yes
+			NOT = { has_country_flag = ptx_band_reino_ru }
+		}
+		AND = {
+			ptx_band_f_gcrei = yes
+			NOT = { has_country_flag = ptx_band_gcrei_ru }
+		}
+		AND = {
+			ptx_band_f_integral = yes
+			NOT = { has_country_flag = ptx_band_integral_ru }
+		}
+		AND = {
+			ptx_band_f_reinounido = yes
+			ptx_band_escolheu_reinounido = yes
+		}
+		AND = {
+			ptx_band_f_vcor = yes
+			NOT = { has_country_flag = ptx_band_vcor_ru }
+		}
+		AND = {
+			ptx_band_f_ptc = yes
+			NOT = { has_country_flag = ptx_band_ptc_ru }
+		}
+	}
+}
+
+ptx_band_pode_rn = {
+	OR = {
+		AND = {
+			ptx_band_f_comuna = yes
+			NOT = { has_country_flag = ptx_band_comuna_rn }
+		}
+	}
+}
+
+ptx_band_pode_orig = {
+	OR = {
+		AND = {
+			ptx_band_f_popular = yes
+			ptx_band_escolheu_popular = yes
+		}
+		AND = {
+			ptx_band_f_mrpp = yes
+			ptx_band_escolheu_mrpp = yes
+		}
+		AND = {
+			ptx_band_f_comuna = yes
+			ptx_band_escolheu_comuna = yes
+		}
+		AND = {
+			ptx_band_f_junta = yes
+			ptx_band_escolheu_junta = yes
+		}
+		AND = {
+			ptx_band_f_quartam = yes
+			ptx_band_escolheu_quartam = yes
+		}
+		AND = {
+			ptx_band_f_europa = yes
+			ptx_band_escolheu_europa = yes
+		}
+		AND = {
+			ptx_band_f_novissimo = yes
+			ptx_band_escolheu_novissimo = yes
+		}
+		AND = {
+			ptx_band_f_lusiada = yes
+			ptx_band_escolheu_lusiada = yes
+		}
+		AND = {
+			ptx_band_f_quinto = yes
+			ptx_band_escolheu_quinto = yes
+		}
+		AND = {
+			ptx_band_f_vrev = yes
+			ptx_band_escolheu_vrev = yes
+		}
+		AND = {
+			ptx_band_f_vjun = yes
+			ptx_band_escolheu_vjun = yes
+		}
+		AND = {
+			ptx_band_f_vnac = yes
+			ptx_band_escolheu_vnac = yes
+		}
+		AND = {
+			ptx_band_f_vmal = yes
+			ptx_band_escolheu_vmal = yes
+		}
+		AND = {
+			ptx_band_f_vrec = yes
+			ptx_band_escolheu_vrec = yes
+		}
+		AND = {
+			ptx_band_f_vfp = yes
+			ptx_band_escolheu_vfp = yes
+		}
+		AND = {
+			ptx_band_f_vmrp = yes
+			ptx_band_escolheu_vmrp = yes
+		}
+		AND = {
+			ptx_band_f_vest = yes
+			ptx_band_escolheu_vest = yes
+		}
+		AND = {
+			ptx_band_f_vagr = yes
+			ptx_band_escolheu_vagr = yes
+		}
+		AND = {
+			ptx_band_f_vmz = yes
+			ptx_band_escolheu_vmz = yes
+		}
+		AND = {
+			ptx_band_f_vcar = yes
+			ptx_band_escolheu_vcar = yes
+		}
+		AND = {
+			ptx_band_f_vfat = yes
+			ptx_band_escolheu_vfat = yes
+		}
+		AND = {
+			ptx_band_f_vaco = yes
+			ptx_band_escolheu_vaco = yes
+		}
+		AND = {
+			ptx_band_f_vmad = yes
+			ptx_band_escolheu_vmad = yes
+		}
+		AND = {
+			ptx_band_f_vbar = yes
+			ptx_band_escolheu_vbar = yes
+		}
+		AND = {
+			ptx_band_f_vmir = yes
+			ptx_band_escolheu_vmir = yes
+		}
+		AND = {
+			ptx_band_f_ptj = yes
+			ptx_band_escolheu_ptj = yes
+		}
+		AND = {
+			ptx_band_f_ptk = yes
+			ptx_band_escolheu_ptk = yes
+		}
+		AND = {
+			ptx_band_f_ptl = yes
+			ptx_band_escolheu_ptl = yes
+		}
+		AND = {
+			ptx_band_f_ptt = yes
+			ptx_band_escolheu_ptt = yes
+		}
+		AND = {
+			ptx_band_f_ptz = yes
+			ptx_band_escolheu_ptz = yes
+		}
+		AND = {
+			ptx_band_f_pts = yes
+			ptx_band_escolheu_pts = yes
+		}
+		AND = {
+			ptx_band_f_pte = yes
+			ptx_band_escolheu_pte = yes
+		}
+		AND = {
+			ptx_band_f_ptq = yes
+			ptx_band_escolheu_ptq = yes
+		}
+		AND = {
+			ptx_band_f_ptb = yes
+			ptx_band_escolheu_ptb = yes
+		}
+		AND = {
+			ptx_band_f_ptg = yes
+			ptx_band_escolheu_ptg = yes
+		}
+		AND = {
+			ptx_band_f_pti = yes
+			ptx_band_escolheu_pti = yes
+		}
+		AND = {
+			ptx_band_f_pta = yes
+			ptx_band_escolheu_pta = yes
+		}
+		AND = {
+			ptx_band_f_ptm = yes
+			ptx_band_escolheu_ptm = yes
+		}
+		AND = {
+			ptx_band_f_ptn = yes
+			ptx_band_escolheu_ptn = yes
+		}
+		AND = {
+			ptx_band_f_ptw = yes
+			ptx_band_escolheu_ptw = yes
+		}
+	}
+}
+
+ptx_band_tem = {
+	OR = {
+		ptx_band_f_rep = yes
+		ptx_band_f_soc = yes
+		ptx_band_f_popular = yes
+		ptx_band_f_gcprec = yes
+		ptx_band_f_mrpp = yes
+		ptx_band_f_comuna = yes
+		ptx_band_f_reino = yes
+		ptx_band_f_gcrei = yes
+		ptx_band_f_integral = yes
+		ptx_band_f_reinounido = yes
+		ptx_band_f_junta = yes
+		ptx_band_f_quarta = yes
+		ptx_band_f_quartam = yes
+		ptx_band_f_europa = yes
+		ptx_band_f_novissimo = yes
+		ptx_band_f_lusiada = yes
+		ptx_band_f_quinto = yes
+		ptx_band_f_vrev = yes
+		ptx_band_f_vcor = yes
+		ptx_band_f_vjun = yes
+		ptx_band_f_vnac = yes
+		ptx_band_f_vmal = yes
+		ptx_band_f_vrec = yes
+		ptx_band_f_vfp = yes
+		ptx_band_f_vmrp = yes
+		ptx_band_f_vest = yes
+		ptx_band_f_vagr = yes
+		ptx_band_f_vmz = yes
+		ptx_band_f_vcar = yes
+		ptx_band_f_vfat = yes
+		ptx_band_f_vaco = yes
+		ptx_band_f_vmad = yes
+		ptx_band_f_vbar = yes
+		ptx_band_f_vmir = yes
+		ptx_band_f_ptr = yes
+		ptx_band_f_ptv = yes
+		ptx_band_f_ptc = yes
+		ptx_band_f_ptj = yes
+		ptx_band_f_ptk = yes
+		ptx_band_f_ptl = yes
+		ptx_band_f_ptt = yes
+		ptx_band_f_ptz = yes
+		ptx_band_f_pts = yes
+		ptx_band_f_pte = yes
+		ptx_band_f_ptq = yes
+		ptx_band_f_ptb = yes
+		ptx_band_f_ptg = yes
+		ptx_band_f_pti = yes
+		ptx_band_f_pta = yes
+		ptx_band_f_ptm = yes
+		ptx_band_f_ptn = yes
+		ptx_band_f_ptw = yes
+	}
+}
+

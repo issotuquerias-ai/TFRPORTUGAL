@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 # Efeitos com script do submod
@@ -2374,6 +2374,7 @@ ptx_tomar_poder_ps = {
 		clr_country_flag = ptx_no_poder_pcp
 		set_country_flag = ptx_no_poder_ps
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2023.12.17
@@ -2466,6 +2467,7 @@ ptx_tomar_poder_ad = {
 		clr_country_flag = ptx_no_poder_pcp
 		set_country_flag = ptx_no_poder_ad
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2022.7.3
@@ -2527,6 +2529,7 @@ ptx_tomar_poder_chega = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = authoritarian_democrat
@@ -2586,6 +2589,7 @@ ptx_tomar_poder_esquerda = {
 		clr_country_flag = ptx_no_poder_pcp
 		set_country_flag = ptx_no_poder_esquerda
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2023.12.17
@@ -2685,6 +2689,7 @@ ptx_tomar_poder_il = {
 		clr_country_flag = ptx_no_poder_pcp
 		set_country_flag = ptx_no_poder_il
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2023.1.22
@@ -2776,6 +2781,7 @@ ptx_tomar_poder_bloco = {
 		clr_country_flag = ptx_no_poder_pcp
 		set_country_flag = ptx_no_poder_bloco
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2026.3.9
@@ -2833,6 +2839,7 @@ ptx_tomar_poder_pcp = {
 		clr_country_flag = ptx_no_poder_bloco
 		set_country_flag = ptx_no_poder_pcp
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				date < 2022.11.12
@@ -2894,6 +2901,7 @@ ptx_tomar_poder_prec = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = communist
@@ -2933,6 +2941,7 @@ ptx_tomar_poder_junta = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_JUNTA
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = nationalist
@@ -2972,6 +2981,7 @@ ptx_tomar_poder_restauracao = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_REINO
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = conservative
@@ -3344,6 +3354,7 @@ ptx_tomar_poder_fim_sos = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = social_democrat
@@ -3419,6 +3430,7 @@ ptx_tomar_poder_gc_prec = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_GC_PREC
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = communist
@@ -3457,6 +3469,7 @@ ptx_tomar_poder_gc_junta = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_JUNTA
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = nationalist
@@ -3495,6 +3508,7 @@ ptx_tomar_poder_gc_rei = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_GC_REI
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = nationalist
@@ -3534,6 +3548,7 @@ ptx_tomar_poder_regresso = {
 		clr_country_flag = ptx_no_poder_bloco
 		clr_country_flag = ptx_no_poder_pcp
 		set_cosmetic_tag = PTX_ESTADO_NOVO
+		hidden_effect = { ptx_band_aplicar = yes }
 		if = {
 			limit = {
 				has_government = fascist
@@ -12302,6 +12317,7 @@ ptx_gc_comecar_prec = {
 		ptx_fac_base = yes
 		load_oob = "PTX_PTV"
 		set_cosmetic_tag = PTX_GC_PREC
+		hidden_effect = { ptx_band_aplicar = yes }
 	}
 	hidden_effect = {
 		load_focus_tree = { tree = ptx_arvore_g_rev keep_completed = yes }
@@ -12502,6 +12518,7 @@ ptx_gc_comecar_junta = {
 		ptx_fac_base = yes
 		load_oob = "PTX_PTJ"
 		set_cosmetic_tag = PTX_JUNTA
+		hidden_effect = { ptx_band_aplicar = yes }
 	}
 	hidden_effect = {
 		load_focus_tree = { tree = ptx_arvore_g_jun keep_completed = yes }
@@ -12701,6 +12718,7 @@ ptx_gc_comecar_rei = {
 		ptx_fac_base = yes
 		load_oob = "PTX_PTC"
 		set_cosmetic_tag = PTX_GC_REI
+		hidden_effect = { ptx_band_aplicar = yes }
 	}
 	hidden_effect = {
 		load_focus_tree = { tree = ptx_arvore_g_cor keep_completed = yes }
@@ -13290,6 +13308,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			drop_cosmetic_tag = yes
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.370 days = 1 }
 			news_event = { id = ptx.420 days = 2 }
 		}
@@ -13304,6 +13323,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_prec
 			set_cosmetic_tag = PTX_V_rev
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.371 days = 1 }
 			news_event = { id = ptx.421 days = 2 }
 		}
@@ -13318,6 +13338,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_junta
 			set_cosmetic_tag = PTX_V_jun
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.372 days = 1 }
 			news_event = { id = ptx.422 days = 2 }
 		}
@@ -13332,6 +13353,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_rei
 			set_cosmetic_tag = PTX_V_cor
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.373 days = 1 }
 			news_event = { id = ptx.423 days = 2 }
 		}
@@ -13346,6 +13368,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_junta
 			set_cosmetic_tag = PTX_V_nac
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.374 days = 1 }
 			news_event = { id = ptx.424 days = 2 }
 		}
@@ -13360,6 +13383,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_junta
 			set_cosmetic_tag = PTX_V_mal
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.375 days = 1 }
 			news_event = { id = ptx.425 days = 2 }
 		}
@@ -13374,6 +13398,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_rei
 			set_cosmetic_tag = PTX_V_rec
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.376 days = 1 }
 			news_event = { id = ptx.426 days = 2 }
 		}
@@ -13388,6 +13413,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_prec
 			set_cosmetic_tag = PTX_V_fp
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.377 days = 1 }
 			news_event = { id = ptx.427 days = 2 }
 		}
@@ -13402,6 +13428,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_prec
 			set_cosmetic_tag = PTX_V_mrp
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.378 days = 1 }
 			news_event = { id = ptx.428 days = 2 }
 		}
@@ -13416,6 +13443,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_prec
 			set_cosmetic_tag = PTX_V_est
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.379 days = 1 }
 			news_event = { id = ptx.429 days = 2 }
 		}
@@ -13430,6 +13458,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_agr
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.380 days = 1 }
 			news_event = { id = ptx.430 days = 2 }
 		}
@@ -13444,6 +13473,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_mz
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.381 days = 1 }
 			news_event = { id = ptx.431 days = 2 }
 		}
@@ -13458,6 +13488,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rep
 			set_country_flag = ptx_lado_junta
 			set_cosmetic_tag = PTX_V_car
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.382 days = 1 }
 			news_event = { id = ptx.432 days = 2 }
 		}
@@ -13472,6 +13503,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_fat
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.383 days = 1 }
 			news_event = { id = ptx.433 days = 2 }
 		}
@@ -13486,6 +13518,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_aco
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.384 days = 1 }
 			news_event = { id = ptx.434 days = 2 }
 		}
@@ -13500,6 +13533,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_mad
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.385 days = 1 }
 			news_event = { id = ptx.435 days = 2 }
 		}
@@ -13514,6 +13548,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_bar
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.386 days = 1 }
 			news_event = { id = ptx.436 days = 2 }
 		}
@@ -13528,6 +13563,7 @@ ptx_gc_vitoria = {
 			clr_country_flag = ptx_lado_rei
 			set_country_flag = ptx_lado_rep
 			set_cosmetic_tag = PTX_V_mir
+			hidden_effect = { ptx_band_aplicar = yes }
 			country_event = { id = ptx.387 days = 1 }
 			news_event = { id = ptx.437 days = 2 }
 		}

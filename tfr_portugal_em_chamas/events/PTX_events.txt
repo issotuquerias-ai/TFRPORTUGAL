@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 add_namespace = ptx
@@ -374,6 +374,7 @@ country_event = {
 		}
 		annex_country = { target = SPR transfer_troops = yes }
 		set_cosmetic_tag = PTX_IBERIA
+		hidden_effect = { ptx_band_aplicar = yes }
 		add_stability = 0.05
 		ptx_se_iberia = yes
 		ai_chance = {
@@ -6571,7 +6572,7 @@ country_event = {
 	}
 }
 
-# Salas de ensaio: escrever na consola  event ptx.901 (guerra), 902 (acabar a guerra), 903 (arvores), 914 (Assembleia), 915 (imprensa e economia)
+# Salas de ensaio: escrever na consola  event ptx.901 (guerra), 902 (acabar a guerra), 903 (arvores), 914 (Assembleia), 915 (imprensa e economia), 916 (bandeiras)
 country_event = {
 	id = ptx.901
 	title = ptx.901.t
@@ -7032,6 +7033,58 @@ country_event = {
 }
 
 country_event = {
+	id = ptx.916
+	title = ptx.916.t
+	desc = ptx.916.d
+	picture = GFX_ptx_evento_constituinte
+
+	is_triggered_only = yes
+
+	option = {
+		name = ptx.916.o1
+		set_politics = { ruling_party = social_democrat elections_allowed = yes }
+		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o2
+		set_politics = { ruling_party = communist elections_allowed = yes }
+		drop_cosmetic_tag = yes
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o3
+		set_cosmetic_tag = PTX_REINO
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o4
+		set_cosmetic_tag = PTX_JUNTA
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o5
+		set_cosmetic_tag = PTX_V_rev
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o6
+		set_cosmetic_tag = PTX_COMUNA
+		hidden_effect = { ptx_band_aplicar = yes }
+	}
+
+	option = {
+		name = ptx.916.o7
+		country_event = { id = ptx.903 }
+	}
+}
+
+country_event = {
 	id = ptx.903
 	title = ptx.903.t
 	desc = ptx.903.d
@@ -7086,16 +7139,21 @@ country_event = {
 
 	option = {
 		name = ptx.903.o10
-		country_event = { id = ptx.913 }
+		country_event = { id = ptx.916 }
 	}
 
 	option = {
 		name = ptx.903.o11
-		country_event = { id = ptx.914 }
+		country_event = { id = ptx.913 }
 	}
 
 	option = {
 		name = ptx.903.o12
+		country_event = { id = ptx.914 }
+	}
+
+	option = {
+		name = ptx.903.o13
 	}
 }
 

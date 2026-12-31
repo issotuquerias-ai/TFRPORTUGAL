@@ -1,0 +1,2425 @@
+# The Fire Rises: Portugal em Chamas 5.3
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ptx_band_aplicar = {
+	if = {
+		limit = {
+			ptx_band_f_rep = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_rep_j31
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_rep_j31 }
+				}
+				set_cosmetic_tag = PTX_B_rep_j31
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_rep_c10
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_rep_c10 }
+				}
+				set_cosmetic_tag = PTX_B_rep_c10
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_rep_gj
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_rep_gj }
+				}
+				set_cosmetic_tag = PTX_B_rep_gj
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_rep_j31
+					has_cosmetic_tag = PTX_B_rep_c10
+					has_cosmetic_tag = PTX_B_rep_gj
+					has_cosmetic_tag = PTX_B_soc_rev
+					has_cosmetic_tag = PTX_B_soc_verm
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_soc = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_soc_rev
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_soc_rev }
+				}
+				set_cosmetic_tag = PTX_B_soc_rev
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_soc_verm
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_soc_verm }
+				}
+				set_cosmetic_tag = PTX_B_soc_verm
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_rep_j31
+					has_cosmetic_tag = PTX_B_rep_c10
+					has_cosmetic_tag = PTX_B_rep_gj
+					has_cosmetic_tag = PTX_B_soc_rev
+					has_cosmetic_tag = PTX_B_soc_verm
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_popular = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_popular_rev
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_popular_rev }
+				}
+				set_cosmetic_tag = PTX_B_popular_rev
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_popular_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_popular_nac }
+				}
+				set_cosmetic_tag = PTX_B_popular_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_POPULAR }
+			}
+			set_cosmetic_tag = PTX_POPULAR
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcprec = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_gcprec_verm
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_gcprec_verm }
+				}
+				set_cosmetic_tag = PTX_B_gcprec_verm
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_gcprec_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_gcprec_nac }
+				}
+				set_cosmetic_tag = PTX_B_gcprec_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_GC_PREC }
+			}
+			set_cosmetic_tag = PTX_GC_PREC
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_mrpp = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_mrpp_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_mrpp_nac }
+				}
+				set_cosmetic_tag = PTX_B_mrpp_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_MRPP }
+			}
+			set_cosmetic_tag = PTX_MRPP
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_comuna = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_comuna_rn
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_comuna_rn }
+				}
+				set_cosmetic_tag = PTX_B_comuna_rn
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_COMUNA }
+			}
+			set_cosmetic_tag = PTX_COMUNA
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_reino = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_reino_real
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_reino_real }
+				}
+				set_cosmetic_tag = PTX_B_reino_real
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_reino_ru
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_reino_ru }
+				}
+				set_cosmetic_tag = PTX_B_reino_ru
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_REINO }
+			}
+			set_cosmetic_tag = PTX_REINO
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcrei = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_gcrei_real
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_gcrei_real }
+				}
+				set_cosmetic_tag = PTX_B_gcrei_real
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_gcrei_ru
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_gcrei_ru }
+				}
+				set_cosmetic_tag = PTX_B_gcrei_ru
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_GC_REI }
+			}
+			set_cosmetic_tag = PTX_GC_REI
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_integral = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_integral_azb
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_integral_azb }
+				}
+				set_cosmetic_tag = PTX_B_integral_azb
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_integral_ru
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_integral_ru }
+				}
+				set_cosmetic_tag = PTX_B_integral_ru
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_INTEGRAL }
+			}
+			set_cosmetic_tag = PTX_INTEGRAL
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_reinounido = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_reinounido_azb
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_reinounido_azb }
+				}
+				set_cosmetic_tag = PTX_B_reinounido_azb
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_reinounido_real
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_reinounido_real }
+				}
+				set_cosmetic_tag = PTX_B_reinounido_real
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_REINO_UNIDO }
+			}
+			set_cosmetic_tag = PTX_REINO_UNIDO
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_junta = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_junta_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_junta_nac }
+				}
+				set_cosmetic_tag = PTX_B_junta_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_JUNTA }
+			}
+			set_cosmetic_tag = PTX_JUNTA
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quarta = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_quarta_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_quarta_nac }
+				}
+				set_cosmetic_tag = PTX_B_quarta_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_QUARTA }
+			}
+			set_cosmetic_tag = PTX_QUARTA
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quartam = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_quartam_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_quartam_nac }
+				}
+				set_cosmetic_tag = PTX_B_quartam_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_QUARTA_M }
+			}
+			set_cosmetic_tag = PTX_QUARTA_M
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_europa = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_europa_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_europa_nac }
+				}
+				set_cosmetic_tag = PTX_B_europa_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_EUROPA }
+			}
+			set_cosmetic_tag = PTX_EUROPA
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_novissimo = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_novissimo_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_novissimo_nac }
+				}
+				set_cosmetic_tag = PTX_B_novissimo_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_NOVISSIMO }
+			}
+			set_cosmetic_tag = PTX_NOVISSIMO
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_lusiada = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_lusiada_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_lusiada_nac }
+				}
+				set_cosmetic_tag = PTX_B_lusiada_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_LUSIADA }
+			}
+			set_cosmetic_tag = PTX_LUSIADA
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quinto = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_quinto_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_quinto_nac }
+				}
+				set_cosmetic_tag = PTX_B_quinto_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_QUINTO }
+			}
+			set_cosmetic_tag = PTX_QUINTO
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrev = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vrev_rev
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vrev_rev }
+				}
+				set_cosmetic_tag = PTX_B_vrev_rev
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_vrev_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vrev_nac }
+				}
+				set_cosmetic_tag = PTX_B_vrev_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_rev }
+			}
+			set_cosmetic_tag = PTX_V_rev
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcor = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vcor_real
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vcor_real }
+				}
+				set_cosmetic_tag = PTX_B_vcor_real
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_vcor_ru
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vcor_ru }
+				}
+				set_cosmetic_tag = PTX_B_vcor_ru
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_cor }
+			}
+			set_cosmetic_tag = PTX_V_cor
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vjun = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vjun_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vjun_nac }
+				}
+				set_cosmetic_tag = PTX_B_vjun_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_jun }
+			}
+			set_cosmetic_tag = PTX_V_jun
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vnac = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vnac_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vnac_nac }
+				}
+				set_cosmetic_tag = PTX_B_vnac_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_nac }
+			}
+			set_cosmetic_tag = PTX_V_nac
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmal = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vmal_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vmal_nac }
+				}
+				set_cosmetic_tag = PTX_B_vmal_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_mal }
+			}
+			set_cosmetic_tag = PTX_V_mal
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrec = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vrec_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vrec_nac }
+				}
+				set_cosmetic_tag = PTX_B_vrec_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_rec }
+			}
+			set_cosmetic_tag = PTX_V_rec
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfp = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vfp_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vfp_nac }
+				}
+				set_cosmetic_tag = PTX_B_vfp_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_fp }
+			}
+			set_cosmetic_tag = PTX_V_fp
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmrp = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vmrp_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vmrp_nac }
+				}
+				set_cosmetic_tag = PTX_B_vmrp_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_mrp }
+			}
+			set_cosmetic_tag = PTX_V_mrp
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vest = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vest_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vest_nac }
+				}
+				set_cosmetic_tag = PTX_B_vest_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_est }
+			}
+			set_cosmetic_tag = PTX_V_est
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vagr = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vagr_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vagr_nac }
+				}
+				set_cosmetic_tag = PTX_B_vagr_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_agr }
+			}
+			set_cosmetic_tag = PTX_V_agr
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmz = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vmz_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vmz_nac }
+				}
+				set_cosmetic_tag = PTX_B_vmz_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_mz }
+			}
+			set_cosmetic_tag = PTX_V_mz
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcar = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vcar_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vcar_nac }
+				}
+				set_cosmetic_tag = PTX_B_vcar_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_car }
+			}
+			set_cosmetic_tag = PTX_V_car
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfat = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vfat_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vfat_nac }
+				}
+				set_cosmetic_tag = PTX_B_vfat_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_fat }
+			}
+			set_cosmetic_tag = PTX_V_fat
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vaco = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vaco_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vaco_nac }
+				}
+				set_cosmetic_tag = PTX_B_vaco_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_aco }
+			}
+			set_cosmetic_tag = PTX_V_aco
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmad = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vmad_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vmad_nac }
+				}
+				set_cosmetic_tag = PTX_B_vmad_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_mad }
+			}
+			set_cosmetic_tag = PTX_V_mad
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vbar = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vbar_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vbar_nac }
+				}
+				set_cosmetic_tag = PTX_B_vbar_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_bar }
+			}
+			set_cosmetic_tag = PTX_V_bar
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmir = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_vmir_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_vmir_nac }
+				}
+				set_cosmetic_tag = PTX_B_vmir_nac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_cosmetic_tag = PTX_V_mir }
+			}
+			set_cosmetic_tag = PTX_V_mir
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptr = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptr_j31
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptr_j31 }
+				}
+				set_cosmetic_tag = PTX_B_ptr_j31
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_ptr_c10
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptr_c10 }
+				}
+				set_cosmetic_tag = PTX_B_ptr_c10
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_ptr_gj
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptr_gj }
+				}
+				set_cosmetic_tag = PTX_B_ptr_gj
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptr_j31
+					has_cosmetic_tag = PTX_B_ptr_c10
+					has_cosmetic_tag = PTX_B_ptr_gj
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptv = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptv_verm
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptv_verm }
+				}
+				set_cosmetic_tag = PTX_B_ptv_verm
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_ptv_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptv_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptv_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptv_verm
+					has_cosmetic_tag = PTX_B_ptv_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptc = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptc_real
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptc_real }
+				}
+				set_cosmetic_tag = PTX_B_ptc_real
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = ptx_band_ptc_ru
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptc_ru }
+				}
+				set_cosmetic_tag = PTX_B_ptc_ru
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptc_real
+					has_cosmetic_tag = PTX_B_ptc_ru
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptj = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptj_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptj_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptj_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptj_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptk = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptk_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptk_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptk_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptk_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptl = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptl_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptl_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptl_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptl_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptt = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptt_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptt_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptt_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptt_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptz = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptz_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptz_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptz_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptz_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pts = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_pts_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_pts_nac }
+				}
+				set_cosmetic_tag = PTX_B_pts_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_pts_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pte = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_pte_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_pte_nac }
+				}
+				set_cosmetic_tag = PTX_B_pte_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_pte_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptq = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptq_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptq_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptq_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptq_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptb = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptb_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptb_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptb_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptb_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptg = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptg_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptg_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptg_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptg_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pti = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_pti_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_pti_nac }
+				}
+				set_cosmetic_tag = PTX_B_pti_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_pti_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pta = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_pta_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_pta_nac }
+				}
+				set_cosmetic_tag = PTX_B_pta_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_pta_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptm = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptm_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptm_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptm_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptm_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptn = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptn_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptn_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptn_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptn_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptw = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = ptx_band_ptw_nac
+			}
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = PTX_B_ptw_nac }
+				}
+				set_cosmetic_tag = PTX_B_ptw_nac
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = PTX_B_ptw_nac
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+}
+
+ptx_band_limpar_rep = {
+	clr_country_flag = ptx_band_rep_j31
+	clr_country_flag = ptx_band_rep_c10
+	clr_country_flag = ptx_band_rep_gj
+}
+
+ptx_band_limpar_soc = {
+	clr_country_flag = ptx_band_soc_rev
+	clr_country_flag = ptx_band_soc_verm
+}
+
+ptx_band_limpar_popular = {
+	clr_country_flag = ptx_band_popular_rev
+	clr_country_flag = ptx_band_popular_nac
+}
+
+ptx_band_limpar_gcprec = {
+	clr_country_flag = ptx_band_gcprec_verm
+	clr_country_flag = ptx_band_gcprec_nac
+}
+
+ptx_band_limpar_mrpp = {
+	clr_country_flag = ptx_band_mrpp_nac
+}
+
+ptx_band_limpar_comuna = {
+	clr_country_flag = ptx_band_comuna_rn
+}
+
+ptx_band_limpar_reino = {
+	clr_country_flag = ptx_band_reino_real
+	clr_country_flag = ptx_band_reino_ru
+}
+
+ptx_band_limpar_gcrei = {
+	clr_country_flag = ptx_band_gcrei_real
+	clr_country_flag = ptx_band_gcrei_ru
+}
+
+ptx_band_limpar_integral = {
+	clr_country_flag = ptx_band_integral_azb
+	clr_country_flag = ptx_band_integral_ru
+}
+
+ptx_band_limpar_reinounido = {
+	clr_country_flag = ptx_band_reinounido_azb
+	clr_country_flag = ptx_band_reinounido_real
+}
+
+ptx_band_limpar_junta = {
+	clr_country_flag = ptx_band_junta_nac
+}
+
+ptx_band_limpar_quarta = {
+	clr_country_flag = ptx_band_quarta_nac
+}
+
+ptx_band_limpar_quartam = {
+	clr_country_flag = ptx_band_quartam_nac
+}
+
+ptx_band_limpar_europa = {
+	clr_country_flag = ptx_band_europa_nac
+}
+
+ptx_band_limpar_novissimo = {
+	clr_country_flag = ptx_band_novissimo_nac
+}
+
+ptx_band_limpar_lusiada = {
+	clr_country_flag = ptx_band_lusiada_nac
+}
+
+ptx_band_limpar_quinto = {
+	clr_country_flag = ptx_band_quinto_nac
+}
+
+ptx_band_limpar_vrev = {
+	clr_country_flag = ptx_band_vrev_rev
+	clr_country_flag = ptx_band_vrev_nac
+}
+
+ptx_band_limpar_vcor = {
+	clr_country_flag = ptx_band_vcor_real
+	clr_country_flag = ptx_band_vcor_ru
+}
+
+ptx_band_limpar_vjun = {
+	clr_country_flag = ptx_band_vjun_nac
+}
+
+ptx_band_limpar_vnac = {
+	clr_country_flag = ptx_band_vnac_nac
+}
+
+ptx_band_limpar_vmal = {
+	clr_country_flag = ptx_band_vmal_nac
+}
+
+ptx_band_limpar_vrec = {
+	clr_country_flag = ptx_band_vrec_nac
+}
+
+ptx_band_limpar_vfp = {
+	clr_country_flag = ptx_band_vfp_nac
+}
+
+ptx_band_limpar_vmrp = {
+	clr_country_flag = ptx_band_vmrp_nac
+}
+
+ptx_band_limpar_vest = {
+	clr_country_flag = ptx_band_vest_nac
+}
+
+ptx_band_limpar_vagr = {
+	clr_country_flag = ptx_band_vagr_nac
+}
+
+ptx_band_limpar_vmz = {
+	clr_country_flag = ptx_band_vmz_nac
+}
+
+ptx_band_limpar_vcar = {
+	clr_country_flag = ptx_band_vcar_nac
+}
+
+ptx_band_limpar_vfat = {
+	clr_country_flag = ptx_band_vfat_nac
+}
+
+ptx_band_limpar_vaco = {
+	clr_country_flag = ptx_band_vaco_nac
+}
+
+ptx_band_limpar_vmad = {
+	clr_country_flag = ptx_band_vmad_nac
+}
+
+ptx_band_limpar_vbar = {
+	clr_country_flag = ptx_band_vbar_nac
+}
+
+ptx_band_limpar_vmir = {
+	clr_country_flag = ptx_band_vmir_nac
+}
+
+ptx_band_limpar_ptr = {
+	clr_country_flag = ptx_band_ptr_j31
+	clr_country_flag = ptx_band_ptr_c10
+	clr_country_flag = ptx_band_ptr_gj
+}
+
+ptx_band_limpar_ptv = {
+	clr_country_flag = ptx_band_ptv_verm
+	clr_country_flag = ptx_band_ptv_nac
+}
+
+ptx_band_limpar_ptc = {
+	clr_country_flag = ptx_band_ptc_real
+	clr_country_flag = ptx_band_ptc_ru
+}
+
+ptx_band_limpar_ptj = {
+	clr_country_flag = ptx_band_ptj_nac
+}
+
+ptx_band_limpar_ptk = {
+	clr_country_flag = ptx_band_ptk_nac
+}
+
+ptx_band_limpar_ptl = {
+	clr_country_flag = ptx_band_ptl_nac
+}
+
+ptx_band_limpar_ptt = {
+	clr_country_flag = ptx_band_ptt_nac
+}
+
+ptx_band_limpar_ptz = {
+	clr_country_flag = ptx_band_ptz_nac
+}
+
+ptx_band_limpar_pts = {
+	clr_country_flag = ptx_band_pts_nac
+}
+
+ptx_band_limpar_pte = {
+	clr_country_flag = ptx_band_pte_nac
+}
+
+ptx_band_limpar_ptq = {
+	clr_country_flag = ptx_band_ptq_nac
+}
+
+ptx_band_limpar_ptb = {
+	clr_country_flag = ptx_band_ptb_nac
+}
+
+ptx_band_limpar_ptg = {
+	clr_country_flag = ptx_band_ptg_nac
+}
+
+ptx_band_limpar_pti = {
+	clr_country_flag = ptx_band_pti_nac
+}
+
+ptx_band_limpar_pta = {
+	clr_country_flag = ptx_band_pta_nac
+}
+
+ptx_band_limpar_ptm = {
+	clr_country_flag = ptx_band_ptm_nac
+}
+
+ptx_band_limpar_ptn = {
+	clr_country_flag = ptx_band_ptn_nac
+}
+
+ptx_band_limpar_ptw = {
+	clr_country_flag = ptx_band_ptw_nac
+}
+
+ptx_band_escolher_nac = {
+	if = {
+		limit = {
+			ptx_band_f_rep = yes
+		}
+		ptx_band_limpar_rep = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_soc = yes
+		}
+		ptx_band_limpar_soc = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_popular = yes
+		}
+		ptx_band_limpar_popular = yes
+		set_country_flag = ptx_band_popular_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcprec = yes
+		}
+		ptx_band_limpar_gcprec = yes
+		set_country_flag = ptx_band_gcprec_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_mrpp = yes
+		}
+		ptx_band_limpar_mrpp = yes
+		set_country_flag = ptx_band_mrpp_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_junta = yes
+		}
+		ptx_band_limpar_junta = yes
+		set_country_flag = ptx_band_junta_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quarta = yes
+		}
+		ptx_band_limpar_quarta = yes
+		set_country_flag = ptx_band_quarta_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quartam = yes
+		}
+		ptx_band_limpar_quartam = yes
+		set_country_flag = ptx_band_quartam_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_europa = yes
+		}
+		ptx_band_limpar_europa = yes
+		set_country_flag = ptx_band_europa_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_novissimo = yes
+		}
+		ptx_band_limpar_novissimo = yes
+		set_country_flag = ptx_band_novissimo_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_lusiada = yes
+		}
+		ptx_band_limpar_lusiada = yes
+		set_country_flag = ptx_band_lusiada_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quinto = yes
+		}
+		ptx_band_limpar_quinto = yes
+		set_country_flag = ptx_band_quinto_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrev = yes
+		}
+		ptx_band_limpar_vrev = yes
+		set_country_flag = ptx_band_vrev_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vjun = yes
+		}
+		ptx_band_limpar_vjun = yes
+		set_country_flag = ptx_band_vjun_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vnac = yes
+		}
+		ptx_band_limpar_vnac = yes
+		set_country_flag = ptx_band_vnac_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmal = yes
+		}
+		ptx_band_limpar_vmal = yes
+		set_country_flag = ptx_band_vmal_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrec = yes
+		}
+		ptx_band_limpar_vrec = yes
+		set_country_flag = ptx_band_vrec_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfp = yes
+		}
+		ptx_band_limpar_vfp = yes
+		set_country_flag = ptx_band_vfp_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmrp = yes
+		}
+		ptx_band_limpar_vmrp = yes
+		set_country_flag = ptx_band_vmrp_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vest = yes
+		}
+		ptx_band_limpar_vest = yes
+		set_country_flag = ptx_band_vest_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vagr = yes
+		}
+		ptx_band_limpar_vagr = yes
+		set_country_flag = ptx_band_vagr_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmz = yes
+		}
+		ptx_band_limpar_vmz = yes
+		set_country_flag = ptx_band_vmz_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcar = yes
+		}
+		ptx_band_limpar_vcar = yes
+		set_country_flag = ptx_band_vcar_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfat = yes
+		}
+		ptx_band_limpar_vfat = yes
+		set_country_flag = ptx_band_vfat_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vaco = yes
+		}
+		ptx_band_limpar_vaco = yes
+		set_country_flag = ptx_band_vaco_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmad = yes
+		}
+		ptx_band_limpar_vmad = yes
+		set_country_flag = ptx_band_vmad_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vbar = yes
+		}
+		ptx_band_limpar_vbar = yes
+		set_country_flag = ptx_band_vbar_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmir = yes
+		}
+		ptx_band_limpar_vmir = yes
+		set_country_flag = ptx_band_vmir_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptr = yes
+		}
+		ptx_band_limpar_ptr = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptv = yes
+		}
+		ptx_band_limpar_ptv = yes
+		set_country_flag = ptx_band_ptv_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptj = yes
+		}
+		ptx_band_limpar_ptj = yes
+		set_country_flag = ptx_band_ptj_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptk = yes
+		}
+		ptx_band_limpar_ptk = yes
+		set_country_flag = ptx_band_ptk_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptl = yes
+		}
+		ptx_band_limpar_ptl = yes
+		set_country_flag = ptx_band_ptl_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptt = yes
+		}
+		ptx_band_limpar_ptt = yes
+		set_country_flag = ptx_band_ptt_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptz = yes
+		}
+		ptx_band_limpar_ptz = yes
+		set_country_flag = ptx_band_ptz_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pts = yes
+		}
+		ptx_band_limpar_pts = yes
+		set_country_flag = ptx_band_pts_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pte = yes
+		}
+		ptx_band_limpar_pte = yes
+		set_country_flag = ptx_band_pte_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptq = yes
+		}
+		ptx_band_limpar_ptq = yes
+		set_country_flag = ptx_band_ptq_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptb = yes
+		}
+		ptx_band_limpar_ptb = yes
+		set_country_flag = ptx_band_ptb_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptg = yes
+		}
+		ptx_band_limpar_ptg = yes
+		set_country_flag = ptx_band_ptg_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pti = yes
+		}
+		ptx_band_limpar_pti = yes
+		set_country_flag = ptx_band_pti_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pta = yes
+		}
+		ptx_band_limpar_pta = yes
+		set_country_flag = ptx_band_pta_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptm = yes
+		}
+		ptx_band_limpar_ptm = yes
+		set_country_flag = ptx_band_ptm_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptn = yes
+		}
+		ptx_band_limpar_ptn = yes
+		set_country_flag = ptx_band_ptn_nac
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptw = yes
+		}
+		ptx_band_limpar_ptw = yes
+		set_country_flag = ptx_band_ptw_nac
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_j31 = {
+	if = {
+		limit = {
+			ptx_band_f_rep = yes
+		}
+		ptx_band_limpar_rep = yes
+		set_country_flag = ptx_band_rep_j31
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptr = yes
+		}
+		ptx_band_limpar_ptr = yes
+		set_country_flag = ptx_band_ptr_j31
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_c10 = {
+	if = {
+		limit = {
+			ptx_band_f_rep = yes
+		}
+		ptx_band_limpar_rep = yes
+		set_country_flag = ptx_band_rep_c10
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptr = yes
+		}
+		ptx_band_limpar_ptr = yes
+		set_country_flag = ptx_band_ptr_c10
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_gj = {
+	if = {
+		limit = {
+			ptx_band_f_rep = yes
+		}
+		ptx_band_limpar_rep = yes
+		set_country_flag = ptx_band_rep_gj
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quarta = yes
+		}
+		ptx_band_limpar_quarta = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptr = yes
+		}
+		ptx_band_limpar_ptr = yes
+		set_country_flag = ptx_band_ptr_gj
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_rev = {
+	if = {
+		limit = {
+			ptx_band_f_soc = yes
+		}
+		ptx_band_limpar_soc = yes
+		set_country_flag = ptx_band_soc_rev
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_popular = yes
+		}
+		ptx_band_limpar_popular = yes
+		set_country_flag = ptx_band_popular_rev
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcprec = yes
+		}
+		ptx_band_limpar_gcprec = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrev = yes
+		}
+		ptx_band_limpar_vrev = yes
+		set_country_flag = ptx_band_vrev_rev
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptv = yes
+		}
+		ptx_band_limpar_ptv = yes
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_verm = {
+	if = {
+		limit = {
+			ptx_band_f_soc = yes
+		}
+		ptx_band_limpar_soc = yes
+		set_country_flag = ptx_band_soc_verm
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcprec = yes
+		}
+		ptx_band_limpar_gcprec = yes
+		set_country_flag = ptx_band_gcprec_verm
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptv = yes
+		}
+		ptx_band_limpar_ptv = yes
+		set_country_flag = ptx_band_ptv_verm
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_azb = {
+	if = {
+		limit = {
+			ptx_band_f_reino = yes
+		}
+		ptx_band_limpar_reino = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcrei = yes
+		}
+		ptx_band_limpar_gcrei = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_integral = yes
+		}
+		ptx_band_limpar_integral = yes
+		set_country_flag = ptx_band_integral_azb
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_reinounido = yes
+		}
+		ptx_band_limpar_reinounido = yes
+		set_country_flag = ptx_band_reinounido_azb
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcor = yes
+		}
+		ptx_band_limpar_vcor = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptc = yes
+		}
+		ptx_band_limpar_ptc = yes
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_real = {
+	if = {
+		limit = {
+			ptx_band_f_reino = yes
+		}
+		ptx_band_limpar_reino = yes
+		set_country_flag = ptx_band_reino_real
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcrei = yes
+		}
+		ptx_band_limpar_gcrei = yes
+		set_country_flag = ptx_band_gcrei_real
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_integral = yes
+		}
+		ptx_band_limpar_integral = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_reinounido = yes
+		}
+		ptx_band_limpar_reinounido = yes
+		set_country_flag = ptx_band_reinounido_real
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcor = yes
+		}
+		ptx_band_limpar_vcor = yes
+		set_country_flag = ptx_band_vcor_real
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptc = yes
+		}
+		ptx_band_limpar_ptc = yes
+		set_country_flag = ptx_band_ptc_real
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_ru = {
+	if = {
+		limit = {
+			ptx_band_f_reino = yes
+		}
+		ptx_band_limpar_reino = yes
+		set_country_flag = ptx_band_reino_ru
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_gcrei = yes
+		}
+		ptx_band_limpar_gcrei = yes
+		set_country_flag = ptx_band_gcrei_ru
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_integral = yes
+		}
+		ptx_band_limpar_integral = yes
+		set_country_flag = ptx_band_integral_ru
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_reinounido = yes
+		}
+		ptx_band_limpar_reinounido = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcor = yes
+		}
+		ptx_band_limpar_vcor = yes
+		set_country_flag = ptx_band_vcor_ru
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptc = yes
+		}
+		ptx_band_limpar_ptc = yes
+		set_country_flag = ptx_band_ptc_ru
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_escolher_rn = {
+	if = {
+		limit = {
+			ptx_band_f_comuna = yes
+		}
+		ptx_band_limpar_comuna = yes
+		set_country_flag = ptx_band_comuna_rn
+	}
+	set_country_flag = ptx_band_usou
+	ptx_band_aplicar = yes
+}
+
+ptx_band_repor = {
+	if = {
+		limit = {
+			ptx_band_f_popular = yes
+		}
+		ptx_band_limpar_popular = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_mrpp = yes
+		}
+		ptx_band_limpar_mrpp = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_comuna = yes
+		}
+		ptx_band_limpar_comuna = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_junta = yes
+		}
+		ptx_band_limpar_junta = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quartam = yes
+		}
+		ptx_band_limpar_quartam = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_europa = yes
+		}
+		ptx_band_limpar_europa = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_novissimo = yes
+		}
+		ptx_band_limpar_novissimo = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_lusiada = yes
+		}
+		ptx_band_limpar_lusiada = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_quinto = yes
+		}
+		ptx_band_limpar_quinto = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrev = yes
+		}
+		ptx_band_limpar_vrev = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vjun = yes
+		}
+		ptx_band_limpar_vjun = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vnac = yes
+		}
+		ptx_band_limpar_vnac = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmal = yes
+		}
+		ptx_band_limpar_vmal = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vrec = yes
+		}
+		ptx_band_limpar_vrec = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfp = yes
+		}
+		ptx_band_limpar_vfp = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmrp = yes
+		}
+		ptx_band_limpar_vmrp = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vest = yes
+		}
+		ptx_band_limpar_vest = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vagr = yes
+		}
+		ptx_band_limpar_vagr = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmz = yes
+		}
+		ptx_band_limpar_vmz = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vcar = yes
+		}
+		ptx_band_limpar_vcar = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vfat = yes
+		}
+		ptx_band_limpar_vfat = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vaco = yes
+		}
+		ptx_band_limpar_vaco = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmad = yes
+		}
+		ptx_band_limpar_vmad = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vbar = yes
+		}
+		ptx_band_limpar_vbar = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_vmir = yes
+		}
+		ptx_band_limpar_vmir = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptj = yes
+		}
+		ptx_band_limpar_ptj = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptk = yes
+		}
+		ptx_band_limpar_ptk = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptl = yes
+		}
+		ptx_band_limpar_ptl = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptt = yes
+		}
+		ptx_band_limpar_ptt = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptz = yes
+		}
+		ptx_band_limpar_ptz = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pts = yes
+		}
+		ptx_band_limpar_pts = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pte = yes
+		}
+		ptx_band_limpar_pte = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptq = yes
+		}
+		ptx_band_limpar_ptq = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptb = yes
+		}
+		ptx_band_limpar_ptb = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptg = yes
+		}
+		ptx_band_limpar_ptg = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pti = yes
+		}
+		ptx_band_limpar_pti = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_pta = yes
+		}
+		ptx_band_limpar_pta = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptm = yes
+		}
+		ptx_band_limpar_ptm = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptn = yes
+		}
+		ptx_band_limpar_ptn = yes
+	}
+	else_if = {
+		limit = {
+			ptx_band_f_ptw = yes
+		}
+		ptx_band_limpar_ptw = yes
+	}
+	ptx_band_aplicar = yes
+}
+

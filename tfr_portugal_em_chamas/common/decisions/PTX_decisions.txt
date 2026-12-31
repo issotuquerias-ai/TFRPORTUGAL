@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 PTX_cat_lados = {
@@ -795,6 +795,7 @@ PTX_cat_iberia = {
 		complete_effect = {
 			ptx_se_iberia = yes
 			set_cosmetic_tag = PTX_IBERIA
+			hidden_effect = { ptx_band_aplicar = yes }
 			add_stability = 0.1
 		}
 		ai_will_do = {
@@ -6860,6 +6861,206 @@ PTX_cat_ec = {
 			add_income = yes
 			set_temp_variable = { debt_var_temp = -5 }
 			add_debt = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+PTX_cat_band = {
+	PTX_dec_band_nac = {
+		icon = PTX_dec_band_nac
+		visible = {
+			is_ai = no
+			ptx_band_pode_nac = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_nac
+			hidden_effect = { ptx_band_escolher_nac = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_j31 = {
+		icon = PTX_dec_band_j31
+		visible = {
+			is_ai = no
+			ptx_band_pode_j31 = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_j31
+			hidden_effect = { ptx_band_escolher_j31 = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_c10 = {
+		icon = PTX_dec_band_c10
+		visible = {
+			is_ai = no
+			ptx_band_pode_c10 = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_c10
+			hidden_effect = { ptx_band_escolher_c10 = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_gj = {
+		icon = PTX_dec_band_gj
+		visible = {
+			is_ai = no
+			ptx_band_pode_gj = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_gj
+			hidden_effect = { ptx_band_escolher_gj = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_rev = {
+		icon = PTX_dec_band_rev
+		visible = {
+			is_ai = no
+			ptx_band_pode_rev = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_rev
+			hidden_effect = { ptx_band_escolher_rev = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_verm = {
+		icon = PTX_dec_band_verm
+		visible = {
+			is_ai = no
+			ptx_band_pode_verm = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_verm
+			hidden_effect = { ptx_band_escolher_verm = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_azb = {
+		icon = PTX_dec_band_azb
+		visible = {
+			is_ai = no
+			ptx_band_pode_azb = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_azb
+			hidden_effect = { ptx_band_escolher_azb = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_real = {
+		icon = PTX_dec_band_real
+		visible = {
+			is_ai = no
+			ptx_band_pode_real = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_real
+			hidden_effect = { ptx_band_escolher_real = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_ru = {
+		icon = PTX_dec_band_ru
+		visible = {
+			is_ai = no
+			ptx_band_pode_ru = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_ru
+			hidden_effect = { ptx_band_escolher_ru = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_rn = {
+		icon = PTX_dec_band_rn
+		visible = {
+			is_ai = no
+			ptx_band_pode_rn = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_rn
+			hidden_effect = { ptx_band_escolher_rn = yes }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	PTX_dec_band_orig = {
+		icon = PTX_dec_band_orig
+		visible = {
+			is_ai = no
+			ptx_band_pode_orig = yes
+		}
+		cost = 0
+		days_re_enable = 1
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = PTX_band_tt_orig
+			hidden_effect = { ptx_band_repor = yes }
 		}
 		ai_will_do = {
 			factor = 0

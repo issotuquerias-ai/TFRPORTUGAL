@@ -1,0 +1,205 @@
+# The Fire Rises: Portugal em Chamas 5.3
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_ruling_party_change = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_POR = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTA = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTB = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTC = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTE = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTG = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTI = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTJ = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTK = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTL = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTM = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTN = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTQ = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTR = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTS = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTT = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTV = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTW = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+	on_weekly_PTZ = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ptx_band_usou
+				}
+				ptx_band_aplicar = yes
+			}
+		}
+	}
+}

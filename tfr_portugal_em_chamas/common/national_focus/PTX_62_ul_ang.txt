@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -325,6 +325,7 @@ focus_tree = {
 					}
 				}
 				drop_cosmetic_tag = yes
+				hidden_effect = { ptx_band_aplicar = yes }
 				clr_country_flag = ptx_ul_provincia
 				set_country_flag = ptx_ul_independente
 				if = {

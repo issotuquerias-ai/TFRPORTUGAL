@@ -1,4 +1,4 @@
-# The Fire Rises: Portugal em Chamas 5.2
+# The Fire Rises: Portugal em Chamas 5.3
 # Submod nao oficial. Requer The Fire Rises e The Fire Redux.
 
 focus_tree = {
@@ -471,6 +471,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			set_cosmetic_tag = PTX_EUROPA
+			hidden_effect = { ptx_band_aplicar = yes }
 			if = {
 				limit = { has_idea = PTXI_europeismo }
 				swap_ideas = { remove_idea = PTXI_europeismo add_idea = PTXI_patria_europeia }
